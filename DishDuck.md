@@ -1,3 +1,6 @@
+# What is the DishDuck?
+The Dishduck was thought about after the recent earthquakes that have hit Puerto Rico. During these earthquakes, we realized that our sensors lost internet connectivity (backhaul) and could not send the sensor data back to the cloud. So we thought about what is a more reliable way to send data from our devices if we lose internet connection? So we thought about using the Iridium Network which has 75 satellites above in earth's orbit. We found out there was a development platform device called the RockBlock 9603 which acts as a modem for the Iridium network using Short-Burst Data. Through combining the Iridium modem and a PaPa Duck we can now retrieve our sensor data from anywhere in the world without relying on internet or GSM connectivity.
+
 # Getting Started with RockBlock Modules: 
 **Rock Seven provides a web based interface for managing your account which you can access at[ http://www.rock7.com/register](http://www.rock7.com/register)**
 
