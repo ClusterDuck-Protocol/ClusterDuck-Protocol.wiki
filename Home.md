@@ -21,7 +21,7 @@ This is beneficial after events such as earthquakes or hurricanes where traditio
 
 ## **NEW** DetectorDuck
 When setting up a network it can be difficult to figure out where to place Duck devices in the field. A DetectorDuck can be used to easily make sure that Ducks are able to maintain connectivity when deploying *ad hoc*. It works by broadcasing a ping every 3 seconds and takes the **RSSI** value of the *pong* of the nearest Duck device. Based on the **RSSI** value, the attached RGB LED will change color between **Blue** (no devices in range), **Green** (great connection), **Purple** (good connection), and **Red** (fair connection).
-
+![DETECTRO DUCK](https://www.project-owl.com/assets/detector_vector.gif)
 
 
 [Project OWL]: <https://www.project-owl.com/>
