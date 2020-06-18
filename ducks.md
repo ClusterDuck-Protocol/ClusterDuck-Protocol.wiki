@@ -7,7 +7,4 @@ MamaDucks act as central hubs to DuckLink groups. The MamaDuck is able to receiv
 ## PaPaDuck
 PapaDuck is the final Duck in the ClusterDuck and transmits network data to the internet. When communicating with other Ducks the PapaDuck similarly uses LoRa. The data that the PapaDuck receives gets pushed to the OWL Data Management System (DMS), the cloud platform, through the Internet. It acts like a gateway that collects data from MamaDucks and then upload it to the DMS.
 
-## DetectorDuck
-
-## SensorDuck
 
