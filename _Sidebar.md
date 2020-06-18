@@ -6,9 +6,12 @@
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 
 - [Duck Descriptions](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
-    - [DuckLinks](#ducklinks)
-    - [MamaDucks](#mamaducks)
-    - [PapaDuck](#papaduck)
+    - [DuckLinks](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklinks)
+    - [MamaDucks](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
+    - [PapaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck)
+    - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#DetectorDuck)
+    - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#DetectorDuck)
+- [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#DishDuck)
 - [Raw Materials](#raw-materials)
     - [Software](#software)
     - [Hardware](#hardware)
