@@ -16,12 +16,12 @@ Once you've created an account and logged in, you can register your specific Roc
 You can purchase the above through the web based management system once logged in to your account.
 
 ## Setting up Arduino IDE for RockBlock 9603 & RockBlock Mk2:
-![](/doc/assets/images/Rockblock_Library.jpg)
+![](https://github.com/Code-and-Response/ClusterDuck-Protocol/blob/master/doc/assets/images/Rockblock_Library.jpg)
 
 1. Open the Arduino IDE to Install the required library in order to communicate with the RockBlock Satellite Modules. 
 
 2. To Install the Iridium Library goto Sketch → Include Library → Manage Libraries. Once you click this you should get a dialog box to search for libraries.  
-![](/doc/assets/images/Rockblock_SerialMON.png)
+![](https://github.com/Code-and-Response/ClusterDuck-Protocol/blob/master/doc/assets/images/Rockblock_SerialMON.png)
 3.  Search for Iridium and Install the Iridium SBD as seen in below screenshot. Once that is installed you will now have access to all the RockBlock example sketches.
 
 * I highly recommend if you are going to be prototyping with this board that you add on female header pins. This will make easy wiring using jumper cables. 
@@ -43,7 +43,7 @@ Note: **All other spare pins are inputs only, best avoided**.
 
 **When you Purchase a Rockblock you will want to buy this accessory cable to interface with the RockBlock easier**
 
-![](/doc/assets/images/Rockblock_cables.png)
+![](https://github.com/Code-and-Response/ClusterDuck-Protocol/blob/master/doc/assets/images/Rockblock_cables.png)
 
 
 [https://www.sparkfun.com/products/14720](https://www.sparkfun.com/products/14720)
@@ -69,7 +69,7 @@ Note: **All other spare pins are inputs only, best avoided**.
     * TTgo T-Beam Ground → Iridium Ground
     
     
-![](/doc/assets/images/ttgo-rockblock.png)
+![](https://github.com/Code-and-Response/ClusterDuck-Protocol/blob/master/doc/assets/images/ttgo-rockblock.png)
 
 **This is called the Basic TTL Connection**  You can also add in pin sleep and more to optimize the performance and power saving of the RockBlock.
 
