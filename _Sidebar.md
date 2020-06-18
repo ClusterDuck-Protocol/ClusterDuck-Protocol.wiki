@@ -5,7 +5,7 @@
 
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 
-- [Duck Descriptions](#duck-descriptions)
+- [Duck Descriptions](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/setup)
     - [DuckLinks](#ducklinks)
     - [MamaDucks](#mamaducks)
     - [PapaDuck](#papaduck)
