@@ -1,4 +1,4 @@
-Welcome to the ClusterDuck-Protocol wiki!
+![](https://github.com/Code-and-Response/ClusterDuck-Protocol/blob/master/doc/assets/images/CDP_LOGO_small.png)
 
 
 ## What is it?
