@@ -13,3 +13,5 @@ DHT11: senses the temperature and humidity in the air
 MQ7: senses five different gases (H2, LPG, CH4, CO, EtOH)
 
 ADXL335: measures the acceleration in the x, y, z direction
+
+[BMP180]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/BMP180Example
