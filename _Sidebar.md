@@ -6,8 +6,8 @@
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 
 - [Duck Family](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks)
-    - [DuckLinks](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
-    - [MamaDucks](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
+    - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
+    - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
     - [PapaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck)
 - [Special Ducks](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/special-ducks)
     - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DetectorDuck)
