@@ -13,7 +13,7 @@
     - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DetectorDuck)
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/sensorduck)
     - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
-- [Raw Materials](#raw-materials)
+- [Raw Materials](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/materials)
     - [Software](#software)
     - [Hardware](#hardware)
 - [PlatformIO](#platformio)
