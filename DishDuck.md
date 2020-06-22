@@ -1,5 +1,8 @@
 # What is the DishDuck?
-The Dishduck was thought about after the recent earthquakes that have hit Puerto Rico. During these earthquakes, we realized that our sensors lost internet connectivity (backhaul) and could not send the sensor data back to the cloud. So we thought about what is a more reliable way to send data from our devices if we lose internet connection? So we thought about using the Iridium Network which has 75 satellites above in earth's orbit. We found out there was a development platform device called the RockBlock 9603 which acts as a modem for the Iridium network using Short-Burst Data. Through combining the Iridium modem and a PaPa Duck we can now retrieve our sensor data from anywhere in the world without relying on internet or GSM connectivity.
+
+Before the DishDuck, the CDN operated where the DuckLinks, MamaDucks, and PapaDucks communicate data with each other using LoRa. To get that data, the PapaDuck has to be connected to the internet so it can push up the data for access. What happens when the PapaDuck loses its connection to the internet? The DishDuck.
+
+The DishDuck is a PapaDuck with an additional device attached to itself called the RockBlock 9603. The RockBlock acts like a modem for the Iridium Network which is a network of 66 satellites in the earth’s orbit. So when the DishDuck loses internet connection, it can use the RockBlock to transmit data to the satellite using Short-Burst Data. With the DishDuck, combining the PapaDuck and RockBlock, we can now retrieve our sensor data from anywhere in the world without relying on internet or GSM connectivity.
 
 ![](https://www.project-owl.com/assets/iridium_explain.jpg)
 
