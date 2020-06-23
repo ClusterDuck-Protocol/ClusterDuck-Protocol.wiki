@@ -24,7 +24,7 @@
     - [Install the necessary libraries that work with ClusterDuck Protocol:](#install-the-necessary-libraries-that-work-with-clusterduck-protocol)
     - [Install ClusterDuck Protocol](#install-clusterduck-protocol)
     - [Load the Heltec ESP32 Board to your Arduino IDE:](#load-the-heltec-esp32-board-to-your-arduino-ide)
-- [Install The firmware](#install-the-firmware)
+- [Installing the Firmware](#install-the-firmware)
 - [Setting up the IBM Watson IoT Platform](#setting-up-the-ibm-watson-iot-platform)
 - [FAQs](#faqs)
     - [General](#general)
