@@ -1,3 +1,5 @@
+The ClusterDuck Protocol is a hybrid of software and hardware.
+
 ## Software
 
 You will need the Arduino IDE to install the firmware on your Arduino devices.
