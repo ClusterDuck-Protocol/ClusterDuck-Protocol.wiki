@@ -13,4 +13,6 @@ Enclosure: Plastic Box (or 3D print, or rubber ducky, or anything you want reall
 Supported Boards
 * [Heltec Lora ESP32 v2](https://heltec.org/project/wifi-lora-32/)
 
-* [TTGO T-Beam](https://nl.aliexpress.com/item/33047631119.html)
+* [TTGO T-Beam V1.0 w/ NEO-M8N](https://nl.aliexpress.com/item/33047631119.html)
+
+* [TTGO T-Beam V1.0 w/ NEO-6M](https://nl.aliexpress.com/item/33050391850.html)
