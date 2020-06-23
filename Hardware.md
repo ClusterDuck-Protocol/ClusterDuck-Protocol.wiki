@@ -8,7 +8,7 @@ The minimal hardware to create a Duck is a microcontroller with a LoRa board, a 
 
 **Data Transfer Cable**: [USB Micro connector]
 
-**Enclosure**: Any plastic box (or 3D print, or even a rubber ducky)
+**Enclosure**: Any plastic box (or 3D print, or even a rubber ducky).
 We made this special [DuckLink Enclosure] to print if you prefer 
 
 Supported Boards
