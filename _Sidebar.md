@@ -14,7 +14,6 @@
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/sensorduck)
     - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/materials)
-    - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/materials#hardware)
 - [Software](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/materials#software)
     - [PlatformIO](#platformio)
        - [Installing ClusterDuck-Protocol global](#installing-clusterduck-protocol-global)
