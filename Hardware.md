@@ -2,7 +2,7 @@
 
 The minimal hardware to create a Duck is a microcontroller with a LoRa board, a power source, a data transfer cable, and maybe an enclosure. There are many combinations of electronics, batteries, and enclosures that can be used. We recommend the following set of materials to create a functional Duck:
 
-Microcontroller with LoRa Board: [Heltec ESP32 WiFi + LoRa board]
+**Microcontroller with LoRa Board**: [Heltec ESP32 WiFi + LoRa board]
 
 Power Source: [3.7V 1.25 Micro JST battery] (1000 mAh)
 
