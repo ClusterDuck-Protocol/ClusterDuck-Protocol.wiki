@@ -4,11 +4,12 @@ The minimal hardware to create a Duck is a microcontroller with a LoRa board, a 
 
 **Microcontroller with LoRa Board**: [Heltec ESP32 WiFi + LoRa board]
 
-Power Source: [3.7V 1.25 Micro JST battery] (1000 mAh)
+**Power Source**: [3.7V 1.25 Micro JST battery] (1000 mAh)
 
-Data Transfer Cable: [USB Micro connector]
+**Data Transfer Cable**: [USB Micro connector]
 
-Enclosure: Plastic Box (or 3D print, or rubber ducky, or anything you want really)
+**Enclosure**: Any plastic box (or 3D print, or even a rubber ducky)
+We made this special [DuckLink Enclosure] to print if you prefer 
 
 Supported Boards
 * [Heltec Lora ESP32 v2](https://heltec.org/project/wifi-lora-32/)
@@ -23,3 +24,5 @@ Supported Boards
 [3.7V 1.25 Micro JST battery]: <https://www.amazon.com/MakerFocus-Rechargable-Protection-Insulated-Development/dp/B07CXNQ3ZR>
 
 [USB Micro connector]: <https://www.amazon.com/Rankie-Micro-Charging-Braided-3-Pack/dp/B01JPDTZXK/ref=sr_1_1?crid=RT8LSASFWFVS&dchild=1&keywords=usb+micro+cable+data&qid=1592917018&s=electronics&sprefix=usb+micro+cable+data%2Celectronics%2C143&sr=1-1>
+
+[DuckLink Enclosure]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/3D-Print-Files>
