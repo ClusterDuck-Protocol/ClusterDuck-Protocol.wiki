@@ -36,3 +36,14 @@ The SensorDuck is a special type of DuckLink that has a specific sensor attached
 [DHT11]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/DHT11Example
 [MQ7]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/MQ7Example
 
+## DishDuck
+
+Before the DishDuck, the ClusterDuck Network operated where the DuckLinks, MamaDucks, and PapaDucks communicate data with each other using LoRa. To get that data, the PapaDuck has to be connected to the internet so it can push up the data for access. What happens when the PapaDuck loses its connection to the internet? The DishDuck.
+
+The DishDuck is a PapaDuck with an additional device attached to itself called the RockBlock 9603. The RockBlock acts like a modem for the Iridium Network which is a network of 66 satellites in the earth’s orbit. So when the DishDuck loses internet connection, it can use the RockBlock to transmit data to the satellite using Short-Burst Data. With the DishDuck, a combination of the PapaDuck and RockBlock, we can now retrieve our sensor data from anywhere in the world without relying on internet or GSM connectivity.
+
+[Getting Started with DishDuck]
+
+[Getting Started with DishDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck>
+
+![](https://www.project-owl.com/assets/iridium_explain.jpg)
