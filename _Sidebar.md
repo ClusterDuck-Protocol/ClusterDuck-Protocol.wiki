@@ -4,7 +4,7 @@
 
 
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
-- [On-Going Projects] (https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
+- [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
 - [Duck Family](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks)
     - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
     - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
