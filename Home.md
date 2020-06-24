@@ -14,7 +14,7 @@ To provide communication, the CDP generates an ad-hoc mesh network by deploying 
 Civilians connect with DuckLinks (without the need to have specific hardware or pre-downloaded software) to submit their emergency message. The DuckLinks communicates that message with the MamaDucks. And the MamaDucks communicate that message with the PapaDuck. The PapaDuck can push the message up to the cloud or store it locally.
 In the CDN, there are two methods of communication being utilized, WiFi and LoRa. Civilians use WiFi to communicate with the DuckLinks and the Ducks communicate with each other using LoRa technology. 
 
-The DuckLinks serve as edge nodes that only transmit data. These function as remote sensors or as additional access points to a Captive Portal. MamaDucks inherit the same functionality of the DuckLinks, but also receive messages. MamaDucks repeat messages from DuckLinks and other MamaDucks until the message reaches a PapaDuck. PapaDucks are the endpoint of the network where all of the data is collected and can be stored or pushed up to the cloud.
+The DuckLinks serve as edge nodes that only transmit data. These function as remote sensors or as additional access points to a [Captive Portal]. MamaDucks inherit the same functionality of the DuckLinks, but also receive messages. MamaDucks repeat messages from DuckLinks and other MamaDucks until the message reaches a PapaDuck. PapaDucks are the endpoint of the network where all of the data is collected and can be stored or pushed up to the cloud.
 
 
 ![overview](https://www.project-owl.com/assets/CDP-NETWORK-EXPLAIN.jpg)
@@ -23,4 +23,4 @@ The DuckLinks serve as edge nodes that only transmit data. These function as rem
 [Project OWL]: <https://www.project-owl.com/>
 [ClusterDuck Protocol]: <https://clusterduckprotocol.org/>
 [Slack Workspace]: <https://www.project-owl.com/slack>
-
+[Captive Portal]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal>
