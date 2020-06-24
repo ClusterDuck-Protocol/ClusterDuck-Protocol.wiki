@@ -5,7 +5,7 @@
 
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 - [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
-    - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System)
+    - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System)
 - [Duck Family](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks)
     - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
     - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
