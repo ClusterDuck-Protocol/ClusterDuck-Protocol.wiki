@@ -9,7 +9,7 @@ The [ClusterDuck Protocol] (CDP) was created by [Project OWL] to solve this prob
 Since its creation, the vision for the CDP has grown beyond just servicing people in need after a hurricane to other natural disasters such as earthquakes, wildfires, cellular congestion (large events), sensor networks, and more. Project OWL open-sourced this project so that the CDP can reach the communities that need it as fast as possible and continue to explore new implementations.
 
 ## How does it work?
-To provide communication, the CDP generates an ad-hoc mesh network by deploying IoT devices. We call these devices Ducks and a network of them is called ClusterDuck Network (CDN). There are 3 different Ducks in the CDN: DuckLink, MamaDuck, and PapaDuck. 
+To provide communication, the CDP generates an ad-hoc mesh network by deploying IoT devices. We call these devices Ducks and a network of them is called ClusterDuck Network (CDN). There are 3 different Ducks in the CDN: [DuckLink], [MamaDuck], and [PapaDuck]. 
 
 Civilians connect with DuckLinks (without the need to have specific hardware or pre-downloaded software) to submit their emergency message. The DuckLinks communicates that message with the MamaDucks. And the MamaDucks communicate that message with the PapaDuck. The PapaDuck can push the message up to the cloud or store it locally.
 In the CDN, there are two methods of communication being utilized, WiFi and LoRa. Civilians use WiFi to communicate with the DuckLinks and the Ducks communicate with each other using LoRa technology. 
@@ -24,3 +24,6 @@ The DuckLinks serve as edge nodes that only transmit data. These function as rem
 [ClusterDuck Protocol]: <https://clusterduckprotocol.org/>
 [Slack Workspace]: <https://www.project-owl.com/slack>
 [Captive Portal]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal>
+[DuckLink]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink>
+[MamaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck>
+[PapaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck>
