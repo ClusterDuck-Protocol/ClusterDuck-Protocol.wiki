@@ -4,10 +4,6 @@
 
 
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
-- [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
-    - [Captive Portal](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal)
-    - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
-    - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System-(DPS))
 - [Duck Family](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks)
     - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
     - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
@@ -35,5 +31,8 @@
 - [API Reference And Quickstart ClusterDuck Protocol](#api-reference-and-quickstart-clusterduck-protocol)
     - [Quick Start](#quick-start)
     - [API](#api)
-
+- [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
+    - [Captive Portal](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal)
+    - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
+    - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System-(DPS))
 <!-- /MarkdownTOC -->
