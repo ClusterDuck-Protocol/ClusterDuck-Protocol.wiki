@@ -11,7 +11,6 @@
     - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
     - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
     - [PapaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck)
-- [Special Ducks](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/special-ducks)
     - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DetectorDuck)
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/sensorduck)
     - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
