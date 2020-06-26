@@ -9,6 +9,10 @@ Arduino IDE is a great place to start. To get set up with Arduino IDE, follow th
    * Open Arduino
    * Go to Preferences, and in the “Additional Boards Manager URLs” please add the following string :
 https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+3. Load the Heltec ESP32 Board to your Arduino IDE.
+   * In Arduino IDE, select Tools > Board > Boards Manager, and in the pop up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
+
+You have completed the installation of the Arduino IDE compiler. Now its time to clone the [ClusterDuck Protocol Repository].
 
 ***
 
@@ -19,3 +23,4 @@ PlatformIO has its own IDE but what we use is the extension. This allows us to u
 [PlatformIO]: <https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide>
 [Arduino IDE]: <https://www.arduino.cc/en/Main/Software>
 [USB to UART Bridge VCP Driver]: <https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers>
+[ClusterDuck Protocol]: <https://github.com/Code-and-Response/ClusterDuck-Protocol>
