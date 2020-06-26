@@ -6,7 +6,7 @@ In 2017 Hurricane Maria, a category-5 hurricane, hit Puerto Rico and wreaked hav
 
 The [ClusterDuck Protocol] (CDP) was created by [Project OWL] to solve this problem. When all infrastructure is down, it restores that 1% of communication that people need to save lives. Civilians can send short messages providing their locations, emergencies, and other information to people who can help them. And local governments and responders can reach out to the public to provide critical information.
 
-Since its creation, the vision for the CDP has grown beyond just servicing people in need after a hurricane to other natural disasters such as earthquakes, wildfires, cellular congestion (large events), sensor networks, and more. Project OWL open-sourced this project so that the CDP can reach the communities that need it as fast as possible and continue to explore new implementations.
+Since its creation, the vision for the CDP has grown beyond just servicing people in need after a hurricane to other natural disasters such as earthquakes, wildfires, cellular congestion (large events), sensor networks, and more. Project OWL open-sourced this project in March 2020 so that the CDP can reach the communities that need it as fast as possible and continue to explore new implementations.
 
 ## How does it work?
 To provide communication, the CDP generates an ad-hoc mesh network by deploying IoT devices. We call these devices Ducks and a network of them is called ClusterDuck Network (CDN). There are 3 different Ducks in the CDN: [DuckLink], [MamaDuck], and [PapaDuck]. 
