@@ -23,4 +23,4 @@ PlatformIO has its own IDE but what we use is the extension. This allows us to u
 [PlatformIO]: <https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide>
 [Arduino IDE]: <https://www.arduino.cc/en/Main/Software>
 [USB to UART Bridge VCP Driver]: <https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers>
-[ClusterDuck Protocol]: <https://github.com/Code-and-Response/ClusterDuck-Protocol>
+[ClusterDuck Protocol Repository]: <https://github.com/Code-and-Response/ClusterDuck-Protocol>
