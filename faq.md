@@ -36,9 +36,6 @@ Make sure that the LoRa board is connected to the computer using a DATA TRANSFER
 Double check to see if the credentials (network and password) for WiFi are correctly inputted in the credentials.h file. 
 
 
-## API Reference And Quickstart ClusterDuck Protocol
-
-![The ClusterDuck Protocol](./assets/images/cdp.png "The ClusterDuck Protocol")
 
 
 **[Github](https://github.com/Code-and-Response/ClusterDuck-Protocol)** 
