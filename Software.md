@@ -9,6 +9,8 @@ Arduino IDE is a great place to start. To get set up with Arduino IDE, follow th
    * Open Arduino
    * Go to Preferences, and in the “Additional Boards Manager URLs” please add the following string :
 https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+![Add additional boards to Arduino](https://www.project-owl.com/assets/wiki/arduino_boards.png "Arduino Boards")
+
 3. Load the Heltec ESP32 Board to your Arduino IDE.
    * In Arduino IDE, select Tools > Board > Boards Manager, and in the pop up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
 
