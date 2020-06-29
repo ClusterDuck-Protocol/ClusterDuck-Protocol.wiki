@@ -1,4 +1,4 @@
-## Software
+# Software
 The code for the DuckLink is in this Github repository. But before we clone it, we need to make sure that we have a compiler. We recommend two compilers: [Arduino IDE] and [PlatformIO].
 
 ## Arduino IDE
@@ -18,7 +18,7 @@ You have completed the installation of the Arduino IDE compiler. Now its time to
 
 ***
 
-## PlatformIO
+# PlatformIO
 PlatformIO has its own IDE but what we use is the extension. This allows us to use our own favorite code editor to write firmware which is great! We don't have to download an IDE for each new tech hobby we have.
 
 
