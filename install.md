@@ -6,7 +6,7 @@
     https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 
 
-    ![Add additional boards to Arduino](./assets/images/arduino_boards.png "Arduino Boards")
+    ![Add additional boards to Arduino](https://www.project-owl.com/assets/wiki/arduino_boards.png "Arduino Boards")
 
 
 ### Install ClusterDuck Protocol
@@ -17,7 +17,7 @@
 
 In the Arduino IDE, navigate to _Sketch > Include Library > Add .ZIP Library_. At the top of the drop down list, select the option to "Add .ZIP Library".
 
-![Add library as zip](./assets/images/add_Library.png "add library to arduino")
+![Add library as zip](https://www.project-owl.com/assets/wiki/add_Library.png "add library to arduino")
 
 Navigate to the downloaded ClusterDuck Protocol Folder and select.
 
@@ -94,21 +94,21 @@ DuckLink Hardware and Firmware Assembly
 
 1. Connect ESP32 board to your computer via USB cable.
 
-    ![Connected ESP32 board](./assets/images/esp32.jpg "Connected ESP32 board")
+    ![Connected ESP32 board](https://www.project-owl.com/assets/wiki/esp32.jpg "Connected ESP32 board")
 
 1. In Arduino IDE, select Tools > “board” to Heltec_WiFi_LoRa_32
 
-    ![Select the correct board](./assets/images/arduino_heltec.png "Select the correct board")
+    ![Select the correct board](https://www.project-owl.com/assets/wiki/arduino_heltec.png "Select the correct board")
 
 1. In Arduino IDE, select Tools > “port” to <USB_PORT>
 
-    ![Select the correct port](./assets/images/arduino_port.png "Select the correct port")
+    ![Select the correct port](.https://www.project-owl.com/assets/wiki/arduino_port.png "Select the correct port")
 
 1. Select Duck:
 
     At this point you will need to choose what kind of Duck you want to make. There are Examples for different Ducks included in the ClusterDuck Protocol. Go to File -> Examples -> ClusterDuck. 
 
-    ![Using Cluster Duck examples](./assets/images/arduino_examples.png)
+    ![Using Cluster Duck examples](https://www.project-owl.com/assets/wiki/images/arduino_examples.png)
 
 
     **Choose an Example File** 
@@ -143,7 +143,7 @@ DuckLink Hardware and Firmware Assembly
 
     Finally, upload this code to the Duck device by hitting the right-pointing arrow in the top left corner. 
 
-    ![Upload firmware](./assets/images/arduino_upload.png "Upload firmware")
+    ![Upload firmware](https://www.project-owl.com/assets/wiki/arduino_upload.png "Upload firmware")
 
 
     This will show a lot of activity in the console, and if successful will say complete. If this process fails for any reason, contact us and we can help debug whatever is going wrong.
@@ -154,7 +154,7 @@ DuckLink Hardware and Firmware Assembly
 
     Finished Duck:
 
-    ![Running duck example](./assets/images/setup.png "Running duck example")
+    ![Running duck example](https://www.project-owl.com/assets/wiki/setup.png "Running duck example")
 
 2. Upload the firmware OTA
 
