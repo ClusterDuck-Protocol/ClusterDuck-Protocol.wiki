@@ -17,7 +17,7 @@
    - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio)
        - [Installing ClusterDuck-Protocol global](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#installing-clusterduck-protocol-global)
        - [Installing ClusterDuck-Protocol for project only](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#installing-clusterduck-protocol-for-project-only)
-    - [Installing the Firmware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#install-the-firmware)
+- [Instal the ClusterDuck Protocol](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
        - [Install ClusterDuck Protocol](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#install-clusterduck-protocol)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
 - [FAQs](#faqs)
