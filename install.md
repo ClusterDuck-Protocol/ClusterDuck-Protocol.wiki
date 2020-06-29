@@ -1,4 +1,4 @@
-#### Add ESP32 Board Library
+### Add ESP32 Board Library
 
 1. Open Arduino
 1. Go to Preferences, and in the “Additional Boards Manager URLs” please add the following string:
@@ -8,11 +8,12 @@
 
     ![Add additional boards to Arduino](./assets/images/arduino_boards.png "Arduino Boards")
 
+
 ### Install ClusterDuck Protocol
 
 ###### Using the Library Manager “COMING SOON”
 
-## Importing as a .zip Library
+#### Importing as a .zip Library
 
 In the Arduino IDE, navigate to _Sketch > Include Library > Add .ZIP Library_. At the top of the drop down list, select the option to "Add .ZIP Library".
 
