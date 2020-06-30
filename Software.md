@@ -43,13 +43,13 @@ You will need to clone the ClusterDuck Protocol onto your local machine and incl
 
 You should be able pull new commits directly to this folder in your Arduino library.
 
-#### Add required libraries
+### Add required libraries
 
 The required libraries to work with the ClusterDuck protocol can be installed in multiple ways. There is a folder in the source code that is called “Libraries” and contains all the submodules to work with the ClusterDuck Protocol. Or you can download all the libraries manual and import into Arduino by .zip. Some libraries are available in the Arduino Libraries manager. 
 
 You should be able pull new commits directly to this folder in your Arduino library.
 
-## Installing libraries through Library Manager
+### Installing libraries through Library Manager
 
 Some Libraries can be installed with the Arduino Library manager. 
 
@@ -60,7 +60,7 @@ Go to _Sketch > Include Library > Manage Libraries_:
 * Search for ArduinoJson and install _ArduinoJson by Benoit Blanchon_
 
 
-## Installing libraries by adding .Zip files
+### Installing libraries by adding .Zip files
 
 To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
 
@@ -84,11 +84,27 @@ Go to the following websites and download the Libraries:
 * [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
 
 
-# Load the Heltec ESP32 Board to your Arduino IDE:
+### Load the Heltec ESP32 Board to your Arduino IDE:
 
 In Arduino IDE, select _Tools > Board > Boards Manager_, and in the pop up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
 
 Once the board library is installed, you are ready to use the Arduino IDE.
+
+### DuckLink Hardware Assembly
+
+1. Connect ESP32 board to your computer via USB data cable.
+
+    ![Connected ESP32 board](https://www.project-owl.com/assets/wiki/esp32.jpg "Connected ESP32 board")
+
+1. In Arduino IDE, select Tools > “board” to Heltec_WiFi_LoRa_32
+
+    ![Select the correct board](https://www.project-owl.com/assets/wiki/arduino_heltec.png "Select the correct board")
+
+1. In Arduino IDE, select Tools > “port” to <USB_PORT>
+
+    ![Select the correct port](.https://www.project-owl.com/assets/wiki/arduino_port.png "Select the correct port")
+
+You are almost there. So far you downloaded Arduino IDE and the necessary files to get CDP working. What is left is uploading the firmware to the Ducks.
 
 ***
 
