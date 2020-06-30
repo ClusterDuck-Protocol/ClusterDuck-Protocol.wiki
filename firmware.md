@@ -4,7 +4,7 @@ To create a basic clusterduck (network of ducks) all you need is a PapaDuck and 
 
     At this point you will need to choose what kind of Duck you want to make. There are Examples for different Ducks included in the ClusterDuck Protocol. Go to File -> Examples -> ClusterDuck. 
 
-    ![Using Cluster Duck examples](https://www.project-owl.com/assets/wiki/images/arduino_examples.png)
+    ![Using Cluster Duck examples](https://www.project-owl.com/assets/wiki/arduino_examples.png)
 
 
     **Choose an Example File** 
