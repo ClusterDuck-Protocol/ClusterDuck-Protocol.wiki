@@ -14,6 +14,9 @@
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects#sensorduck)
     - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
     - [Papi (DMS Lite)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/papi-(DMS-Lite))
+- [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
+    - [Captive Portal](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal)
+    - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System-(DPS))
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
 - [Software](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
    - [Arduino IDE](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide)
@@ -28,8 +31,4 @@
 - [API Reference And Quickstart ClusterDuck Protocol](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/api#api-reference-and-quickstart-clusterduck-protocol)
     - [Quick Start](#quick-start)
     - [API](#api)
-- [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
-    - [Captive Portal](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal)
-    - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
-    - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System-(DPS))
 <!-- /MarkdownTOC -->
