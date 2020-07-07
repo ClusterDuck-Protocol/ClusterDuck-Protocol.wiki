@@ -80,160 +80,137 @@ void loop() {
 Now compile and upload to your device. If using a Heltec LoRa ESP32 board you should see a Duck Online message on the LED screen. You can now open your phone or laptop's wifi preferences and connect to the `SOS DuckLink Network`!
 
 
-### API
 
-```c
-setDeviceId(String deviceId, const int formLength)
-```
+## API
+``setDeviceId(String deviceId)``
+- Set device ID that will be used to prevent DDoS (Duck Denial of Service or Duck DoS). Do not leave **deviceId** *null* or as an empty string. Use in ``setup()``.
 
-* Set device ID and captive portal form length. Do not leave deviceId _null_ or as an empty string. formLength defaults to 10. Use in `setup()`.
+``void begin(int baudRate)``
+- Initialize baud rate for serial. Use in ``setup()``.
 
-```c
-void begin(int baudRate)
-```
+``void setupDisplay(String deviceType)``
+- Initializes LED screen on Heltec LoRa ESP32 and configures it to show status, device ID, and the device type. Use in ``setup()``.
 
-* Initialize baud rate for serial. Use in `setup()`.
+``void setupLoRa(long BAND, int SS, int RST, int DI0, int DI1, int TxPower)``
+- Initializes LoRa radio. Default setting is **Heltec LoRa ESP32** pins (**SS** = 18, **RST** = 14, **DI0** = 26, **DI1** = 25). **TxPower** corresponds to the the transmit power of the radio (max value: 20). Use in ``setup()``.
 
-```c
-void setupDisplay(String deviceType)
-```
+``void setFlag(void)``
+- On LoRa packet received set **receivedFlag** to *true* if **enableInterrupt** is *false*.
 
-* Initializes LED screen on Heltec LoRa ESP32 and configures it to show status, device ID, and the device type. Use in `setup()`.
+``void setupWebServer(bool createCaptivePortal = false)``
+- Initializes the websever and routes. Setting **createCaptivePortal** to *true* will make the captive portal automatically pop up on connection. If set to *false*, the captive portal can still be accessed by opening a browser and going to **192.168.1.1**. 
+- */* : **HTTP_GET** : Captive Portal.
+- */formSubmit* : **HTTP_POST** : Collects data from all inputs that have a *name* tag in *html*, turns it into a single *String* with each element separated by a *. Then runs ``sendPayloadStandard(String msg)``.
+- */id* : returns **_deviceId**.
+- */restart* : **HTTP_GET** : Restarts Duck.
+- */mac* : **HTTP_GET** : Returns device's mac address
+- */wifi* : **HTTP_GET** : Portal to change wifi credentials
+- */changeSSID* : **HTTP_POST** : Takes input values with **name** tags equal to **ssid** and **pass**. Uses these values to run ``setupInternet(String SSID, String PASSWORD)``
 
-```c
-void setupLoRa(long BAND, int SS, int RST, int DI0, int TxPower)
-```
+``void setupWifiAp(const char * AP)``
+- Initializes WiFi access point with SSID = **AP**.
 
-* Initializes LoRa radio. If using Heltec LoRa ESP32 set SS to , RST to and DIO to . TxPower corresponds to the the transmit power of the radio (max value: 20). Use in `setup()`.
+``void setupDns()``
+- Initializes DNS server.
 
-```c
-void setupPortal(const char *AP)
+``void setupInternet(String SSID, String PASSWORD)``
+- Connects device to WiFi using supplied credentails.
 
-```
+``int handlePacket()``
+- Takes received LoRa packet and puts data into **transmission**.
 
-* Initializes the captive portal code. \*AP is the value that will be displayed when accessing the wifi settings of devices such as smartphones and laptops. Use in `setup()`.
+``void processPortalRequest()``
+- Handles incoming and active connections to the captive portal. **Required** for runing captive portal. Use in ``loop()``.
 
-```c
-bool runCaptivePortal()
-```
+``void setupDuckLink()``
+- Template for setting up a **DuckLink** device. Use in ``setup()``
 
-* Processes requests coming through the captive portal. Returns `true` if there is a new submission. Use this in your `loop()` function to run continuously.
+``void runDuckLink()``
+- Template for running core functionality of a **DuckLink**. Use in ``loop()``.
 
-```c
-void setupDuckLink()
-```
+``void setupDetect()``
+- Template for settuing up a **DetectorDuck** device. Use in ``setup()``.
 
-* Template for setting up a DuckLink device. Use in `setup()`
+``void runDetect()``
+- Template for running core functionality of a **DetectorDuck**. Use in ``loop()``.
 
-```c
-void runDuckLink()
-```
+``void setupMamaDuck()``
+- Template for setting up a **MamaDuck** device. Use in ``setup()``.
 
-* Template for running core functionality of a DuckLink. Use in `loop()`.
+``void runMamaDuck()``
+- Template for running core functionality of a **MamaDuck**. Use in ``loop()``.
 
-```c
-void setupMamaDuck()
-```
+``void sendPayloadMessage(String msg)``
+- Packages **msg** into a LoRa packet and sends over LoRa. Will automatically set the current device's ID as the sender ID and create a UUID for the message.
 
-* Template for setting up a MamaDuck device. Use in `setup()`.
+``void sendPayloadStandard(String msg, String senderId = "", String messageId = "", String path = "")`` 
+- Similar to and might replace ``sendPayloadMessage()``. **senderId** is the ID of the originator of the message. **messageId** is the UUID of the message. **ms** is the message payload to be sent. **path** is the recorded pathway of the message and is used as a check to prevent the device from sending multiple of the same message.
 
-```c
-void runMamaDuck()
-```
+``void couple(byte byteCode, String outgoing)``
+- Writes data to LoRa packet. **outgoing** is the payload data to be sent. **byteCode** is paired with the **outgoing** so it can be used to identify data on an individual level. Reference ``setDeviceId()`` for byte codes. In addition it writes the **outgoing** length to the LoRa packet.
 
-* Template for running core functionality of a MamaDuck. Use in `loop()`.
+``bool idInPath(String path)``
+- Checks if the **path** contains **deviceId**. Returns bool.
 
-```c
-String * getPortalDataArray()
-```
+``String * getPacketData(int pSize)``
+- Called to iterate through received LoRa packet and return data as an array of Strings.
+- Note: if using standard byte codes it will store **senderId**, **messageId**, **payload**, and **path** in a Packet object. This can be accessed using ``getLastPacket()``
 
-* Returns webserver arguments based on formLength as an array of `Strings`.
+``void restartDuck()``
+- If using the ESP32 architecture, calling this function will reboot the device.
 
-```c
-String getPortalDataString()
-```
+``void reboot(void *)``
+- Used to call ``restartDuck()`` when using a timer
 
-* Returns webserver arguments based on formLength as a single String with arguments separated by *
+``void imAlive(void *)``
+- Used to send a '1' over LoRa on a timer to signify the device is still on and functional.
 
-```c
-void sendPayloadMessage(String msg)
-```
+``String duckMac(boolean format)``
+- Returns the MAC address of the device. Using ``true`` as an argument will return the MAC address formatted using ':'
 
-* Packages msg into a LoRa packet and sends over LoRa. Will automatically set the current device's ID as the sender ID and create a UUID for the message.
+``String uuidCreator()``
+- Returns as String of 8 random characters and numbers
 
-```c
-void sendPayloadStandard(String msg, String senderId = "", String messageId = "", String path = "")
-```
+``String getDeviceId()``
+- Returns the device ID
 
-* Similar to and might replace `sendPayloadMessage()`. senderId is the ID of the originator of the message. messageId is the UUID of the message. ms is the message payload to be sent. path is the recorded pathway of the message and is used as a check to prevent the device from sending multiple of the same message.
+``Packet getLastPacket()``
+- Returns a Packet object containing **senderId**, **messageId**, **payload**, and **path** of last packet received.
+- Note: values are updated after running ``getPacketData()``
 
-```c
-void couple(byte byteCode, String outgoing)
-```
+``volatile bool getFlag()``
+- Returns value of **receivedFlag**.
 
-* Writes data to LoRa packet. outgoing is the payload data to be sent. byteCode is paired with the outgoing so it can be used to identify data on an individual level. Reference `setDeviceId()` for byte codes. In addition it writes the outgoing length to the LoRa packet.
-* Use between a `LoRa.beginPacket()` and `LoRa.endPacket()` (note: `LoRa.endPacket()` will send the LoRa packet)
+``volatile bool getInterrupt()``
+- Returns value of **enableInterrupt**.
 
-```c
-String readMessages(byte mLength)
-```
+``int getRSSI()``
+- Returns RSSI for last packet received.
 
-* Returns a String. Used after `LoRa.read()` to convert LoRa packet into a String.
+``Sting getSSID()``
+- Returns set SSID for wifi credentials.
 
-```c
-bool checkPath(String path)
-```
+``Sting getPassword()``
+- Returns set password for wifi credentials.
 
-* Checks if the path contains deviceId. Returns bool.
+``void flipFlag()``
+- Flips value of bool **receivedFlag**.
 
-```c
-String * getPacketData(int pSize)
-```
+``void flipInterrupt()``
+- Flips value of bool **enableInterrupt**.
 
-* Called to iterate through received LoRa packet and return data as an array of Strings.
-* Note: if using standard byte codes it will store senderId, messageId, payload, and path in a Packet object. This can be accessed using `getLastPacket()`
+``void startReceive()``
+- Starts LoRa receive mode.
 
+``void startTransmit()``
+- Transmits package stored in **transmission**. Resets both **packetIndex** and **transmission**
+- **TODO:** if there is an error sending packet, the packet is deleted. Add functionalilty to retry, but not create infinite loop. Maybe use interrupt.
 
-```c
-void restartDuck()
-```
+``void ping()``
+- Send a ping using byte code **ping_B**.
 
-* If using the ESP32 architecture, calling this function will reboot the device.
+``void setupLED()``
+- Setup channel for RGB LED.
 
-```c
-void reboot(void *)
-
-```
-
-* Used to call `restartDuck()` when using a timer
-
-```c
-void imAlive(void *)
-```
-
-* Used to send a '1' over LoRa on a timer to signify the device is still on and functional.
-
-```c
-String duckMac(boolean format)
-```
-
-* Returns the MAC address of the device. Using `true` as an argument will return the MAC address formatted using ':'
-
-```c
-String uuidCreator()
-```
-
-* Returns as String of 8 random characters and numbers
-
-```c
-String getDeviceId()
-```
-
-* Returns the device ID
-
-```c
-Packet getLastPacket()
-```
-
-* Returns a Packet object containing senderId, messageId, payload, and path of last packet received.
-* Note: values are updated after running `getPacketData()`
+``void setColor(int red, int green, int blue)``
+- Set color of RGB LED, 0-256.
