@@ -29,11 +29,7 @@ $ sudo chmod a+rw /dev/ttyACM0
 
 Make sure that the LoRa board is connected to the computer using a DATA TRANSFER CABLE. Not all cables are created equal. One of the cables transfer data from computer to computer. The other cable just charges devices but cannot transfer/receive data. Make sure you are using a data transfer cable.
 
-### Cloud Errors
 
-#### Data not uploading to the internet
-
-Double check to see if the credentials (network and password) for WiFi are correctly inputted in the credentials.h file. 
 
 
 
