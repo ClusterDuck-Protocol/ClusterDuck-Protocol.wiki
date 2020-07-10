@@ -1,5 +1,6 @@
 # Get Started
-## How to build your own ClsuterDuck Network
+## Building a Simple ClusterDuck Network
+Here we will go over step-by-step on how to build a simple ClusterDuck Network (CDN). A simple CDN consists of only a MamaDuck and a PapaDuck. With these two Ducks, we can generate a small mesh network, send data and collect it. 
 
 
 1. [Acquire ESP32 LoRa Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
