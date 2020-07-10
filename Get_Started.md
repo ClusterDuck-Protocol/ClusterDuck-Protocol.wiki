@@ -13,8 +13,8 @@ Here we will go over step-by-step on how to build a simple ClusterDuck Network (
 [Read the ClusterDuck Protocol (CDP)] to get an understanding on what it does and how it achieves it.
 
 ## Get the Hardware.
-*[List of the hardware we recommend]. These are the minimum hardware we used for a simple CDN and it works.
-*For a simple CDN, we need two Ducks (LoRa boards). (If you want to create a bigger network, you need to have more boards.)
+* [List of the hardware we recommend]. These are the minimum hardware we used for a simple CDN and it works.
+* For a simple CDN, we need two Ducks (LoRa boards). (If you want to create a bigger network, you need to have more boards.)
 
 ## Get the Software
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE and PlatformIO.
