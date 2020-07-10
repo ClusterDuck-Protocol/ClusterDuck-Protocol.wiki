@@ -4,8 +4,8 @@
 
 
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
-[Home](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki)<br/>
-[Get Started](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/get_started)
+- [Home](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki)<br/>
+- [Get Started](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/get_started)
 - [Duck Family](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks)
     - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
     - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
