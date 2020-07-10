@@ -1,4 +1,4 @@
-# Get Started
+# Getting Started
 ## Building a Simple ClusterDuck Network
 Here we will go over step-by-step on how to build a simple ClusterDuck Network (CDN). A simple CDN consists of only a MamaDuck and a PapaDuck. With these two Ducks, we can generate a small mesh network, send data and collect it. 
 
@@ -8,3 +8,27 @@ Here we will go over step-by-step on how to build a simple ClusterDuck Network (
 1. [Install the ClusterDuck Protocol and Its required Libraries](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 1. [Upload the Firmware to the Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 1. Deploy the ClusterDuck Network  
+
+### Read the ClusterDuck Protocol to understand what it does. [LINK]
+### Get the hardware. [LINK]
+1. We need two Ducks (LoRa boards) to create a simple CDN. (If you want to create a bigger network, you need to have more boards.)
+### Get the software [LINK]
+1. We need a compiler to compile and upload code to each of the Ducks
+### Get the ClusterDuck Protocol
+1. Clone CDP from Github [LINK]
+2. Add the Basic Libraries for the CDP
+### Setting up the PapaDuck
+1. Read about the PapaDuck [Link]
+2. Set-up IBM Watson IoT Platform[LINK]
+   - Since PapaDuck communicates with the internet, it needs a cloud platform to connect to. We recommend IBM Watson IoT Platform.
+3. Open PapaDuck example code
+4. If using Arduino:
+Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> PapaDuckExample.ino
+If using PlatformIO:
+Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> platformio.ini
+5. Enter IBM Watson IoT Platform credentials into PapaDuck.
+6. Using a data cable connect a LoRa board to the computer and upload the code into the board
+### Setting up the MamaDuck
+1. Read about the MamaDuck [LINK]
+2. Open MamaDuck example code
+   -Navigate to ClusterDuck-Protocol-examples -> MamaDuckExample -> MamaDuckExample.ino
