@@ -10,11 +10,11 @@ Here we will go over step-by-step on how to build a simple ClusterDuck Network (
 1. Deploy the ClusterDuck Network  
 
 ### Read the ClusterDuck Protocol to understand what it does. [LINK]
-### Get the hardware. [LINK]
-1. We need two Ducks (LoRa boards) to create a simple CDN. (If you want to create a bigger network, you need to have more boards.)
-### Get the software [LINK]
+### Get the Hardware.
+[Click here to get a list of the hardware we recommend]. These are the hardware we used and it works. For a simple CDN, we need two Ducks (LoRa boards). If you want to create a bigger network, you need to have more boards.
+### Get the Software
 1. We need a compiler to compile and upload code to each of the Ducks
-### Get the ClusterDuck Protocol
+### Get the Code from ClusterDuck Protocol
 1. Clone CDP from Github [LINK]
 2. Add the Basic Libraries for the CDP
 ### Setting up the PapaDuck
@@ -32,3 +32,6 @@ Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> platformio.ini
 1. Read about the MamaDuck [LINK]
 2. Open MamaDuck example code
    -Navigate to ClusterDuck-Protocol-examples -> MamaDuckExample -> MamaDuckExample.ino
+
+<!--Links-->
+[Click here to get a list of the hardware we recommend]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware>
