@@ -34,11 +34,16 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
    * Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> PapaDuckExample.ino
    * Enter IBM Watson IoT Platform credentials inside the quotes. [Provide IMAGE]
 5. Using a data cable connect a LoRa board to the computer and upload the code into the board
-
+6. Compile the code into the board.
+That is it. Now you have a PapaDuck connected to the internet. Next is building a MamaDuck to complete the simple CDN.
 ## Setting up the MamaDuck
 1. [Read about the MamaDuck]
 2. Open MamaDuck example code
    -Navigate to ClusterDuck-Protocol-examples -> MamaDuckExample -> MamaDuckExample.ino
+3. Using a data cable connect a LoRa board to the computer and upload the code into the board
+4. Compile the code into the board.
+And that is it! You should have a working ClusterDuck Network.Once again we went through how to build a simple CDN> If you would like to expand that, then you can add more MamaDucks (or DuckLinks) by getting more boards and repeating step 6.
+
 
 <!--Links-->
 [Read the ClusterDuck Protocol (CDP)]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki>
@@ -47,3 +52,4 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 [PlatformIO]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio>
 [Read about the PapaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck>
 [Create IBM Watson IoT Platform]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform>
+[Read about the MamaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck>
