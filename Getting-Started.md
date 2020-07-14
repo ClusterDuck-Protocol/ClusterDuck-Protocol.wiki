@@ -26,19 +26,17 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 2. Add the Basic Libraries for the CDP
 
 ## Setting up the PapaDuck
-1. Read about the PapaDuck [Link]
-2. Set-up IBM Watson IoT Platform[LINK]
-   - Since PapaDuck communicates with the internet, it needs a cloud platform to connect to. We recommend IBM Watson IoT Platform.
+1. [Read about the PapaDuck]
+2. Setting up the PapaDuck requires an additional step compared to the other Ducks. Since PapaDuck communicates with the internet, it needs a cloud platform to connect to. We recommend IBM Watson IoT Platform. 
+   - [Create IBM Watson IoT Platform]
 3. Open PapaDuck example code
-4. If using Arduino:
-Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> PapaDuckExample.ino
-If using PlatformIO:
-Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> platformio.ini
-5. Enter IBM Watson IoT Platform credentials into PapaDuck.
-6. Using a data cable connect a LoRa board to the computer and upload the code into the board
+4. Add your IBM Watson IoT credentials to the PapaDuck code.
+   * Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> PapaDuckExample.ino
+   * Enter IBM Watson IoT Platform credentials inside the quotes. [Provide IMAGE]
+5. Using a data cable connect a LoRa board to the computer and upload the code into the board
 
 ## Setting up the MamaDuck
-1. Read about the MamaDuck [LINK]
+1. [Read about the MamaDuck]
 2. Open MamaDuck example code
    -Navigate to ClusterDuck-Protocol-examples -> MamaDuckExample -> MamaDuckExample.ino
 
@@ -47,3 +45,5 @@ Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> platformio.ini
 [List of the hardware we recommend]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware>
 [Arduino IDE]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide>
 [PlatformIO]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio>
+[Read about the PapaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck>
+[Create IBM Watson IoT Platform]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform>
