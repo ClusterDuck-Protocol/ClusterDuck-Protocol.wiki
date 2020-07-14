@@ -42,7 +42,7 @@ That is it. Now you have a PapaDuck connected to the internet. Next is building 
    -Navigate to ClusterDuck-Protocol-examples -> MamaDuckExample -> MamaDuckExample.ino
 3. Using a data cable connect a LoRa board to the computer and upload the code into the board
 4. Compile the code into the board.
-And that is it! You should have a working ClusterDuck Network.Once again we went through how to build a simple CDN> If you would like to expand that, then you can add more MamaDucks (or DuckLinks) by getting more boards and repeating step 6.
+### And that is it! You should have a working ClusterDuck Network.Once again we went through how to build a simple CDN> If you would like to expand that, then you can add more MamaDucks (or DuckLinks) by getting more boards and repeating step 6.
 
 
 <!--Links-->
