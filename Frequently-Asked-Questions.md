@@ -1,19 +1,19 @@
 
 ## General
 
-#### How many ducks do I need to set-up to test if it works?
+#### How many ducks do I need to set-up a network?
 
-If you only want to test if it works, you need at least two ducks, a papa duck and mama duck. You can have a point to point network with the protocol with just 2 ducks. Adding more ducks will extend the network.
+You only need at least two ducks, a papa duck and mama duck, to set-up a network. With two ducks, you can have a point to point network with the protocol with just 2 ducks. Adding more ducks will extend the network.
 
 ### Errors when compiling
 
-#### fatal error: PubSubClient.h: No such file or directory
+#### _fatal error: PubSubClient.h: No such file or directory_
 
-The cause of this error because the library is missing. To install the library, go to Sketch -> Include Library -> Manage Libraries. In the search box, type PubSub. Find and install PubSubClient by Nick O'Leary. 
+The cause of this error because the library, _PubSubClient.h_,  is missing. To install the library, go to Sketch -> Include Library -> Manage Libraries. In the search box, type PubSub. Find and install PubSubClient by Nick O'Leary. 
 
 #### Multiple libraries were found for "WiFi.h"
 
-This issue occurred because when the program tried to compile, it came across two “Wifi.h” files and was not sure which one to choose. The Wifi.h that is needed is 
+This issue occurred because when the program tried to compile, it came across two “Wifi.h” files and was not sure which one to choose. But this is a warning. It should not be an error. Read the whole error to see if there are other issues.
 
 #### Linux issue with permission denied to port 
 * ser_open(): can't open device "/dev/ttyACM0": Permission denied
