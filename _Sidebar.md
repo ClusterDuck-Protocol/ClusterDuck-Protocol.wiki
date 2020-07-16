@@ -24,7 +24,7 @@
    - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio)
 - [Firmware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
-- [FAQs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq)
+- [FAQs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/frequently-asked-questions)
     - [General](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq#general)
     - [Errors when compiling](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq#errors-when-compiling)
     - [Setup Issues](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq#setup-issues)
