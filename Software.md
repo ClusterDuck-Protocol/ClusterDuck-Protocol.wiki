@@ -1,21 +1,21 @@
-# Software
-The code for the DuckLink is in this Github repository. But before we clone it, we need to make sure that we have a compiler. We recommend two compilers: [Arduino IDE] and [PlatformIO].
+The ClusterDuck Protocol is an Arduino Library developed for ESP32 development boards. To compile and upload the firmware to your arduino board you need a development environment.
+We recommend using the Arduino IDE or the PlatformIO extension for your preferred editor.
 
 ## Arduino IDE
-Arduino IDE is a great place to start. To get set up with Arduino IDE, follow these steps:
+Arduino IDE is a great place to start. Download the Arduino IDE here and get started.
+
 1. Download the [Arduino IDE].
-   * **For MacOS Users Only**: You need to also install the [USB to UART Bridge VCP Driver]. Once installed, make sure Silicon Labs is allowed (go to Mac System Preferences -> Security and Privacy -> General).
-2. Install the necessary libraries for CDP to work
-   * Open Arduino
-   * Go to Preferences, and in the “Additional Boards Manager URLs” please add the following string :
-https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
-![Add additional boards to Arduino](https://www.project-owl.com/assets/wiki/arduino_boards.png "Arduino Boards")
+   * **For MacOS**: You need to install the [USB to UART Bridge VCP Driver]to connect to your development board.
+   Once installed, make sure Silicon Labs has the necessary security preferences. (go to System Preferences -> Security and Privacy -> General 
+   and allow Silicon Labs).
+2. Install the ESP32 core Library
+   * Once installed open the Arduino IDE and go to Preferences.
+   * In the empty box next to the “Additional Boards Manager URLs” please add the following string: `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`
 
 3. Load the Heltec ESP32 Board to your Arduino IDE.
-   * In Arduino IDE, select Tools > Board > Boards Manager, and in the pop up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
+   * In the Arduino IDE, select Tools > Board > Boards Manager, and in the pop-up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
 
-You have completed the installation of the Arduino IDE compiler. Now its time to clone the [ClusterDuck Protocol Repository]. Either download the repository or just type in:
-`git clone https://github.com/Code-and-Response/ClusterDuck-Protocol`
+### Add the necessary libraries 
 
 ### Importing as a .zip Library
 
