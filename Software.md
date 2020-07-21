@@ -16,8 +16,26 @@ Arduino IDE is a great place to start. Download the Arduino IDE here and get sta
    * In the Arduino IDE, select Tools > Board > Boards Manager, and in the pop-up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
 
 ### Add the necessary libraries 
+The next step will be installing the ClusterDuck Protocol and its required libraries. To do this you can clone the CDP onto your local machine or download the library as a .zip file and add it manually.
 
-### Importing as a .zip Library
+### Clone the ClusterDuck Protocol on your Local Machine.
+
+
+1. Open up a terminal or a git command prompt
+1. Clone the ClusterDuck Protocol onto your local machine `git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git`
+1. Next CD into the ClusterDuck-Protocol directory or open it manual
+1. Pull all the Library submodules needed for the Arduino IDE `git submodule update --init --recursive`
+1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/_. **windows** _C:/Users/USER/Documents/Arduino._
+1. Navigate into the `ClusterDuck-Protocol` folder and open `Libraries` folder
+1. Copy all the libraries form the `Libraries` folder
+1. Paste it into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/_.  **windows** _C:/Users/USER/Documents/Arduino._
+1. Open Arduino IDE
+1. You should now be able to see the examples by going to File -> Examples -> ClusterDuck
+
+You should be able to pull new commits directly to this folder in your Arduino library.
+
+
+### Importing as a .zip 
 
 In the Arduino IDE, navigate to _Sketch > Include Library > Add .ZIP Library_. At the top of the drop down list, select the option to "Add .ZIP Library".
 
@@ -28,20 +46,6 @@ Navigate to the downloaded ClusterDuck Protocol Folder and select.
 
 Return to the _Sketch > Include Library menu._ menu. You should now see the library at the bottom of the drop-down menu. It is ready to be used in your sketch. The zip file will have been expanded in the _libraries_ folder in your Arduino sketches directory.
 
-### Manual Install
-
-You will need to clone the ClusterDuck Protocol onto your local machine and include the libraries folder into your local arduino libraries folder.
-
-1. Clone the ClusterDuck Protocol onto your local machine `git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git`
-1. Pull all the Library submodules needed for the Arduino IDE `git submodule update --init --recursive`
-1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/_. **windows** _C:/Users/USER/Documents/Arduino._
-1. Navigate into the `ClusterDuck-Protocol` folder and open `Libraries` folder
-1. Copy all the libraries form the `Libraries` folder
-1. Paste into into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/_.  **windows** _C:/Users/USER/Documents/Arduino._
-1. Open Arduino IDE
-1. You should now be able to see the examples by going to File -> Examples -> ClusterDuck
-
-You should be able pull new commits directly to this folder in your Arduino library.
 
 ### Add required libraries
 
@@ -49,15 +53,7 @@ The required libraries to work with the ClusterDuck protocol can be installed in
 
 You should be able pull new commits directly to this folder in your Arduino library.
 
-### Installing libraries through Library Manager
 
-Some Libraries can be installed with the Arduino Library manager. 
-
-Go to _Sketch > Include Library > Manage Libraries_:
-
-* Search for LoRa and install _LoRa by Sandeep Mistry_
-* Search for u8g2 and install _u8g2 by Oliver_
-* Search for ArduinoJson and install _ArduinoJson by Benoit Blanchon_
 
 
 ### Installing libraries by adding .Zip files
@@ -66,20 +62,13 @@ To add Libraries by zip files. Go to _Sketch > include Library > add .zip Librar
 
 Go to the following websites and download the Libraries:
 
-* [adafruit/Adafruit-BMP085-Library: A powerful but easy to use BMP085/BMP180 Library](https://github.com/adafruit/Adafruit-BMP085-Library)
-* [adafruit/Adafruit_BMP280_Library: Arduino Library for BMP280 sensors](https://github.com/adafruit/Adafruit_BMP280_Library)
+
 * [https://arduinojson.org/v6/doc/installation/](https://arduinojson.org/v6/doc/installation/) Version 6
 * [me-no-dev/AsyncTCP: Async TCP Library for ESP32](https://github.com/me-no-dev/AsyncTCP)
-* [adafruit/DHT-sensor-library: Arduino library for DHT11, DHT22, etc Temperature & Humidity Sensors](https://github.com/adafruit/DHT-sensor-library)
 * [https://github.com/ThingPulse/esp8266-oled-ssd1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
 * [https://github.com/me-no-dev/ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
-* [https://github.com/FastLED/FastLED](https://github.com/FastLED/FastLED)
-* [https://github.com/sandeepmistry/arduino-LoRa](https://github.com/sandeepmistry/arduino-LoRa)
-* [https://github.com/swatish17/MQ7-Library](https://github.com/swatish17/MQ7-Library)
 * [https://github.com/knolleary/pubsubclient](https://github.com/knolleary/pubsubclient)
 * [https://github.com/olikraus/u8g2](https://github.com/olikraus/u8g2)
-* [https://github.com/mkarawacki/wavesharesharpdustsensor](https://github.com/mkarawacki/wavesharesharpdustsensor)
-* [adafruit/Adafruit_Sensor: Common sensor library](https://github.com/adafruit/Adafruit_Sensor)
 * [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer) Version 2.0.1
 * [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
 
