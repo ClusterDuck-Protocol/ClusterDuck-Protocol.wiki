@@ -80,7 +80,7 @@ To add more Libraries go back to _Sketch > include Library > add .zip Library…
 
 You are almost there. So far you downloaded Arduino IDE and the necessary files to get CDP working. What is left is uploading the firmware to the Ducks.
 
-####Prepare the firmware
+#### Prepare the firmware
 
 ***
 
