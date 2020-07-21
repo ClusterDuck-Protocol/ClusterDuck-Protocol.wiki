@@ -17,7 +17,7 @@ In the CDN, there are two methods of communication being utilized, WiFi and LoRa
 The DuckLinks serve as edge nodes that only transmit data. These function as remote sensors or as additional access points to a [Captive Portal]. MamaDucks inherit the same functionality of the DuckLinks, but also receive messages. MamaDucks repeat messages from DuckLinks and other MamaDucks until the message reaches a PapaDuck. PapaDucks are the endpoint of the network where all of the data is collected and can be stored or pushed up to the cloud.
 
 
-![overview](https://www.project-owl.com/assets/CDP-NETWORK-EXPLAIN.jpg)
+![overview](https://www.project-owl.com/assets/wiki/cdp-explain-gif.gif)
 
 
 [Project OWL]: <https://www.project-owl.com/>
