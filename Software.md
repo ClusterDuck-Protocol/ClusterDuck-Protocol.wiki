@@ -18,50 +18,38 @@ Arduino IDE is a great place to start. Download the Arduino IDE here and get sta
 ### Add the necessary libraries 
 The next step will be installing the ClusterDuck Protocol and its required libraries. To do this you can clone the CDP onto your local machine or download the library as a .zip file and add it manually.
 
-### Clone the ClusterDuck Protocol on your Local Machine.
+#### Clone the ClusterDuck Protocol on your Local Machine.
 
 
 1. Open up a terminal or a git command prompt
 1. Clone the ClusterDuck Protocol onto your local machine `git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git`
 1. Next CD into the ClusterDuck-Protocol directory or open it manual
 1. Pull all the Library submodules needed for the Arduino IDE `git submodule update --init --recursive`
-1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/_. **windows** _C:/Users/USER/Documents/Arduino._
+1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/libraries_. **windows** _C:/Users/USER/Documents/Arduino/libraries._
 1. Navigate into the `ClusterDuck-Protocol` folder and open `Libraries` folder
 1. Copy all the libraries form the `Libraries` folder
-1. Paste it into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/_.  **windows** _C:/Users/USER/Documents/Arduino._
+1. Paste it into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/libraries_.  **windows** _C:/Users/USER/Documents/Arduino/libraries._
 1. Open Arduino IDE
 1. You should now be able to see the examples by going to File -> Examples -> ClusterDuck
 
 You should be able to pull new commits directly to this folder in your Arduino library.
 
 
-### Importing as a .zip 
+#### Importing as a .zip 
+You can also add the CDP to the Arduino IDE manual by downloading the CDP as a zip here:
 
 In the Arduino IDE, navigate to _Sketch > Include Library > Add .ZIP Library_. At the top of the drop down list, select the option to "Add .ZIP Library".
 
 ![Add library as zip](https://www.project-owl.com/assets/wiki/add_Library.png "add library to arduino")
 
-Navigate to the downloaded ClusterDuck Protocol Folder and select.
-
 
 Return to the _Sketch > Include Library menu._ menu. You should now see the library at the bottom of the drop-down menu. It is ready to be used in your sketch. The zip file will have been expanded in the _libraries_ folder in your Arduino sketches directory.
 
+Now you have the CDP installed you will need to install its required libraries by manually adding the zip files.
 
-### Add required libraries
+In the next step, you will need to download the zip files of the required libraries.
 
-The required libraries to work with the ClusterDuck protocol can be installed in multiple ways. There is a folder in the source code that is called “Libraries” and contains all the submodules to work with the ClusterDuck Protocol. Or you can download all the libraries manual and import into Arduino by .zip. Some libraries are available in the Arduino Libraries manager. 
-
-You should be able pull new commits directly to this folder in your Arduino library.
-
-
-
-
-### Installing libraries by adding .Zip files
-
-To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
-
-Go to the following websites and download the Libraries:
-
+*note some example files need extra libraries that are linked in the example's directory*
 
 * [https://arduinojson.org/v6/doc/installation/](https://arduinojson.org/v6/doc/installation/) Version 6
 * [me-no-dev/AsyncTCP: Async TCP Library for ESP32](https://github.com/me-no-dev/AsyncTCP)
@@ -72,12 +60,9 @@ Go to the following websites and download the Libraries:
 * [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer) Version 2.0.1
 * [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
 
+To add more Libraries go back to _Sketch > include Library > add .zip Library…_
 
-### Load the Heltec ESP32 Board to your Arduino IDE:
 
-In Arduino IDE, select _Tools > Board > Boards Manager_, and in the pop up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
-
-Once the board library is installed, you are ready to use the Arduino IDE.
 
 ### DuckLink Hardware Assembly
 
@@ -94,6 +79,8 @@ Once the board library is installed, you are ready to use the Arduino IDE.
     ![Select the correct port](.https://www.project-owl.com/assets/wiki/arduino_port.png "Select the correct port")
 
 You are almost there. So far you downloaded Arduino IDE and the necessary files to get CDP working. What is left is uploading the firmware to the Ducks.
+
+####Prepare the firmware
 
 ***
 
