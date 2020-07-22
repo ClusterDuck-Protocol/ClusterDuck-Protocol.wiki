@@ -22,7 +22,9 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 * [PlatformIO]
 
 ## Get the Code from ClusterDuck Protocol
-1. Clone CDP from Github [LINK]
+1. [Get CDP from Github] by downloading or cloning
+   * Download: Click on the green icon labeled "Code" and click "Download Zip"
+   * Clone: In terminal run `git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git`
 2. Add the Basic Libraries for the CDP
 
 ## Setting up the PapaDuck
@@ -50,6 +52,7 @@ That is it. Now you have a PapaDuck connected to the internet. Next is building 
 [List of the hardware we recommend]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware>
 [Arduino IDE]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide>
 [PlatformIO]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio>
+[Get CDP from Github]: <https://github.com/Code-and-Response/ClusterDuck-Protocol>
 [Read about the PapaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck>
 [Create IBM Watson IoT Platform]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform>
 [Read about the MamaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck>
