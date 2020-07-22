@@ -31,8 +31,6 @@ The SensorDuck is a special type of DuckLink that has a specific sensor attached
 
 ***
 
-***
-
 ## DishDuck
 
 Before the DishDuck, the ClusterDuck Network operated where the DuckLinks, MamaDucks, and PapaDucks communicate data with each other using LoRa. To get that data, the PapaDuck has to be connected to the internet so it can push up the data for access. What happens when the PapaDuck loses its connection to the internet? The DishDuck.
