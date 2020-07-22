@@ -10,7 +10,8 @@ Arduino IDE is a great place to start. Download the Arduino IDE here and get sta
    and allow Silicon Labs).
 2. Install the ESP32 core Library
    * Once installed open the Arduino IDE and go to Preferences.
-   * In the empty box next to the “Additional Boards Manager URLs” please add the following string: `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`
+   *Install Board Manager URLs: if you already have a URL in there go to the end, add a comma and then add your URL.
+   * If nothing is in the box and it is empty “Additional Boards Manager URLs” please add the following string: `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`
 
 3. Load the Heltec ESP32 Board to your Arduino IDE.
    * In the Arduino IDE, select Tools > Board > Boards Manager, and in the pop-up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
@@ -23,12 +24,12 @@ The next step will be installing the ClusterDuck Protocol and its required libra
 
 1. Open up a terminal or a git command prompt
 1. Clone the ClusterDuck Protocol onto your local machine `git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git`
-1. Next CD into the ClusterDuck-Protocol directory or open it manual
+1. Next CD into the ClusterDuck-Protocol directory or open it manually
 1. Pull all the Library submodules needed for the Arduino IDE `git submodule update --init --recursive`
 1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/libraries_. **windows** _C:/Users/USER/Documents/Arduino/libraries._
-1. Navigate into the `ClusterDuck-Protocol` folder and open `Libraries` folder
-1. Copy all the libraries form the `Libraries` folder
-1. Paste it into your local Arduino Libraries folder **MacOs** _/Users/USER/Documents/Arduino/libraries_.  **windows** _C:/Users/USER/Documents/Arduino/libraries._
+1. Navigate into the `ClusterDuck-Protocol` folder and open the `Libraries` folder
+1. Copy all the libraries form the ClusterDuck-Protocol `Libraries` folder
+1. Paste it into your local Arduino IDE Libraries folder **MacOs** _/Users/USER/Documents/Arduino/libraries_.  **windows** _C:/Users/USER/Documents/Arduino/libraries._
 1. Open Arduino IDE
 1. You should now be able to see the examples by going to File -> Examples -> ClusterDuck
 
@@ -38,7 +39,7 @@ You should be able to pull new commits directly to this folder in your Arduino l
 #### Importing as a .zip 
 You can also add the CDP to the Arduino IDE manual by downloading the CDP as a zip here:
 
-In the Arduino IDE, navigate to _Sketch > Include Library > Add .ZIP Library_. At the top of the drop down list, select the option to "Add .ZIP Library".
+In the Arduino IDE, navigate to _Sketch > Include Library > Add.ZIP Library_. At the top of the drop-down list, select the option to "Add.ZIP Library".
 
 ![Add library as zip](https://www.project-owl.com/assets/wiki/add_Library.png "add library to arduino")
 
@@ -59,6 +60,7 @@ In the next step, you will need to download the zip files of the required librar
 * [https://github.com/olikraus/u8g2](https://github.com/olikraus/u8g2)
 * [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer) Version 2.0.1
 * [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
+* [IridiumSBD by Mikalhart: Rockblock library](https://github.com/mikalhart/IridiumSBD.git)
 
 To add more Libraries go back to _Sketch > include Library > add .zip Library…_
 
