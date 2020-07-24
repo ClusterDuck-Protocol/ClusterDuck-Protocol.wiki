@@ -10,7 +10,7 @@
     - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
     - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
     - [PapaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck)
-- [Duck projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
+- [Duck projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects)
     - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#DetectorDuck)
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#sensorduck)
     - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
