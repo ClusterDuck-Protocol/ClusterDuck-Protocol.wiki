@@ -5,7 +5,7 @@ We recommend using the Arduino IDE or the PlatformIO extension for your preferre
 Arduino IDE is a great place to start. Download the Arduino IDE here and get started.
 
 1. Download the [Arduino IDE].
-   * **For MacOS**: You need to install the [USB to UART Bridge VCP Driver]to connect to your development board.
+   * **For MacOS**: You need to install the [USB to UART Bridge VCP Driver] to connect to your development board.
    Once installed, make sure Silicon Labs has the necessary security preferences. (go to System Preferences -> Security and Privacy -> General 
    and allow Silicon Labs).
 2. Install the ESP32 core Library
