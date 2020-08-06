@@ -31,7 +31,7 @@ Make sure that the LoRa board is connected to the computer using a DATA TRANSFER
 
 ## Errors When Running the ClusterDuck Network
 
-### Publish to 'client' failed.
+### _Publish to 'client' failed._
 This can be a data packet size issue. Check to see if the PubSubClient library is up-to-date. If it is then go into the PubSubClient.h file and change the parameter value of MQTT_MAX_PACKET_SIZE, from 128 to 256. This increases the data capacity for MQTT. For more details, [check this closed issue]
 
 [check this closed issue]:<https://github.com/Code-and-Response/ClusterDuck-Protocol/issues/116>
