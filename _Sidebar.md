@@ -28,7 +28,7 @@
     - [General](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq#general)
     - [Errors when compiling](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq#errors-when-compiling)
     - [Setup Issues](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq#setup-issues)
-- [API Reference And Quickstart ClusterDuck Protocol](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/api#api-reference-and-quickstart-clusterduck-protocol)
+- [API Reference And Quickstart ClusterDuck Protocol](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/API-And-Quickstart)
     - [Quick Start](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/API-And-Quickstart)
     - [API](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/API-And-Quickstart#api)
 <!-- /MarkdownTOC -->
