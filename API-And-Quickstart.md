@@ -43,7 +43,7 @@ duck.setupDuckLink();
  or
 
 ```c
-duck.setupMamaDuck
+duck.setupMamaDuck();
 ```
 
 can also be used here to setup a MamaDuck, however you cannot use both in the same sketch.
