@@ -15,16 +15,17 @@ Add the necessary libraries
 
 * Clone the ClusterDuck Protocol onto your local machine via git: git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git
 
-* * Next CD into the ClusterDuck-Protocol directory or open it manually
+* Next CD into the ClusterDuck-Protocol directory or open it manually
 
-* * Next you will need to pull all the Library submodules needed for the Arduino IDE. git submodule update --init --recursive 
+* Next you will need to pull all the Library submodules needed for the Arduino IDE. git submodule update --init --recursive 
 
-* * Copy the ClusterDuck-Protocol folder into your local Arduino Libraries folder /Arduino/libraries. 
+* Copy the ClusterDuck-Protocol folder into your local Arduino Libraries folder /Arduino/libraries. 
 
-* * Copy all the libraries form the ClusterDuck-Protocol Libraries folder* 
+* Copy all the libraries form the ClusterDuck-Protocol Libraries folder* 
 Paste it into your local Arduino IDE Libraries folder /Arduino/libraries. 
 ### 
 Open Arduino IDE
 You should now be able to see the examples by going to File -> Examples -> ClusterDuck
 You should be able to pull new commits directly to this folder in your Arduino library.
 
+**# Troubleshooting: **
