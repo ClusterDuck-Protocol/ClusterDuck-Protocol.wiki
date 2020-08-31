@@ -78,7 +78,7 @@ To add more Libraries go back to _Sketch > include Library > add .zip Library…
 
 1. In Arduino IDE, select Tools > “port” to <USB_PORT>
 
-    ![Select the correct port](https://www.project-owl.com/assets/wiki/arduino_port.png "Select the correct port")
+
 
 You are almost there. So far you downloaded Arduino IDE and the necessary files to get CDP working. What is left is uploading the firmware to the Ducks.
 
