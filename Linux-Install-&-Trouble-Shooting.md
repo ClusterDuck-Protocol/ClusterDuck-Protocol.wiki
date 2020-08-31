@@ -1,6 +1,6 @@
 # Linux Install Guide 
 
-Step 1: ## Arduino IDE
+# Step 1: Arduino IDE
 * Download the Arduino [IDE](https://www.arduino.cc/en/Main/Software) to get started.
 
 * Once it has installed you will need to open Arduino IDE and go to Preferences. *Install Board Manager URLs: if you already have a URL in there go to the end, add a comma and then add your URL.
@@ -11,7 +11,7 @@ Step 1: ## Arduino IDE
 * In the Arduino IDE, select Tools > Board > Boards Manager, and in the pop-up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
 Add the necessary libraries
 
-**Step 2: ## Clone ClusterDuck Protocol**
+**Step 2: Clone ClusterDuck Protocol**
 
 * Clone the ClusterDuck Protocol onto your local machine via git: git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git
 
@@ -28,4 +28,4 @@ Open Arduino IDE
 You should now be able to see the examples by going to File -> Examples -> ClusterDuck
 You should be able to pull new commits directly to this folder in your Arduino library.
 
-# Troubleshooting: 
+#Troubleshooting: 
