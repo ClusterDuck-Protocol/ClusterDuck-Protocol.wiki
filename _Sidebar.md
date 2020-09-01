@@ -18,6 +18,7 @@
 - [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
     - [Captive Portal](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal)
     - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System-(DPS))
+    - [DuckApp](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckApp)
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
 - [Software](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
    - [Arduino IDE](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide)
