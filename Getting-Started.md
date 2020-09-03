@@ -22,9 +22,10 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 
 ## Get the Code from ClusterDuck Protocol
 1. [Get CDP from Github] by downloading or cloning
-   * Download: Click on the green icon labeled "Code" and click "Download Zip"
+   * Download: Click on the green icon labeled "Code" -> click "Download Zip" -> Open zip when it finishes downloading
    * Clone: In terminal run `git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git`
-2. Add the Basic Libraries for the CDP
+2. Get the Basic Libraries for the CDP
+   * Copy all libraries from the ClusterDuck-Protocol/Libraries folder and paste it into Documents/Arduino/libraries folder
 
 ## Setting up the PapaDuck
 1. [Read about the PapaDuck]
