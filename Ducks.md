@@ -1,5 +1,5 @@
 ## DuckLink
-These are the basic Ducks of the ClusterDuck Network (CDN). The DuckLinks create a WiFi access point where users can connect to it. It generates a Captive Portal where people can submit their emergencies. The DuckLinks collect that data and transmits it to the MamaDuck using LoRa (915 MHz in the United States, 433 MHz in Europe and Asia). Anyone with a working WiFi device such as a smartphone or laptop can connect to a DuckLink.
+These are the basic Ducks of the ClusterDuck Network (CDN). The DuckLinks create a WiFi access point where users can connect to it. It generates a Captive Portal where people can submit their emergencies. The DuckLinks collect that data and transmits it to the MamaDuck using LoRa (915 MHz in the United States, 868Mhz in Europe and 433 MHz in Asia). Anyone with a working WiFi device such as a smartphone or laptop can connect to a DuckLink.
 
 ***
 
