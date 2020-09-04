@@ -8,7 +8,7 @@
 
   1. Great now we have Python 3 and Arduino IDE installed we are getting closer to completing the environment setup. You will need to install PySerial a dependency for CDP. Install it by running this in a terminal: `pip3 install pyserial`
 
- 1. Now please go and get the ClusterDuck_Automator_for_Linux script. If the .sh is not executable yet you can solve this by running `chmod u+x check_ClusterDuck_dependancies.sh` | Once you have done that run the script by `./check_ClusterDuck_dependancies.sh` it will tell you if you have a clean environment and all the necessary pieces in place. If it does not give you any errors you can now proceed to the install. 
+ 1. Now please go and get the [ClusterDuck_Automator_for_Linux](https://github.com/dmandala/ClusterDuck_Automator_for_Linux). If the .sh is not executable yet you can solve this by running `chmod u+x check_ClusterDuck_dependancies.sh` | Once you have done that run the script by `./check_ClusterDuck_dependancies.sh` it will tell you if you have a clean environment and all the necessary pieces in place. If it does not give you any errors you can now proceed to the install. 
 
  1. To finish up this install run the script again but with install behind it like this: `./check_ClusterDuck_dependancies.sh install` | you should then see that it will clone the latest CDP down and set up all necessary libraries. Once that has completed you are now ready to use the Clusterduck Protocol and flash some ducks. 
 
