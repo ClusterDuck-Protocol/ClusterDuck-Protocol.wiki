@@ -2,8 +2,6 @@ The ClusterDuck Protocol can be looked at as an Arduino Library developed for ES
 
 **We now have a working Linux install guide and script as well as for Mac Os please check those pages out if you are using either of those operating systems as the scripts and guides there make for easy install and setup.**
 
-***
-
 ## Manual (non-script install) Arduino IDE  
 
 1. Download the [Arduino IDE].
@@ -13,8 +11,6 @@ The ClusterDuck Protocol can be looked at as an Arduino Library developed for ES
 
 3. ESP32 Board install for Arduino IDE:
    * In the Arduino IDE, select Tools > Board > Boards Manager, and in the pop-up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
-
-***
 
 ##  ClusterDuck Library Install:
  
@@ -31,9 +27,8 @@ The next step will be installing the ClusterDuck Protocol and its required libra
 
 You should be able to pull new commits directly to this folder in your Arduino library.
 
-***
 
-### DuckLink Hardware Assembly
+## DuckLink Hardware Assembly
 
 1. Connect ESP32 board to your computer via USB data cable.
 
