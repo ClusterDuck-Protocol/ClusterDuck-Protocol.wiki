@@ -52,22 +52,22 @@ To create a basic clusterduck (network of ducks) all you need is a PapaDuck and 
 
     ![Running duck example](https://www.project-owl.com/assets/wiki/setup.png "Running duck example")
 
-2. Upload the firmware OTA
+3. Upload the firmware OTA
 
-    Once you uploaded the firmware via cabel, you can do this also **O**ver**T**he**A**ir.
-    Connect to ducks wifi an then ther are two ways to continue:
+    Once you uploaded the firmware via cable, you can do this also **O**ver**T**he**A**ir.
+    Connect to ducks wifi an then there are two ways to continue:
 
     #### Upload via IDE
 
-    In Platform IO uncommend the "upload_port = duck.local" line in .ini File and use the normal Upload butten (the white arrow at the bottom).
+    In Platform IO uncomment the "upload_port = duck.local" line in .ini File and use the normal Upload button (the white arrow at the bottom).
 
-    In Adruino IDE you can upload your sketch under Tools->Port-><your device>(under the Serial Port Section is the networkn sektion).
+    In Arduino IDE you can upload your sketch under Tools->Port-><your device>(under the Serial Port Section is the network section).
 
-    #### Upload the Binary to Capativ Portal
+    #### Upload the Binary to Captive Portal
 
-    To upload to the Capativ Portal first you need to build a binary file. Then open "duck.local/firmware" and upload the binary.
+    To upload to the Captive Portal first you need to build a binary file. Then open "duck.local/firmware" and upload the binary.
 
-    To create the binary with Platform IO comile your code (the white hook at the bottom). Then you find the binary in the build folder (/.pio/build/<your board>/firmware.bin).
+    To create the binary with Platform IO compile your code (the white hook at the bottom). Then you find the binary in the build folder (/.pio/build/<your board>/firmware.bin).
 
-    To create the binary with Adruino IDE select Sketch->Export Compiled Binary. You will find this next to your sketch.
+    To create the binary with Arduino IDE select Sketch->Export Compiled Binary. You will find this next to your sketch.
 
