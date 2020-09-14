@@ -59,7 +59,7 @@ To create a basic clusterduck (network of ducks) all you need is a PapaDuck and 
 
     #### Upload via IDE
 
-    In Platform IO uncomment the "upload_port = duck.local" line in .ini File and use the normal Upload button (the white arrow at the bottom).
+    In Platform IO uncomment the "upload_port = duck.local" line in .ini file and use the normal Upload button (the white arrow at the bottom).
 
     In Arduino IDE you can upload your sketch under Tools->Port-><your device>(under the Serial Port Section is the network section).
 
