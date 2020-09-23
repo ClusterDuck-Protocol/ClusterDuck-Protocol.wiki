@@ -1,6 +1,3 @@
-	 	 	 	
-
-# Types of Ducks
 Historically there have been three types of ducks, however over time it really has become primarily two types of ducks in use with a specialized third type for extreme low power use.  The historic types are: papa, mama and ducklink, They form a partially-connected mesh network that in some ways can resemble a tree topology.
 The current recommendation is to use only two types of ducks: papa and mama.  The reason is that the ducklinks only send messages, they don’t relay messages and they don’t receive messages.  If you need an extreme low power duck that conserves power, sleeps, wakes ureads some sensors and then sends the data use the Ducklink style duck.  For most use the mama duck is the primary platform.  In order to understand the types of ducks it’s important to have some understanding of the Cluster Duck Protocol on the mesh.
 
