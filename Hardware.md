@@ -11,7 +11,7 @@ The minimal hardware to create a Duck is a microcontroller with a LoRa board, a 
 **Enclosure**: Any plastic box (or 3D print, or even a rubber ducky).
 We made this special [DuckLink Enclosure] to print if you prefer 
 
-Supported Boards
+Known Compatible Boards (many more are out there and need testing)
 * [Heltec Lora ESP32 v2](https://heltec.org/project/wifi-lora-32/)
 
 * [TTGO T-Beam V1.0 w/ NEO-M8N](https://nl.aliexpress.com/item/33047631119.html)
