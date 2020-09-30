@@ -125,7 +125,7 @@ However at the application level you don't need to worry about the low
 level format of the message. You simply call the
 
   ```
-"*int sendData(byte topic, byte data\[\], byte muid\[\])"*
+int sendData(byte topic, byte data\[\], byte muid\[\])
   ```
  
 function with the topic and the data that you want sent. The muid is
