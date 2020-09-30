@@ -5,13 +5,14 @@
 
 
 # The History of Types of Messages
+<p>
 In the past there have been at least 8 different types of messages being
 passed in the network mesh. They were identified by ASCII text strings
 of various lengths and had to be parsed as a string to figure out what
 they were, additionally they were not documented anywhere and could be
 changed by accident when programmers were making changes in the CDP
 libraries.
-
+</p>
 Topic Name | Comments
 ------------ | -------------
  ping  | This is a system message and was not supposed to be uplinked out of the mesh pong  | 
@@ -23,88 +24,85 @@ Topic Name | Comments
  Dust  | Dust concentration from the GP2Y dust sensor |
  MQ&   | Analog gas reading from the MQ7 gas sensor |
   -------- ------------------------------------------------------------------------------
-
-In the case of the captive portal message they had several problems,
-first they were not versioned in any way the could be programmatically
-separated, if at the start of an emergency they were deployed with a
-pages asking about emergency food needs and later it was asked to change
-the page to ask about medical needs, there was no easy way to tell when
-each device was cut over, this could result in mixed data that would
-require a human to manually separate. Also the text data was not
-properly escaped. In the case of the captive portal the code separated
-fields with an "\*" but the code never checked the fields to make sure
+<p>
+In the case of the captive portal message they had several problems.
+First, they were not versioned in any way that could be programmatically
+separated. The pages asked about emergency food needs and later it was asked to change
+the page to ask about medical needs. There was no easy way to tell when
+each device was cut over, which could result in mixed data that would
+require a human to manually separate. Also the text data was not properly escaped. The code separated
+fields with a "\*" but the code never checked the fields to make sure
 the submission did not contain any "\*" which would have broken the
 parser at the far end. Also by using ASCII tags it made the message much
-longer then needs be and with the current LoRa technology messages are
-limited to 256 characters so really should not waste space in the
-message. An example of a status message from the old method is below.
-
-### Old Method Example: 
+longer then it needs to be. Since the current LoRa technology messages are
+limited to 256 characters, space should not be wasted in a
+message. An example of a status message from the old method is below:
+</p>
+#### Old Method Example: 
 ```
 d018avedstatusAara\*Nathee\*726 N Bome
 Street\*Portland\*97217\*503xxxxxxx\*ok\*water\*transportation\*food\*inspection\*firstaid\*shelter\*2\*2\*\*1
 cat 1 dog\*No additional comments\* \* LEN:182
 ```
-</br>
-That is one long ASCII line, at the beginning of the line is a duck
+<p>
+That is one long ASCII line. At the beginning of the line is a duck
 identifier, topic type and then the message created from the captive
-portal on that specific duck. If the captive portal changed the data
-would change but it was not documented anywhere. So if anyone
-accidentally changed the page, it could make the data useless.
-
+portal on that specific duck. If the captive portal changed, the data
+would change but it would not be documented anywhere. So if anyone
+accidentally changed the page, the data could become useless.
+</p>
+<p>
 As a quick experiment the message was re-coded into a more compressed
-format. All string info on the captive web portal page was converted to
+format: all string info on the captive web portal page was converted to
 pascal style strings[^1^](#fn1){#fnref1 .footnote-ref}, any radio
-buttons and check boxes are stored in bit fields, massively compressing
+buttons and check boxes are stored in bit fields. This format massively compressed
 the string length with no data loss.
-</br>
+</p>
 
-### Example of New Method:
+#### Example of New Method:
 ```
 d018avedAaraNathee726 N Bome StreetPortland97217?31841 1 cat 1 dogNo
 additional comments
 ```
 
-Because it is using binary bit fields the string in a text file looks a
+Because it is using binary bit fields, the string in a text file looks a
 bit odd but it can be easily re-expanded programmatically. The new
-string length is 95 characters long and no chance of losing data because
+string length is 95 characters long and there is no chance of losing data because
 someone entered a "\*" as part of their data. The radio buttons were:
-are you ok or emergency, and the radio button were do you need: water,
-transportation, food, inspection, firstaid, shelter. Finally a count was
-requested of how many people are present (adults, children, seniors);
-this was converted by a technique called bit shifting which allows us to
+are you ok or emergency, do you need: water,
+transportation, food, inspection, first-aid, shelter. Finally a count was
+requested of how many people are present (adults, children, seniors).
+This was converted by a technique called bit shifting which allows us to
 fit 3 numbers into one 16 bit number. The Adult count were shifted 10
 bits to the left, the children count were shifted 5 bits to the left and
 seniors added on the end. By doing this we can account for 31 adults, 31
-children and 31 seniors present. Likely quite a lot higher then needed.
+children and 31 seniors present which is more than enough.
 Instead of 7+ characters we were able to encode the numbers into 2
-characters.
+characters!
 
 But this is all old history. To save space and to codify message
 handling and standardize how messages are handled in the future we have
-a new method as the CDP library code has been changed.
+a new method since the CDP library code has been changed.
 
 #  New Cluster Duck Message Handling
 
-The new method is standardized, compressed and topics are now single
+The new method is standardized, compressed, and topics are now single
 binary characters that can encode up to 256 different topics. Certain
 topic numbers are reserved for system messages like "are you alive"
-(PING), and "yes I'm alive" (PONG) messages and will never be used by
+(PING), and "yes I'm alive" (PONG) and will never be used by
 any applications. The new message handler will reject any system topics.
-Remember because of the mesh and the speed of the mesh it is important
-to keep messages as short as possible. This will help to keep from
-overloading the mesh and losing messages. ***NOTE***, just because 255
-topics sounds like a large number and will ***"never"*** be exhausted,
-that is not the case. It is best if the message topics are used
-frugally, and only added when the topics are really different or you
-can't combine things via business logic. Some examples will be provided
-in this document.
+It is important to keep messages as short as possible. This will help to keep from
+overloading the mesh and losing messages. ***Just because 255
+topics sounds like a large number it still can be exhausted.***
+It is best practice if the message topics are used
+frugally, and ***only*** added when the topics are really different or you
+can't combine things via business logic. (Some examples will be provided
+in this document.)
 
-Unless you are going to be working in the CDP libraries sending messages
-has been greatly simplified, you will interact with primarily two
+Sending messages has been greatly simplified for the CDP (if customizations are not needed). Using the CDP you will interact with primarily two
 fields: the Topic and the message data. Still it is good to have an
 understanding of messages are formed, most of the information below is
-informational only, you won't interact with it normally.
+informational only and you won't interact with it normally.
 
 ### New Message Format:
 ------------------
