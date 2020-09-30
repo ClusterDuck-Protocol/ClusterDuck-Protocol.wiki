@@ -1,8 +1,7 @@
-# <div align="center">
-<br/> ClusterDuck Protocol's Message Handling 
-<br/> Author: David Mandala  
-</div>
+# <div align="center"> <br> ClusterDuck Protocol's Message Handling  </div>  
+## <div align="center"> Author: David Mandala  </div><br>
 
+<br>
 
 ## The History of Types of Messages
 <p>
