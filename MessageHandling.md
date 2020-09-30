@@ -7,13 +7,14 @@
 # The History of Types of Messages
 <p>
 In the past there have been at least 8 different types of messages being
-passed in the network mesh. They were identified by ASCII text strings
+passed in the mesh network. They were identified by ASCII text strings
 of various lengths and had to be parsed as a string to figure out what
 they were, additionally they were not documented anywhere and could be
 changed by accident when programmers were making changes in the CDP
 libraries.
 </p>
 <p>
+
 Topic Name | Comments
 ------------ | -------------
  ping  | This is a system message and was not supposed to be uplinked out of the mesh pong  | 
@@ -24,7 +25,7 @@ Topic Name | Comments
  DHT   | Humidity and temperature from the DHT11 sensor |
  Dust  | Dust concentration from the GP2Y dust sensor |
  MQ&   | Analog gas reading from the MQ7 gas sensor |
-  -------- ------------------------------------------------------------------------------
+
 </p>
 <p>
 In the case of the captive portal message they had several problems.
@@ -40,12 +41,14 @@ longer then it needs to be. Since the current LoRa technology messages are
 limited to 256 characters, space should not be wasted in a
 message. An example of a status message from the old method is below:
 </p>
+
 #### Old Method Example: 
 ```
 d018avedstatusAara\*Nathee\*726 N Bome
 Street\*Portland\*97217\*503xxxxxxx\*ok\*water\*transportation\*food\*inspection\*firstaid\*shelter\*2\*2\*\*1
 cat 1 dog\*No additional comments\* \* LEN:182
 ```
+
 <p>
 That is one long ASCII line. At the beginning of the line is a duck
 identifier, topic type and then the message created from the captive
@@ -67,6 +70,7 @@ d018avedAaraNathee726 N Bome StreetPortland97217?31841 1 cat 1 dogNo
 additional comments
 ```
 
+<p>
 Because it is using binary bit fields, the string in a text file looks a
 bit odd but it can be easily re-expanded programmatically. The new
 string length is 95 characters long and there is no chance of losing data because
@@ -81,51 +85,58 @@ seniors added on the end. By doing this we can account for 31 adults, 31
 children and 31 seniors present which is more than enough.
 Instead of 7+ characters we were able to encode the numbers into 2
 characters!
-
+</p>
+<p>
 But this is all old history. To save space and to codify message
 handling and standardize how messages are handled in the future we have
 a new method since the CDP library code has been changed.
+</p>
+<br>
 
-#  New Cluster Duck Message Handling
+#  New ClusterDuck Protocol's Message Handling
 
+<p>
 The new method is standardized, compressed, and topics are now single
 binary characters that can encode up to 256 different topics. Certain
 topic numbers are reserved for system messages like "are you alive"
 (PING), and "yes I'm alive" (PONG) and will never be used by
 any applications. The new message handler will reject any system topics.
 It is important to keep messages as short as possible. This will help to keep from
-overloading the mesh and losing messages. ***Just because 255
-topics sounds like a large number it still can be exhausted.***
+overloading the mesh and losing messages. Just because 255 topics sounds like a large number it still can be exhausted.
 It is best practice if the message topics are used
-frugally, and ***only*** added when the topics are really different or you
+frugally, and only added when the topics are really different or you
 can't combine things via business logic. (Some examples will be provided
 in this document.)
+</p>
 
+<p>
 Sending messages has been greatly simplified for the CDP (if customizations are not needed). Using the CDP you will interact with primarily two
 fields: the Topic and the message data. Still it is good to have an
 understanding of messages are formed, most of the information below is
 informational only and you won't interact with it normally.
+</p>
 
-### New Message Format:
-------------------
+### New Message Format
 
 Here is the layout of the new message system:
 
-![](Pictures/10000201000005B4000002E0E337CAED98BBE545.png)Certain fields
-are not accessible via business logic and that is intentional. The DUID
+![](Pictures/10000201000005B4000002E0E337CAED98BBE545.png)
+
+<p>
+Certain fields are not accessible via business logic and that is intentional. The DUID
 and the MUID can not be changed via the application level, though the
 application level can get access to the last messages MUID and there are
 times that can be very useful and will be explained later in this
 document.
+</p>
 
-### How the Application Layer sends data:
-------------------------------------
+### How the Application Layer Sends Data
 
-However at the application level you don't need to worry about the low
-level format of the message. You simply call the
+At the application level you don't need to worry about the low
+level format of the message. So you simply call the sendData
 
   ```
-int sendData(byte topic, byte data[], byte muid[])
+sendData(byte topic, byte data[], byte muid[])
   ```
  
 function with the topic and the data that you want sent. The muid is
