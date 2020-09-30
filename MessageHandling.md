@@ -1,10 +1,10 @@
-<div align="center">
+# <div align="center">
 <br/> ClusterDuck Protocol's Message Handling 
 <br/> Author: David Mandala  
 </div>
 
 
-# The History of Types of Messages
+## The History of Types of Messages
 <p>
 In the past there have been at least 8 different types of messages being
 passed in the mesh network. They were identified by ASCII text strings
@@ -93,7 +93,7 @@ a new method since the CDP library code has been changed.
 </p>
 <br>
 
-#  New ClusterDuck Protocol's Message Handling
+##  New ClusterDuck Protocol's Message Handling
 
 <p>
 The new method is standardized, compressed, and topics are now single
@@ -116,7 +116,7 @@ understanding of messages are formed, most of the information below is
 informational only and you won't interact with it normally.
 </p>
 
-### New Message Format
+#### New Message Format
 
 Here is the layout of the new message system:
 
@@ -130,7 +130,7 @@ times that can be very useful and will be explained later in this
 document.
 </p>
 
-### How the Application Layer Sends Data
+#### How the Application Layer Sends Data
 
 At the application level you don't need to worry about the low
 level format of the message. So you simply call the sendData
@@ -153,7 +153,7 @@ libraries reserve the first 0x0F values for system messages and are not
 allowed to be used by application messages. Everything above the
 reserved numbers are available for application use.
 
-### Example of poor System Topics:
+#### Example of poor System Topics:
 
 **Below is a table of the old topics and what their ID numbers could be,
 however this is not the recommended format:**
@@ -175,7 +175,7 @@ Topic ID#| Topic Name | Comments
 sensors you use up topic space for no good reason. With bit of thought
 you can use less topic's up and combine data types.**
 
-### Recommended System Topics:
+#### Recommended System Topics:
 Topic ID#| Topic Name | Comments 
 ------------ | ------------- |------------- 
   0x00       | Not used currently |System message reserved for future use.
@@ -199,7 +199,7 @@ is in your data. The CDP libraries define what is at the "system" layer
 not the business logic application layer, that is the application
 developers problem.**
 
-### Data Examples:
+#### Data Examples:
 
 Before jumping into the examples below, a quick remember, the
 application data chunk of the message is just that "it's under the
@@ -215,7 +215,8 @@ status, captive portal messages, gps and sensor data can be in many
 different formats and treating them with a "sub topic" ID system to save
 system level topics makes a lot of sense.
 
-### Using the message area to encode different data layouts: 
+#### Using the message area to encode different data layouts 
+
 At the first byte of the data section we add a "sub topic" byte that
 can identify which sensor the rest of the data is from (again this is
 controlled by the application not the CDP libraries). Then by having a
@@ -225,7 +226,8 @@ message and you know how to decode the rest of the message. Because of
 this you can if desired apply techniques that can compress the data in
 the message (more about that below).
 
-### First Sensor Example:
+#### First Sensor Example
+
 By designing the message data area like the higher level system
 message format it is quite possible to extend the 0x13 topic to
 contain 256 different sensors that can been easily determined in the
@@ -241,7 +243,7 @@ do you really need to send the temp if it has not changed since the last
 message that can be easily decoded but only sends data that has
 changed.
 
-###  Possible Sub-Topics for sensors:
+#### Possible Sub-Topics for sensors:
 Sensor ID#| Sensor Data | Comments 
 ------------ | ------------- |------------- 
   0x00 | Not used currently | Reserved for future use.
@@ -292,7 +294,7 @@ Humidity, Pressure, they just pack in if something is not sent.**
 Now clearly this example is somewhat made up, at most you only save 4
 bytes, but if you had 20 sensors this could be quite a savings.
 
-### Second Sensor Example:
+#### Second Sensor Example:
 
 _**The definition of the ***dust*** data transmission format (example)**_
 The format below is an example for sending Sensor ID type 0x03 (dust)
@@ -334,7 +336,7 @@ the idea.* *Again how* ***YOU store YOUR data is your choice**, this is
 just an example of how you can use one system topic to send many
 different types of sensor data.
 
-### Example of a Captive Portal Message:
+#### Example of a Captive Portal Message:
 
 As explained above in the sensor data examples you can do much the
 same thing for captive portal data and be able to have many different
@@ -353,7 +355,7 @@ application program control not the system level CDP libraries, this
 example shows a possible way to save system level topics and be able to
 have 256 different potential web pages used at the same time. 
 
-### _Possible Sub-Topics for captive web portal pages_
+#### _Possible Sub-Topics for captive web portal pages_
 
 CPP#| Web Page Version | Comments 
 ------------ | ------------- |------------- 
@@ -363,7 +365,7 @@ CPP#| Web Page Version | Comments
   0x03 | Is flooding in progress  | Simple form attempting to quickly gather info on flooding
   0x04 | CERT Quick Search Damage page   | This page will have an associated GPS message sent immediately after sending this page.
 
-### Captive Portal Web Page 0x01 data fields
+#### Captive Portal Web Page 0x01 data fields
 
 The format below is for sending Captive Portal Web page type 0x01 data
 in a message block. It is an example of how data could be put into the
@@ -394,7 +396,7 @@ Name | Type |
   Comments          |                Variable Length Characters
   --------------------------------- --------------------------------------
 
-### The definition of the ***captive portal web page 0x01*** transmission format (example)
+#### The definition of the ***captive portal web page 0x01*** transmission format (example)
 
 The first problem with this web page is that there are no constraints on
 the text field input and there was no error checking on the web page
@@ -473,9 +475,9 @@ application then looks for a GPS message around that time in the DB
 checking the second field for a matching MUID and once found you have
 the matching messages together. So how could it work.
 
-### *The definition of the ***GPS*** ***0x1****2*** transmission format (example)*
+#### *The definition of the ***GPS*** ***0x1****2*** transmission format (example)*
 
-### Possible Sub-Topics for ***GPS messages***
+#### Possible Sub-Topics for ***GPS messages***
 CPP #|GPS Message Version | Comments 
 ------------ | ------------- |------------- 
   0x00 |  Not used currently          |        Reserved for future use.
