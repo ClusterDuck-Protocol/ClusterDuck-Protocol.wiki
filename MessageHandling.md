@@ -351,7 +351,6 @@ CPP#| Web Page Version | Comments
   0x02 |   Services Needed?       | Simple form attempting to understand what services and food is currently needed?
   0x03 | Is flooding in progress  | Simple form attempting to quickly gather info on flooding
   0x04 | CERT Quick Search Damage page   | This page will have an associated GPS message sent immediately after sending this page.
--
 
 ### Captive Portal Web Page 0x01 data fields
 
