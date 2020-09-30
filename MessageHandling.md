@@ -13,6 +13,7 @@ they were, additionally they were not documented anywhere and could be
 changed by accident when programmers were making changes in the CDP
 libraries.
 </p>
+<p>
 Topic Name | Comments
 ------------ | -------------
  ping  | This is a system message and was not supposed to be uplinked out of the mesh pong  | 
@@ -24,6 +25,7 @@ Topic Name | Comments
  Dust  | Dust concentration from the GP2Y dust sensor |
  MQ&   | Analog gas reading from the MQ7 gas sensor |
   -------- ------------------------------------------------------------------------------
+</p>
 <p>
 In the case of the captive portal message they had several problems.
 First, they were not versioned in any way that could be programmatically
