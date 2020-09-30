@@ -1,5 +1,5 @@
 <div align="center">
-<br/> Cluster Duck Message Handling 
+<br/> ClusterDuck Protocol's Message Handling 
 <br/> Author: David Mandala  
 </div>
 
