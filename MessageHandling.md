@@ -1,5 +1,5 @@
 # ClusterDuck Protocol's Message Handling 
- Author: David Mandala [Github](https://github.com/dmandala)
+ Author: David Mandala [Github](https://github.com/dmandala) [LinkedIn](https://www.linkedin.com/in/david-mandala-01810b/)
 <br>
 
 ## The History of Types of Messages
