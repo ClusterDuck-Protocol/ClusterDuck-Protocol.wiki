@@ -119,7 +119,7 @@ informational only and you won't interact with it normally.
 
 Here is the layout of the new message system:
 
-![](Pictures/10000201000005B4000002E0E337CAED98BBE545.png)
+![](https://www.project-owl.com/assets/DuckMessageFormat.png)
 
 <p>
 Certain fields are not accessible via business logic and that is intentional. The DUID
