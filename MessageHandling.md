@@ -173,8 +173,8 @@ Topic ID#| Topic Name | Comments
 
 <p>
 The problem with the above format is that as you add more and more
-sensors you use up topic space for no good reason. With bit of thought
-you can use less topic's up and combine data types.**
+sensors you use up topic space for no good reason. With a bit of thought,
+you can use fewer topics up and combine data types.
 </p>
 
 #### Recommended System Topics:
@@ -192,8 +192,8 @@ Topic ID#| Topic Name | Comments
   0x15-0xFF  |   TBD                   |Allocated as needed, they are allocated by the CDP library team, it is critical to conserve space and use it properly.
 
 <p>
-By combining all of the Captive Portal Messages and Sensor data into single topics you save the critical topic space for your application whether it be for a business or a personal project. You do have to use business logic to determine what is in your data packet. The CDP libraries define what is at the "system" layer
-not the business logic application layer. It is the job of the application developer to determine
+By combining all of the Captive Portal Messages and Sensor data into single topics you save the critical topic space for your application whether it be for a business or a personal project. You do have to use <ins>business logic</ins> to determine what is in your data packet. The CDP libraries define what is at the "system" layer
+not the <ins>business logic application layer</ins>. It is the job of the application developer to determine
 how to send its user case data. 
 </p>
 
@@ -525,11 +525,5 @@ to craft the necessary sub-topics and use them.
 
 
 ------------------------------------------------------------------------
-
-1.  ::: {#fn1}
-    Pascal style strings have 1 byte to store the length of the string
-    and then the string. This allows packing fields together with no
-    separators since you know exactly when the next string
-    starts.[↩](#fnref1){.footnote-back}
-    :::
-:::
+**Footnote:**
+* Pascal style strings have 1 byte to store the length of the string and then the string. This allows packing fields together with no separators since you know exactly when the next string starts.
