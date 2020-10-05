@@ -130,32 +130,34 @@ document.
 </p>
 
 #### How the Application Layer Sends Data
-
+<p>
 At the application level you don't need to worry about the low
-level format of the message. So you simply call the sendData
+level format of the message. So you simply call the sendData function with the topic and the data that you want sent.
 
   ```
 sendData(byte topic, byte data[], byte muid[])
   ```
  
-function with the topic and the data that you want sent. The muid is
-not normally used, after the message is sent, and you check the return
-of sendData, the value of MUID will be the MUID that was used in your
-message. The MUID can be useful in linking sequential messages that were
+The value of MUID is not important to fill in because the MUID is generated from the initial Duck it originated from. The MUID can be useful in linking sequential messages that were
 too big to be sent as a single message, that will be explained later in
 this document.
+</p>
 
+<p>
 With the topic field being a byte in length you can store up to 256
 "topic" types in the field. This sounds like a lot of topics but they
 can be used up quite rapidly if you don't think about it. The CDP
 libraries reserve the first 0x0F values for system messages and are not
 allowed to be used by application messages. Everything above the
 reserved numbers are available for application use.
+</p>
 
-#### Example of poor System Topics:
+#### Example of Poor System Topics:
 
-**Below is a table of the old topics and what their ID numbers could be,
-however this is not the recommended format:**
+<p>
+Below is a table of the old topics and what its ID numbers could be.
+This is not the recommended format:
+</p>
 
 Topic ID#| Topic Name | Comments 
 ------------ | ------------- |------------- 
@@ -169,10 +171,12 @@ Topic ID#| Topic Name | Comments
  0x13   | DHT | Humidity and temperature from the DHT11 sensor
  0x14   | DUST | Dust concentration from the GP2Y dust sensor
  0x15   | MQ7  | Analog gas reading from the MQ7 gas sensor
------------ -----------------------------------------------------------
-**The problem with the above format is that as you add more and more
+
+<p>
+The problem with the above format is that as you add more and more
 sensors you use up topic space for no good reason. With bit of thought
 you can use less topic's up and combine data types.**
+</p>
 
 #### Recommended System Topics:
 Topic ID#| Topic Name | Comments 
@@ -187,24 +191,26 @@ Topic ID#| Topic Name | Comments
   0x13       | Sensor Data            |Data from any kind of sensor attached to a duck.
   0x14       | Alert                  |Any message that should be given immediate attention.
   0x15-0xFF  |   TBD                   |Allocated as needed, they are allocated by the CDP library team, it is critical to conserve space and use it properly.
-------------------------------------------------------------------------------------------------------
-By combining all of the Captive Portal Messages and Sensor data into
-single topics you save the critical topic space but you do have to use*
-***business logic*** *to then determine what is in* *your* *data
-packet.* *Several examples will be shown below, these are recommended
-good practices, but since it's in the* ***business logic application
-layer*** *not mandatory, you can invent your own methods of knowing what
-is in your data. The CDP libraries define what is at the "system" layer
-not the business logic application layer, that is the application
-developers problem.**
 
-#### Data Examples:
+<p>
+By combining all of the Captive Portal Messages and Sensor data into single topics you save the critical topic space for your application whether it be for a business or a personal project. You do have to use business logic to determine what is in your data packet. The CDP libraries define what is at the "system" layer
+not the business logic application layer. It is the job of the application developer to determine
+how to send its user case data. 
+</p>
 
-Before jumping into the examples below, a quick remember, the
+## Data Examples
+
+<p>
+Several examples will be shown below, these are recommended
+good practices but not mandatory. You can invent your own methods of knowing what
+is in your data. 
+</p>
+
+Before jumping into the examples below, a quick reminder, the
 application data chunk of the message is just that "it's under the
 control of the business application, not the CDP libraries". The designs
 below are not part of the CDP libraries and do not have to be followed.
-However, the have been used many times in the past and are well tried
+However, they have been used many times in the past and are well tried
 methods. Really the key here is that you need easy ways to know what
 your data packet contains.
 
@@ -214,7 +220,7 @@ status, captive portal messages, gps and sensor data can be in many
 different formats and treating them with a "sub topic" ID system to save
 system level topics makes a lot of sense.
 
-#### Using the message area to encode different data layouts 
+### Using the Message Area to Encode Different Data Layouts 
 
 At the first byte of the data section we add a "sub topic" byte that
 can identify which sensor the rest of the data is from (again this is
@@ -274,15 +280,18 @@ Worst case the packet is 6 bytes long if all data is new or all data
 has changed since the last packet. The data packet would look something
 like (represented in hex):
 
+```
 ****0x050x0****7****0x230x640x044C*** *= All fields, first sending or*
 *all* *changed.**
-
+```
+```
 ****0x050x0****5****x230x044C*** *= Temp and Pressure, Humidity did not
 change.**
-
+```
+```
 ****0x050x00*** *= No fields, no changes.* *You know the duck is
 alive.**
-
+```
 **So when the packet arrives the first thing you do is check the first
 byte,* *in this case it tells you that you are dealing with BMP/DHT
 data,* *that tell you for format to decode the rest of the string.*
