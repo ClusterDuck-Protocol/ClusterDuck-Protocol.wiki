@@ -222,37 +222,36 @@ system level topics makes a lot of sense.
 
 ### Using the Message Area to Encode Different Data Layouts 
 
-At the first byte of the data section we add a "sub topic" byte that
-can identify which sensor the rest of the data is from (again this is
-controlled by the application not the CDP libraries). Then by having a
+As the first byte of the data, we add a "sub topic" byte that
+can identify which sensor the data is coming from (this is
+controlled by the application not the CDP). By having a
 predefined rigid format for each sub topic type you can always extract
-the data. At the far end you simply look at the first byte in the
-message and you know how to decode the rest of the message. Because of
-this you can if desired apply techniques that can compress the data in
-the message (more about that below).
+the data. In other words, you simply look at the first byte in the
+message and depending what byte it is, you know how to decode the rest of the message. This format also allows data compression.
 
 #### First Sensor Example
-
-By designing the message data area like the higher level system
+<p>
+By designing the message data like the higher level system
 message format it is quite possible to extend the 0x13 topic to
-contain 256 different sensors that can been easily determined in the
+contain 256 different sensors that can be easily determined in the
 database the data is sent to. How do we do this?
+</p>
 
- *Do you need to actually send that data over and over*
-
-Another thing to think about is do you need to always send the data
+<p>
+Something to think about: Do you need to always send the data
 from the sensor? Say you are sending the data once every 15 minutes, and
 you are sending temp, humidity and barometric pressure in each packet,
 do you really need to send the temp if it has not changed since the last
-15 minutes? Same with the other data. By careful design you can sent a
+15 minutes? Same with the other data. By careful design you can send a
 message that can be easily decoded but only sends data that has
 changed.
+</p>
 
 #### Possible Sub-Topics for sensors:
 Sensor ID#| Sensor Data | Comments 
 ------------ | ------------- |------------- 
   0x00 | Not used currently | Reserved for future use.
-  0x01 |  BMP               | Temperature and pressure data from the BMP180/280 sensors
+  0x01 | BMP               | Temperature and pressure data from the BMP180/280 sensors
   0x02 | DHT                | Humidity and temperature from the DHT11 sensor
   0x03 | Dust               | Dust concentration from the GP2Y dust sensor
   0x04 | MQ7                | Analog gas reading from the MQ7 gas sensor
@@ -280,27 +279,22 @@ Worst case the packet is 6 bytes long if all data is new or all data
 has changed since the last packet. The data packet would look something
 like (represented in hex):
 
-```
-****0x050x0****7****0x230x640x044C*** *= All fields, first sending or*
-*all* *changed.**
-```
-```
-****0x050x0****5****x230x044C*** *= Temp and Pressure, Humidity did not
-change.**
-```
-```
-****0x050x00*** *= No fields, no changes.* *You know the duck is
-alive.**
-```
-**So when the packet arrives the first thing you do is check the first
-byte,* *in this case it tells you that you are dealing with BMP/DHT
-data,* *that tell you for format to decode the rest of the string.*
-*Depending on the bit field you will know how many values that are
-actually in the data. The order never changes, it's always Temp,
-Humidity, Pressure, they just pack in if something is not sent.**
+`****0x050x0****7****0x230x640x044C*** *= All fields, first sending or**all* *changed.**`
 
+`****0x050x0****5****x230x044C*** *= Temp and Pressure, Humidity did not change.**`
+
+`****0x050x00*** *= No fields, no changes.* *You know the duck is alive.**`
+
+<p>
+So when the packet arrives the first thing is to check the first
+byte. The first byte in tells you that you are dealing with BMP/DHT
+data. Now that you know you what type of data it is, you can format rest of the string. Depending on the bit field you will know how many values that are actually in the data. The order never changes, it's always Temp, Humidity, Pressure, they just pack in if something is not sent.
+</p>
+
+<p>
 Now clearly this example is somewhat made up, at most you only save 4
-bytes, but if you had 20 sensors this could be quite a savings.
+bytes, but just imagine the byte savings if you had 20+ sensors!
+</p>
 
 #### Second Sensor Example:
 
@@ -321,11 +315,10 @@ Dust level|   2 bytes| Dust value from 0 -- 600 ug/m3
 In this case the packet is 3 bytes long, the data is sent
 every time. The data packet would look something like (represented in
 hex):
-****0x0****3****0x0****0ff*** *= All fields sent,* *dust value 255
-ug/m3.**
 
-****0x0****3****0x****0258*** *= All fields sent,* *dust value 600
-ug/m3.**
+`****0x0****3****0x0****0ff*** *= All fields sent,* *dust value 255ug/m3.**`
+
+`****0x0****3****0x****0258*** *= All fields sent,* *dust value 600ug/m3.**`
 
 You could have added a bit field to tell if the data was sent or not
 but for a 2 byte field adding half again its size to avoid sending the
@@ -411,7 +404,7 @@ the text field input and there was no error checking on the web page
 processing converting the submitted web page into a message. If the
 first field had been miss used and had 300 characters in it the message
 would have never gotten through. If each of the variable length
-charachter (varchar) fields had 40 characters in the the message never
+character (varchar) fields had 40 characters in the the message never
 would have been sent. But that is an old problem, in the new system it
 is quite possible to have as many different web pages as you need, and
 submit them with their own web page id code. Now they can be processed
