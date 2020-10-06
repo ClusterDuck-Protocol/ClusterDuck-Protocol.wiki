@@ -228,7 +228,6 @@ predefined rigid format for each sub topic type you can always extract
 the data. In other words, you simply look at the first byte in the
 message and depending what byte it is, you know how to decode the rest of the message. This format also allows data compression.
 
-#### First Sensor Example
 <p>
 By designing the message data like the higher level system
 message format it is quite possible to extend the 0x13 topic to
@@ -256,7 +255,8 @@ Sensor ID#| Sensor Data | Comments
   0x04 | MQ7                | Analog gas reading from the MQ7 gas sensor
   0x05 | BMP/DHT            | Data from both a BMP and DHT sensor
 
-_**The definition of the BMP/DHT data transmission format (example)**_
+
+### First Example: BMP/DHT Sensor Data Transmission
 
 The format below is an example for sending Sensor ID type 0x05 (BMP/DHT)
 data in a message block. (*Again this is under application program
@@ -278,11 +278,11 @@ Worst case the packet is 6 bytes long if all data is new or all data
 has changed since the last packet. The data packet would look something
 like (represented in hex):
 
-`****0x050x0****7****0x230x640x044C*** *= All fields, first sending or**all* *changed.**`
+`0x050x070x230x640x044C` = All fields, first sending or all changed
 
-`****0x050x0****5****x230x044C*** *= Temp and Pressure, Humidity did not change.**`
+`0x050x05x230x044C` = Temp and Pressure, Humidity did not change
 
-`****0x050x00*** *= No fields, no changes.* *You know the duck is alive.**`
+`0x050x00`= No fields, no changes. You know the duck is alive
 
 <p>
 So when the packet arrives the first thing is to check the first
@@ -295,9 +295,8 @@ Now clearly this example is somewhat made up, at most you only save 4
 bytes, but just imagine the byte savings if you had 20+ sensors!
 </p>
 
-#### Second Sensor Example:
+### Second Example: Dust Sensor Data Transmission
 
-_**The definition of the ***dust*** data transmission format (example)**_
 The format below is an example for sending Sensor ID type 0x03 (dust)
 data in a message block. (*Again this is under application program
 control not CDP libraries.*) It is an example of how data could be put
