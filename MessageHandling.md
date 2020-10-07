@@ -314,9 +314,9 @@ In this case the packet is 3 bytes long, the data is sent
 every time. The data packet would look something like (represented in
 hex):
 
-`****0x0****3****0x0****0ff*** *= All fields sent,* *dust value 255ug/m3.**`
+`0x030x00ff` = All fields sent, dust value 255ug/m3.
 
-`****0x0****3****0x****0258*** *= All fields sent,* *dust value 600ug/m3.**`
+`0x030x0258` = All fields sent, dust value 600ug/m3.
 
 You could have added a bit field to tell if the data was sent or not
 but for a 2 byte field adding half again its size to avoid sending the
