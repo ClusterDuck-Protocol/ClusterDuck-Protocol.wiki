@@ -4,17 +4,9 @@ We recommend using the Arduino IDE or the PlatformIO extension for your preferre
 ## Arduino IDE
 Arduino IDE is a great place to start. Download the Arduino IDE here and get started.
 
-1. Download the [Arduino IDE].
-   * **For MacOS**: You need to install the [USB to UART Bridge VCP Driver] to connect to your development board.
-   Once installed, make sure Silicon Labs has the necessary security preferences. (go to System Preferences -> Security and Privacy -> General 
-   and allow Silicon Labs).
-2. Install the ESP32 core Library
-   * Once installed open the Arduino IDE and go to Preferences.
-   *Install Board Manager URLs: if you already have a URL in there go to the end, add a comma and then add your URL.
-   * If nothing is in the box and it is empty “Additional Boards Manager URLs” please add the following string: `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json`
-
-3. Load the Heltec ESP32 Board to your Arduino IDE.
-   * In the Arduino IDE, select Tools > Board > Boards Manager, and in the pop-up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
+ [Manual Install](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide)
+ [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
+ [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 
 ### Add the necessary libraries 
 The next step will be installing the ClusterDuck Protocol and its required libraries. To do this you can clone the CDP onto your local machine or download the library as a .zip file and add it manually.
