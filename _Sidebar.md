@@ -27,6 +27,7 @@
    - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio)
 - [Firmware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
+- [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
 - [FAQs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/frequently-asked-questions)
     - [General](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/faq#general)
