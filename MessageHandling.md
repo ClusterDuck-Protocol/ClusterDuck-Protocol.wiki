@@ -158,18 +158,7 @@ Below is a table of the old topics and what its ID numbers could be.
 This is not the recommended format:
 </p>
 
-Topic ID#| Topic Name | Comments 
------------- | ------------- |------------- 
- 0x00   | Not used currently  | System message reserved for future use.
- 0x01   | Ping messages       | System message reserved.
- 0x02   | Pong messages       | System message reserved.
- 0x03 - 0x0F | Not used currently | System message reserved for future use.
- 0x10   |  Status | Currently a catch all topic
- 0x11   | GPS | for GPS \`lat,long\` data
- 0x12   | BMP | Temperature and pressure data from the BMP180/280 sensors
- 0x13   | DHT | Humidity and temperature from the DHT11 sensor
- 0x14   | DUST | Dust concentration from the GP2Y dust sensor
- 0x15   | MQ7  | Analog gas reading from the MQ7 gas sensor
+![](https://www.project-owl.com/assets/wiki/wiki_two.png)
 
 <p>
 The problem with the above format is that as you add more and more
