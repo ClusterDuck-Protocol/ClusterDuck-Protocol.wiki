@@ -178,18 +178,7 @@ you can use fewer topics up and combine data types.
 </p>
 
 #### Recommended System Topics:
-Topic ID#| Topic Name | Comments 
------------- | ------------- |------------- 
-  0x00       | Not used currently |System message reserved for future use.
-  0x01       | Ping messages      |System message reserved.
-  0x02       | Pong messages      |System message reserved.
-  0x03 - 0x0F | Not used currently |System message reserved for future use.
-  0x10       | Status             |Currently a catch all topic
-  0x11       | Captive Portal Message |Used only for CPM data
-  0x12       | location               |for GPS \`lat,long\` data
-  0x13       | Sensor Data            |Data from any kind of sensor attached to a duck.
-  0x14       | Alert                  |Any message that should be given immediate attention.
-  0x15-0xFF  |   TBD                   |Allocated as needed, they are allocated by the CDP library team, it is critical to conserve space and use it properly.
+![portal](https://www.project-owl.com/assets/wiki/wiki_three.png)properly.
 
 <p>
 By combining all of the Captive Portal Messages and Sensor data into single topics you save the critical topic space for your application whether it be for a business or a personal project. You do have to use <ins>business logic</ins> to determine what is in your data packet. The CDP libraries define what is at the "system" layer
