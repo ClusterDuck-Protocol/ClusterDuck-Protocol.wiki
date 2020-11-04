@@ -373,27 +373,7 @@ bytes know what is in the data and the format of that data for easy
 extraction.
 
 **The web page has the following fields it in:**
-Name | Type |
------------- | ------------- 
-  First Name |                    Variable Length Characters (varchar)
-  Last Name  |                       Variable Length Characters
-  Address    |                       Variable Length Characters
-  City       |                       Variable Length Characters
-  Zip Code   |                       Variable Length Characters
-  Phone Number |                      Variable Length Characters
-  Current Status: Emergency or OK |  Radio Button
-  Needs: Water |                      Checkbox
-  Needs: Transportation |            Checkbox
-  Needs: Food |                      Checkbox
-  Needs: Inspection |                Checkbox
-  Needs: First Aid  |                Checkbox
-  Needs: Shelter    |                Checkbox
-  People: Adults    |                Variable Length Characters
-  People: Children  |               Variable Length Characters
-  People: Elderly   |                Variable Length Characters
-  Pets              |                Variable Length Characters
-  Comments          |                Variable Length Characters
-  --------------------------------- --------------------------------------
+![portal](https://www.project-owl.com/assets/wiki/wiki_one.png)
 
 #### The definition of the ***captive portal web page 0x01*** transmission format (example)
 
