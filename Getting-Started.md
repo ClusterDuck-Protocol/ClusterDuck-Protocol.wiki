@@ -21,11 +21,19 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 * [PlatformIO]
 
 ## Get the Code from ClusterDuck Protocol
-1. [Get CDP from Github] by downloading or cloning
-   * Download: Click on the green icon labeled "Code" -> click "Download Zip" -> Open zip when it finishes downloading
-   * Clone: In terminal run `git clone https://github.com/Code-and-Response/ClusterDuck-Protocol.git`
-2. Get the Basic Libraries for the CDP
-   * Copy all libraries from the ClusterDuck-Protocol/Libraries folder and paste it into Documents/Arduino/libraries folder
+1. Open up a terminal or a git command prompt
+1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
+1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder 
+* **MacOs** _/Users/USER/Documents/Arduino/libraries_. 
+* **windows** _C:/Users/USER/Documents/Arduino/libraries._
+4. Navigate into the `ClusterDuck-Protocol` folder and open the `Libraries` folder
+5. Copy all the libraries form the ClusterDuck-Protocol `Libraries` folder and
+Paste it into your local Arduino IDE Libraries folder 
+* **MacOs** _/Users/USER/Documents/Arduino/libraries_.  
+* **windows** _C:/Users/USER/Documents/Arduino/libraries._
+6. Open Arduino IDE
+7. You should now be able to see the examples by going to File -> Examples -> ClusterDuck Protocol
+
 
 ## Setting up the PapaDuck
 1. [Read about the PapaDuck]
