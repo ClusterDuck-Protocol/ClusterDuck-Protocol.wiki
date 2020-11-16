@@ -20,7 +20,9 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 * [Arduino IDE]
 * [PlatformIO]
 
-## Get the Code from ClusterDuck Protocol
+## Install 
+#### Arduino IDE
+
 1. Open up a terminal or a git command prompt
 1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
 1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder 
@@ -40,18 +42,21 @@ Paste it into your local Arduino IDE Libraries folder
 2. Setting up the PapaDuck requires an additional step compared to the other Ducks. Since PapaDuck communicates with the internet, it needs a cloud platform to connect to. We recommend IBM Watson IoT Platform. 
    - [Create IBM Watson IoT Platform]
 3. Open PapaDuck example code
+* Open the Arduino IDE and go to File -> Examples -> ClusterDuck Protocol -> 1.Ducks -> PapaDuckExample
 4. Add your IBM Watson IoT credentials to the PapaDuck code.
    * Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> PapaDuckExample.ino
    * Enter IBM Watson IoT Platform credentials inside the quotes. [Provide IMAGE]
 5. Using a data cable connect a LoRa board to the computer and upload the code into the board
 6. Compile the code into the board.
 That is it. Now you have a PapaDuck connected to the internet. Next is building a MamaDuck to complete the simple CDN.
+
 ## Setting up the MamaDuck
 1. [Read about the MamaDuck]
 2. Open MamaDuck example code
-   -Navigate to ClusterDuck-Protocol-examples -> MamaDuckExample -> MamaDuckExample.ino
+* Open the Arduino IDE and go to File -> Examples -> ClusterDuck Protocol -> 1.Ducks -> MamaDuckExample
 3. Using a data cable connect a LoRa board to the computer and upload the code into the board
 4. Compile the code into the board.
+
 #### And that is it! You should have a working ClusterDuck Network. Once again we went through how to build a simple CDN. If you would like to expand that, then you can add more MamaDucks (or DuckLinks) by getting more boards and repeating "Setting up the MamaDuck".
 
 
