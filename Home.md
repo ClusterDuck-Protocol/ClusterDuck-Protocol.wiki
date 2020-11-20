@@ -1,11 +1,11 @@
 ![](https://github.com/Code-and-Response/ClusterDuck-Protocol/raw/master/docs/assets/images/cdp.png)
 
-# Welcome to the ClusterDuck Protocol!
+# Welcome to the ClusterDuck Protocol (CDP)!
 This is a firmware for Internet-of-Things electronics devices that utilizes LoRa (Long Range radio), Bluetooth, WiFi, and a variety of sensor integrations.  This customizable technology gives you the ability to set up ad-hoc networks for sensors or communications in areas where connectivity may be degraded.
 
 You might be here for one of several reasons:
 * I want to make my first Duck!  [Get Started](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/getting-started)
-* I kinda know what's going on, and I want to understand data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
+* I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 
 Or, read more about the foundation and how the ClusterDuck Protocol was brought to life.
 
