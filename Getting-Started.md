@@ -64,7 +64,7 @@ That is it. Now you have a PapaDuck connected to the internet. Next is building 
 <!--Links-->
 [Read the ClusterDuck Protocol (CDP)]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki>
 [List of the hardware we recommend]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware>
-[Arduino IDE]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide>
+[Arduino IDE]: <https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/software#arduino-ide>
 [PlatformIO]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio>
 [Get CDP from Github]: <https://github.com/Code-and-Response/ClusterDuck-Protocol>
 [Read about the PapaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck>
