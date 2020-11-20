@@ -11,8 +11,9 @@ When the ClusterDuck Protocol was first developed there existed three types of d
 
 **All Ducks can be built from of a variety of electronics.  See [list of hardware](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) for more information.**
 
-## How does the mesh work currently. 
-### Papa Duck function on the mesh
+![duck border](https://i.imgur.com/Qk8gces.jpg)
+
+## The PapaDuck
 The papa duck is the uplink, it receives messages from the mesh from any source, and uplinks them out of the mesh either into the Internet, to a local lan or to a blind serial port.  That is their primary function.  They could have some sensors or a GPS etc.  But they do not relay data in the mesh, only uplink data out of the mesh.  Warning DO NOT OVERLOAD the mesh, if the mesh gets overloaded, messages can be lost.
 Mama Duck functions on the mesh
 The mama duck is an interesting device, it serves many functions, it’s first primary function is a mesh reflector, that is it receives messages from the mesh and if it has not already seen the message it will forward it on the mesh.  If it has already seen the message it drops the message and does not forward it a second or more times.
