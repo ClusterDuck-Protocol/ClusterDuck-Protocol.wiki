@@ -33,6 +33,8 @@ Paste it into your local Arduino IDE Libraries folder
 You should be able to pull new commits directly to this folder in your Arduino library.
 
 
+***
+
 ### Importing as a .zip 
 You can also add the CDP to the Arduino IDE manual by downloading the CDP as a zip here:
 
