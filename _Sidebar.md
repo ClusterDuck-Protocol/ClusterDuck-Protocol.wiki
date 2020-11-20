@@ -21,7 +21,7 @@
  - [DuckApp](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckApp)
 
 ## The Ducks 🦆🐣
-- [Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
+- [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
     - [DuckLink](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#ducklink)
     - [MamaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#mamaduck)
     - [PapaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#papaduck)
