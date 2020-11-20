@@ -40,5 +40,5 @@
 ## Developer resources
 - [Quick Start](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/API-And-Quickstart)
 - [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
-- [API](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/API-And-Quickstart#api)
+- [API](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 <!-- /MarkdownTOC -->
