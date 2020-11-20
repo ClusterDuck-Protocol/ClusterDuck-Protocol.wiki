@@ -1,4 +1,4 @@
-![logo](https://github.com/Code-and-Response/ClusterDuck-Protocol/blob/master/docs/assets/images/cdp.png)
+![logo](https://i.imgur.com/u9TIoVb.png)
 
 ## ClusterDuck Protocol
 
