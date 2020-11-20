@@ -1,6 +1,5 @@
 ![](https://github.com/Code-and-Response/ClusterDuck-Protocol/blob/master/doc/assets/images/CDP_LOGO_small.png)
 
-
 ## What is it?
 In 2017 Hurricane Maria, a category-5 hurricane, hit Puerto Rico and wreaked havoc on the island. Not only did it destroy people’s homes but also people’s ways of communicating. Cell towers and generators were destroyed leaving people not able to communicate with anybody. Communication is very crucial during a crisis. Without communications civilians cannot reach out for help nor can responders reach out to civilians for critical, life-saving information.
 
