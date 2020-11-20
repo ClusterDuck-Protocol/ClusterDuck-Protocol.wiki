@@ -44,6 +44,8 @@ The DishDuck is a PapaDuck with an additional device attached to itself called t
 ![](https://www.project-owl.com/assets/iridium_explain.jpg)
 
 
+
+## DMS LITE
 Now that we have the network set up. How do we see that data? We can use the Data Management System Lite Version or DMS-Lite. The DMS-Lite is an open source platform that anybody can use to see the data coming through from the clusterduck network.  
 
 [DMS LITE](https://github.com/Project-Owl/dms-lite)
