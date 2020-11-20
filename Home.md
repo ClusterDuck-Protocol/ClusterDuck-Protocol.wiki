@@ -11,7 +11,7 @@ You might be here looking for information on some key concepts:
 * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 * Just give me the API stuff. [CDP API Documentation](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 
-![wiki-section-border](https://i.imgur.com/Qk8gces.jpg)
+![wiki-section-border](https://i.imgur.com/YXloe0R.jpg)
 
 ## Why did we make the ClusterDuck Protocol?
 ![Hurricane Maria 2017](https://i.imgur.com/q5PAIbj.jpg)
