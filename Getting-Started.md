@@ -1,4 +1,5 @@
 ![Building some Ducks](https://i.imgur.com/iK2V3rQ.jpg)
+![duck border](https://i.imgur.com/Qk8gces.jpg)
 ## Let's Build Some Ducks!
 In this section we will go over step-by-step how to acquire the needed hardware and software, upload the ClusterDuck Protocol firmware to a device, and ultimately how to assemble several Ducks into a simple ClusterDuck Network (CDN). A simple CDN consists of a MamaDuck and a PapaDuck ([Read about the Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)). With these two Ducks, we can generate a small network, connect to it with our phones, send data, and collect it. 
 <!--
@@ -9,8 +10,6 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 1. [Upload the Firmware to the Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 1. Deploy the ClusterDuck Network  
 -->
-
-![duck border](https://i.imgur.com/Qk8gces.jpg)
 
 ## Get the Hardware
 * [List of hardware we have used and tested.](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware). There are several electronics boards we have used and tested.  While there are many we have tested and can confirm work, there may be many others that work we have not yet tried.  Some examples of hardware you can use to create a Duck:
