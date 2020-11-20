@@ -1,4 +1,4 @@
-![logo](https://i.imgur.com/u9TIoVb.png)
+![logo](https://i.imgur.com/zPCqiHo.png)
 
 ## ClusterDuck Protocol
 
