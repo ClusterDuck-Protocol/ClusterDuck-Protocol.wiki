@@ -1,6 +1,5 @@
 ![logo](https://i.imgur.com/zPCqiHo.png)
 
-### CDP Wiki Topics
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
  [What is the ClusterDuck Protocol?](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki)<br/>
 
