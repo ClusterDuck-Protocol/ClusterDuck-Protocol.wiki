@@ -1,5 +1,6 @@
 ![Duck Family](https://i.imgur.com/r6wx2TG.jpg)
 ![duck border](https://i.imgur.com/Qk8gces.jpg)
+## The Original Duck Family
 When the ClusterDuck Protocol was first developed there existed three types of ducks:  MamaDucks, PapaDucks, and DuckLinks. However, over time primarily two types of Ducks are utilized (MamaDucks and PapaDucks) with a specialized third type (DuckLinks) for extreme low power use and edge sensors.
 
 The current recommendation is to use only two types of ducks: papa and mama.  The reason is that the ducklinks only send messages, they don’t relay messages and they don’t receive messages.  If you need an extreme low power duck that conserves power, sleeps, wakes ureads some sensors and then sends the data use the Ducklink style duck.  For most use the mama duck is the primary platform.  In order to understand the types of ducks it’s important to have some understanding of the Cluster Duck Protocol on the mesh.
