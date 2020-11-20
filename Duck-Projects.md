@@ -5,7 +5,7 @@ When the CDN is up and running, how would you know if you are in range of the ne
 
 There are a lot of benefits of the DetectorDuck. One of them is when setting up the CDN. it can be difficult to figure out where to deploy a Duck in the field. When deploying a Duck, we need to make sure it is connected fairly well with nearby Ducks. That is where the DetectorDuck comes in and makes sure that Ducks receive adequate signal from other nearby Ducks. It works by broadcasting a ping every 3 seconds and calculates the RSSI value of the pong of the nearest Duck device. 
 
-***
+![duck border](https://i.imgur.com/YXloe0R.jpg)
 
 ## SensorDuck
 
@@ -29,7 +29,10 @@ The SensorDuck is a special type of DuckLink that has a specific sensor attached
 [DHT11]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/DHT11Example
 [MQ7]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/MQ7Example
 
-***
+![duck border](https://i.imgur.com/YXloe0R.jpg)
+
+## DuckEgg
+![Duck Egg Drone](https://i.imgur.com/BjSHzNw.jpg)
 
 ## DishDuck
 
