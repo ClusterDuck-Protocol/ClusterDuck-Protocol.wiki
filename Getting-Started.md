@@ -22,6 +22,7 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 
 ## Install 
 #### Arduino IDE
+After you installed the Arduino IDE follow these steps
 
 1. Open up a terminal or a git command prompt
 1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
