@@ -32,7 +32,7 @@
 - [Firmware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
 
-## FAQ ⁉️
+## FAQ 🤔
 - [FAQs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/frequently-asked-questions)
    
 ## Developer resources 👩🏻‍💻
