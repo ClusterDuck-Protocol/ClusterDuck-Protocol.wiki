@@ -11,9 +11,8 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 -->
 ## Get the Hardware.
 * [List of the hardware we recommend]. These are the minimum hardware we used for a simple CDN and it works.  Some examples of hardware you can use to create a Duck:
-    * Heltec Lora ESP32 v2
-    * TTGO T-Beam V1.0 w/ NEO-M8N
-    * TTGO T-Beam V1.0 w/ NEO-6M
+    * [Heltec LoRa ESP32](https://www.amazon.com/MakerFocus-Development-Bluetooth-0-96inch-Display/dp/B076MSLFC9/ref=sr_1_5)
+    * TTGO T-Beam [TTGO T-Beam ESP32](https://www.amazon.com/TTGO-T-Beam-915Mhz-Wireless-Bluetooth/dp/B07PP7FTCZ/ref=sxts_sxwds-bia-wc-p13n1_0)
 * For a simple CDN, we need two Ducks (LoRa boards). (If you want to create a bigger network, you need to have more boards.)
 
 ## Get the Software
