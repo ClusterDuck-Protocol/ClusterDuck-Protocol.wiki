@@ -14,7 +14,7 @@
     - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#DetectorDuck)
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#sensorduck)
     - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
-    - [Papi (DMS Lite)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/papi-(DMS-Lite))
+    - [Papi (DMS Lite)](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects#DMS-LITE)
 - [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
     - [Captive Portal](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal)
     - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System-(DPS))
