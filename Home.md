@@ -5,6 +5,7 @@ This is a firmware for Internet-of-Things electronics devices that utilizes LoRa
 
 You might be here for one of several reasons:
 * I want to make my first Duck!  [Get Started](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/getting-started)
+* There are types of Ducks?  What is the difference between each?  [Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/ducks)
 * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 
 
