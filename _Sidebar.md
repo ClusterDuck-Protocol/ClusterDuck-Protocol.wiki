@@ -21,7 +21,8 @@
  - [DuckApp](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckApp)
 
 ## Installation
-   
+
+- [Installation Videos] (https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)  
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
 - [Software](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
 - [Arduino IDE](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/software)
