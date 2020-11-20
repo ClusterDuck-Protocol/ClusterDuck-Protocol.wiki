@@ -20,7 +20,7 @@
     - [DuckLink Positioning System (DPS)](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckLink-Positioning-System-(DPS))
  - [DuckApp](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DuckApp)
 
-## Installation
+## Installation ⚙️
 
 - [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)  
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
