@@ -9,7 +9,7 @@ You might be here looking for information on some key concepts:
 * Ok so with this a Duck family what kind of projects are being built?  [Active Duck Projects](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects)
 * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 
-![wiki-section-border](https://i.imgur.com/bacf3do.jpg)
+![wiki-section-border](https://i.imgur.com/Qk8gces.jpg)
 
 ## Why did we make the ClusterDuck Protocol?
 In 2017 Hurricane Maria, a category-5 hurricane, hit Puerto Rico and wreaked havoc on the island. Not only did it destroy people’s homes but also people’s ways of communicating. Cell towers and generators were destroyed leaving people not able to communicate with anybody. Communication is very crucial during a crisis. Without communications civilians cannot reach out for help nor can responders reach out to civilians for critical, life-saving information.
