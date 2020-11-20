@@ -4,7 +4,7 @@ We recommend using the Arduino IDE or the PlatformIO extension for your preferre
 ## Arduino IDE
 Arduino IDE is a great place to start. Download the Arduino IDE here and get started.
 
- [Manual Install](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide)
+ [Manual Install](https://www.arduino.cc/en/software)
 
  [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
 
