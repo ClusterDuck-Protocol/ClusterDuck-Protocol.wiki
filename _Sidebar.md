@@ -6,10 +6,10 @@
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 - [What is the ClusterDuck Protocol?](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki)<br/>
 - [Getting Started](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/getting-started)
-- [Duck Family](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks)
-    - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink)
-    - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck)
-    - [PapaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck)
+- [Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
+    - [DuckLink](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#ducklink)
+    - [MamaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#mamaduck)
+    - [PapaDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#papaduck)
 - [Duck projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects)
     - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#DetectorDuck)
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#sensorduck)
