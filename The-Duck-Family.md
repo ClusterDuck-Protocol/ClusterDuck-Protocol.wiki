@@ -11,6 +11,8 @@ When the ClusterDuck Protocol was first developed there existed three types of d
 
 **All Ducks can be built from of a variety of electronics.  See [list of hardware](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) for more information.**
 
+There are many variants of the primary types of Duck. Any Duck type can have GPS, Real Time Clock or a variety of sensors, though in most cases the MamaDuck is used for sensors, captive portal, and other customization. Any Duck type can use dedicated power, battery power, solar power, wind or a mix of power sources. Some Ducks are optimized for battery or solar operations as they are expected to be in the field when the power grid is out or nonexistent. Any Duck can be placed in a waterproof container and made to float, or may be tethered in trees when infrastructure is missing from disasters. Duck types are further described below.
+
 ![duck border](https://i.imgur.com/Qk8gces.jpg)
 
 ## The PapaDuck
@@ -42,7 +44,6 @@ Other possible functions of the MamaDuck include acting as a variety of sensor f
 - **HopsLink** – MamaDuck with sensors optimized for beer delivery
 - **BluDuck** – MamaDuck optimized to use Bluetooth instead of WiFi for captive portal.
 
-The mesh is currently LoRa only but this may change.  There are many variants of the primary types of duck (papa, mama). Any duck type can have GPS, Real Time Clock or sensors installed, though in most cases the mama gets sensors captive portal, etc. Any duck type can use mains power, battery power, solar, wind or a mix of power sources. Some ducks are optimized for battery or solar operations as they are expected to be in the field when mains power is out and they may be downgraded to a duckling to reduce power comsumption. Any duck can be placed in a waterproof container and made to float, or may be tethered in trees when infrastructure is missing from emergency events. The types are described below.
 
 ## MamaDuck
 A mama duck is the mesh hub of the cluster duck protocol and moves data eventually towards a papa duck, data may hop between several mama ducks before finally getting to a papa duck. Mama ducks are cluster points for ducklings if used (ducklings are never relays) and Mama ducks can have a WiFi radio and serve web pages via it’s captive web portal and can have a wide range of sensors installed.  They send the submitted data into the mesh,  also they relay data further into the mesh to eventually to the papa duck to uplink out of the mesh.
