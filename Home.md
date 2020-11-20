@@ -22,7 +22,7 @@ The [ClusterDuck Protocol] (CDP) was created by [Project OWL] to solve this prob
 Since its creation, the vision for the CDP has grown beyond just servicing people in need after a hurricane to other natural disasters such as earthquakes, wildfires, cellular congestion (large events), sensor networks, and more. Project OWL open-sourced this project in March 2020 so that the CDP can reach the communities that need it as fast as possible and continue to explore new implementations.
 
 ## How does it work?
-![overview](https://i.imgur.com/G3jKXii.gifv)
+![Overview](https://i.imgur.com/G3jKXii.gif)
 To provide communication, the CDP generates an ad-hoc mesh network by deploying IoT devices. We call these devices Ducks and a network of them is called ClusterDuck Network (CDN). There are 3 basic types of Ducks at the heart of CDN: [DuckLink], [MamaDuck], and [PapaDuck]. 
 
 Civilians connect with DuckLinks (without the need to have specific hardware or pre-downloaded software) to submit their emergency message. The DuckLinks communicates that message with the MamaDucks. And the MamaDucks communicate that message with the PapaDuck. The PapaDuck can push the message up to the cloud or store it locally.
