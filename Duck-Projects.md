@@ -34,6 +34,8 @@ The SensorDuck is a special type of DuckLink that has a specific sensor attached
 ## DuckEgg
 ![Duck Egg Drone](https://i.imgur.com/BjSHzNw.jpg)
 
+![duck border](https://i.imgur.com/YXloe0R.jpg)
+
 ## DishDuck
 
 Before the DishDuck, the ClusterDuck Network operated where the DuckLinks, MamaDucks, and PapaDucks communicate data with each other using LoRa. To get that data, the PapaDuck has to be connected to the internet so it can push up the data for access. What happens when the PapaDuck loses its connection to the internet? The DishDuck.
@@ -46,7 +48,7 @@ The DishDuck is a PapaDuck with an additional device attached to itself called t
 
 ![](https://www.project-owl.com/assets/iridium_explain.jpg)
 
-
+![duck border](https://i.imgur.com/YXloe0R.jpg)
 
 ## DMS LITE
 Now that we have the network set up. How do we see that data? We can use the Data Management System Lite Version or DMS-Lite. The DMS-Lite is an open source platform that anybody can use to see the data coming through from the clusterduck network.  
