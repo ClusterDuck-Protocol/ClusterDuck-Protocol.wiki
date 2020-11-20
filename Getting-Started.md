@@ -11,6 +11,10 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 -->
 ## Get the Hardware.
 * [List of the hardware we recommend]. These are the minimum hardware we used for a simple CDN and it works.
+  * Known Compatible Boards (many more are out there and need testing)
+    * Heltec Lora ESP32 v2
+    * TTGO T-Beam V1.0 w/ NEO-M8N
+    * TTGO T-Beam V1.0 w/ NEO-6M
 * For a simple CDN, we need two Ducks (LoRa boards). (If you want to create a bigger network, you need to have more boards.)
 
 ## Get the Software
