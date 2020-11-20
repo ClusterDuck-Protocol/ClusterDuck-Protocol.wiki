@@ -10,7 +10,7 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 1. Deploy the ClusterDuck Network  
 -->
 
-![https://i.imgur.com/Qk8gces.jpg](duck border)
+![duck border](https://i.imgur.com/Qk8gces.jpg)
 
 ## Get the Hardware
 * [List of hardware we have used and tested.](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware). There are several electronics boards we have used and tested.  While there are many we have tested and can confirm work, there may be many others that work we have not yet tried.  Some examples of hardware you can use to create a Duck:
