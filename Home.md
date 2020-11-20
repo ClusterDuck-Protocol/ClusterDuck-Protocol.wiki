@@ -12,6 +12,7 @@ You might be here looking for information on some key concepts:
 ![wiki-section-border](https://i.imgur.com/Qk8gces.jpg)
 
 ## Why did we make the ClusterDuck Protocol?
+![Hurricane Maria 2017](https://i.imgur.com/q5PAIbj.jpg)
 In 2017 Hurricane Maria, a category-5 hurricane, hit Puerto Rico and wreaked havoc on the island. Not only did it destroy people’s homes but also people’s ways of communicating. Cell towers and generators were destroyed leaving people not able to communicate with anybody. Communication is very crucial during a crisis. Without communications civilians cannot reach out for help nor can responders reach out to civilians for critical, life-saving information.
 
 The [ClusterDuck Protocol] (CDP) was created by [Project OWL] to solve this problem. When all infrastructure is down, it restores that 1% of communication that people need to save lives. Civilians can send short messages providing their locations, emergencies, and other information to people who can help them. And local governments and responders can reach out to the public to provide critical information.
