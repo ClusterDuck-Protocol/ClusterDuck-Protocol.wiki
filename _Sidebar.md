@@ -1,7 +1,7 @@
 ![logo](https://i.imgur.com/zPCqiHo.png)
 
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
- [🏠**Home**](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki)<br/>
+ [🏠 **Home**](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki)<br/>
 
 [**Getting Started**](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/getting-started)
 
