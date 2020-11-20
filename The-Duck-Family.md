@@ -9,6 +9,8 @@ When the ClusterDuck Protocol was first developed there existed three types of d
 
 **DuckLink** is an edge network node, typically smaller, lower power, and typically used for occasional sensor readings.
 
+**All Ducks can be built from of a variety of electronics.  See [list of hardware](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) for more information.**
+
 ## How does the mesh work currently. 
 ### Papa Duck function on the mesh
 The papa duck is the uplink, it receives messages from the mesh from any source, and uplinks them out of the mesh either into the Internet, to a local lan or to a blind serial port.  That is their primary function.  They could have some sensors or a GPS etc.  But they do not relay data in the mesh, only uplink data out of the mesh.  Warning DO NOT OVERLOAD the mesh, if the mesh gets overloaded, messages can be lost.
