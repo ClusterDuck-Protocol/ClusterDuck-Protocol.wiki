@@ -14,7 +14,7 @@ When the ClusterDuck Protocol was first developed there existed three types of d
 ![duck border](https://i.imgur.com/Qk8gces.jpg)
 
 ## The PapaDuck
-The PapaDuck is the network gateway or uplink to the world wide web. When the PapaDuck receives a message from any other Duck, it will upload those transmission out of the network either to the internet, to a local area network server, or to a blind serial port.  This network gateway capacity is the primary function.  A PapaDuck could have sensors or a GPS, but it does not relay data throughout the ClusterDuck network (like a MamaDuck does).
+The PapaDuck is the network gateway or uplink to the world wide web. When the PapaDuck receives a message from any other Duck, it will upload those transmission out of the network either to the internet, to a local area network server, or to a blind serial port using MQTT Server uplinks, or TCP/IP protocols.  This network gateway capacity is the primary function.  A PapaDuck could have sensors or a GPS, but it does not relay data throughout the ClusterDuck network (like a MamaDuck does).  
 
 ## The MamaDuck
 Mama Duck functions on the mesh
