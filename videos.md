@@ -1,1 +1,1 @@
-[Imgur](https://i.imgur.com/GBrdEA4.png)
+[![YT](https://img.youtube.com/vi/1LqEP-jQwgU/0.jpg)](https://www.youtube.com/watch?v=1LqEP-jQwgU)
