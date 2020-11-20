@@ -5,6 +5,7 @@ The CDP is a firmware for Internet-of-Things electronics devices that utilizes L
 
 You might be here looking for information on some key concepts:
 * I want to make my first Duck!  [Get Started](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/getting-started)
+* I want to watch some tutorial videos!  [CDP Tutorials](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
 * There are types of Ducks?  What is the difference between each?  [The Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
 * Ok so with this a Duck family what kind of projects are being built?  [Active Duck Projects](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects)
 * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
