@@ -1,9 +1,11 @@
 ![Duck Family](https://i.imgur.com/r6wx2TG.jpg)
 ![duck border](https://i.imgur.com/Qk8gces.jpg)
 ## Meet The Duck Family
-When the ClusterDuck Protocol was first developed there existed three types of ducks:  MamaDucks, PapaDucks, and DuckLinks. However, over time primarily two types of Ducks are utilized (MamaDucks and PapaDucks) with a specialized third type (DuckLinks) for extreme low power use and edge sensors.
+When the ClusterDuck Protocol was first developed there existed three types of ducks:  MamaDucks, PapaDucks, and DuckLinks. However, in most networks we've seen only two types of Ducks are primarily utilized (MamaDucks and PapaDucks) with a specialized third type (DuckLinks) for extreme low power use and edge sensors.
 
-The current recommendation is to use only two types of ducks: papa and mama.  The reason is that the ducklinks only send messages, they don’t relay messages and they don’t receive messages.  If you need an extreme low power duck that conserves power, sleeps, wakes ureads some sensors and then sends the data use the Ducklink style duck.  For most use the mama duck is the primary platform.  In order to understand the types of ducks it’s important to have some understanding of the Cluster Duck Protocol on the mesh.
+**PapaDuck** is a network gateway that forwards activity and data on any ClusterDuck Network up to the cloud.
+**MamaDuck** acts as a network node, repeater, and in some cases a sensor device. The MamaDucks are the core elements that hold together ClusterDuck networks as they grow in size and activity.
+**DuckLink* is an edge network node, typically smaller, lower power, and typically used for occasional sensor readings.
 
 ## How does the mesh work currently. 
 ### Papa Duck function on the mesh
