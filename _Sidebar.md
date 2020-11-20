@@ -22,6 +22,7 @@
 
 ## The Ducks 🦆🐣
 - [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
+- [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
     - [DuckLink](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#ducklink)
     - [MamaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#mamaduck)
     - [PapaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#papaduck)
