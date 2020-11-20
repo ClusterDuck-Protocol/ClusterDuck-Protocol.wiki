@@ -4,7 +4,9 @@
 When the ClusterDuck Protocol was first developed there existed three types of ducks:  MamaDucks, PapaDucks, and DuckLinks. However, in most networks we've seen only two types of Ducks are primarily utilized (MamaDucks and PapaDucks) with a specialized third type (DuckLinks) for extreme low power use and edge sensors.
 
 **PapaDuck** is a network gateway that forwards activity and data on any ClusterDuck Network up to the cloud.
+
 **MamaDuck** acts as a network node, repeater, and in some cases a sensor device. The MamaDucks are the core elements that hold together ClusterDuck networks as they grow in size and activity.
+
 **DuckLink* is an edge network node, typically smaller, lower power, and typically used for occasional sensor readings.
 
 ## How does the mesh work currently. 
