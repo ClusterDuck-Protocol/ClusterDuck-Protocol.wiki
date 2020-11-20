@@ -16,6 +16,14 @@ When the ClusterDuck Protocol was first developed there existed three types of d
 ## The PapaDuck
 The PapaDuck is the network gateway or uplink to the world wide web. When the PapaDuck receives a message from any other Duck, it will upload those transmission out of the network either to the internet, to a local area network server, or to a blind serial port using MQTT Server uplinks or TCP/IP protocols. The recipient server (MQTT or other) can be in the cloud, on a local PC, it doesn't really matter. This network gateway capacity is the primary function.  A PapaDuck could have sensors or a GPS, but it does not relay data throughout the ClusterDuck network (like a MamaDuck does).  
 
+Known Papa Duck Types: 
+MQTT Server uplinks, or mesh to TCP/IP networks
+Papa Duck – mesh to TCP/IP Network/Internet.
+There is a Papi variant that does mesh to local lan, the code bases should be merged, there is very little difference in the code bases.
+**Iridium Duck** – mesh to satellite data to the Internet. Also known as the “Dish Duck”.
+ 	
+**Cell Duck** – mesh to TCP/IP network via GSM or LTE or LTE/IoT data. 
+
 ## The MamaDuck
 Mama Duck functions on the mesh
 The MamaDuck can serve multiple functions and often operates as the core nodes that form a ClusterDuck network. The first primary function is a network repeater or relay, that is to say the MamaDuck receives messages from the network and if it has not already seen the message it will forward it onward.  If a MamaDuck has already forwarded a particular message, the device will drop the message and does not forward it further.  
@@ -24,17 +32,6 @@ A secondary function of the mama duck is to provide a captive web portal over Wi
 
 Other possible functions of the MamaDuck include acting as a variety of sensor foundations for almost any type of application from location (GPS), to temperature, humidity, moisture, air quality, movement, etc.  The Duck can read the sensors and create a message from the data, and again send it out to the network to eventually uplink out of the mesh.
 
-## PapaDuck
-A papa duck is the end of the cluster duck mesh network and uploads the data into either an MQTT server or a local PC via serial port blind data dump. The MQTT server can be in the cloud, on a local PC, it doesn't really matter.  You must have at least 1 papa duck for the Cluster Duck Protocol to function and have data uploaded out of the Cluster Duck mesh. Papa ducks receive data from Mama ducks or ducklings, it is immediately uploaded out of the mesh network. The connection to the real world can be hardwired Ethernet, WiFi, or serial port depending on type of hardware. Papa ducks are the up-link from the mesh network to the rest of the world.
-If you have more than one papa duck in the mesh it is quite possible that you will get duplicate messages because of how the mesh works so be prepared to have to de-duplicate your database or serial data stores.
-Known Papa Duck Types: 
-MQTT Server uplinks, or mesh to TCP/IP networks
-Papa Duck – mesh to TCP/IP Network/Internet.
-There is a Papi variant that does mesh to local lan, the code bases should be merged, there is very little difference in the code bases.
- 	
-**Iridium Duck** – mesh to satellite data to the Internet. Also known as the “Dish Duck”.
- 	
-**Cell Duck** – mesh to TCP/IP network via GSM or LTE or LTE/IoT data. 	
 ### Serial uplinks
 **Papi Duck** – mesh to blind serial out to local PC.
 
