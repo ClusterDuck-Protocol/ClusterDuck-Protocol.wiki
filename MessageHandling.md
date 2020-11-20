@@ -384,14 +384,13 @@ to take it back apart for human consumption.
   Zip code   |           Z Count bytes                    | Zip code string
   P Count    |           1 byte                           | Length of the phone string
   Phone      |           P Count bytes                    | Phone string, if you really want to go crazy parse the string and remove an of the normal extra phone string chars like (, ) or -
-
-  Status     |             1 byte - bit-field               |Bit 1 set if OK, bit 2 set if emergency, can encode up to 8 radio buttons per bit-field
-  Needs      |           1 byte - bit-field                | Bit 1 set needs water, bit 2 set needs transportation, bit 3 set needs food, bit 4 set needs inspection, bit 5 set needs first-aid, bit 6 set needs shelter, bits 7 and 8 unset in this use.
+  Status     |           1 byte - bit-field               |Bit 1 set if OK, bit 2 set if emergency, can encode up to 8 radio buttons per bit-field
+  Needs      |           1 byte - bit-field               | Bit 1 set needs water, bit 2 set needs transportation, bit 3 set needs food, bit 4 set needs inspection, bit 5 set needs first-aid, bit 6 set needs shelter, bits 7 and 8 unset in this use.
   People     |           2 bytes -- left shifted numbers  | Value stored = Adults \<\< 10 \| Children \<\< 5 \| Elderly. This allows up to 31 Adults, 31 Children, and 31 Elderly to be reported in 2 bytes.
-  Pt Count   |           1 byte                          | Length of Pet string
-  Pets       |           Pt Count bytes                  | Pet String
-  AC Count   |           1 byte                          |  Length of Additional comments string
-  Additional Comments |  AC Count bytes                 |   Additional comments string
+  Pt Count   |           1 byte                           | Length of Pet string
+  Pets       |           Pt Count bytes                   | Pet String
+  AC Count   |           1 byte                           |  Length of Additional comments string
+  Additional Comments |  AC Count bytes                   |   Additional comments string
   --------------------- --------------------------------- 
 
 Any web page can be encoded and transmitted, as you build the message
