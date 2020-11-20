@@ -18,7 +18,7 @@ There are many variants of the primary types of Duck. Any Duck type can have GPS
 ## The PapaDuck
 The PapaDuck is the network gateway or uplink to the world wide web. When the PapaDuck receives a message from any other Duck, it will upload those transmission out of the network either to the internet, to a local area network server, or to a blind serial port using MQTT Server uplinks or TCP/IP protocols. The recipient server (MQTT or other) can be in the cloud, on a local PC, it doesn't really matter. This network gateway capacity is the primary function.  A PapaDuck could have sensors or a GPS, but it does not relay data throughout the ClusterDuck network (like a MamaDuck does).  
 
-**Known Papa Duck Types:**
+**Known PapaDuck Types:**
 - **PapaDuck** MQTT server uplink device
 - **BigDaddyDuck** PapaDuck to TCP/IP Network/Internet
 - **PapPi** PapaDuck built on a Raspberry PI for Local Arean Networks (LAN)
@@ -33,7 +33,7 @@ A secondary function of the mama duck is to provide a captive web portal over Wi
 
 Other possible functions of the MamaDuck include acting as a variety of sensor foundations for almost any type of application from location (GPS), to temperature, humidity, moisture, air quality, movement, etc.  The Duck can read the sensors and create a message from the data, and again send it out to the network to eventually uplink out of the mesh.
 
-**Known Mama Duck Types:**
+**Known MamaDuck Types:**
 - **MamaDuck** network relay, may have a WiFi or other connectivities
 - **DiscoDuck** MamaDuck communications using a phone app for cellular and WiFi oversaturated environments 
 - **Porta Duck** – MamaDuck optimized for handheld battery operations.
@@ -52,10 +52,9 @@ A mama duck is the mesh hub of the cluster duck protocol and moves data eventual
 
 
 ## Ducklink 
-Link ducks or Ducklinks are a source of data at the edge of the Cluster Duck protocol. They are not normally used anymore, they may have captive portals, sensors of many kinds, including sensors to detect distance to the nearest mama duck or papa duck. Ducklinks connect to mama ducks and pass data to them, or if within range of a papa duck pass data directly to the papa duck.  They do not cross connect to any other Ducklinks.  They are normally used when it is important to conserve power.
+DuckLinks are a source of data at the edge of any ClusterDuck Network. While not currently seen often in the wild, they may have captive portals or sensor. DuckLinks share data with the MamaDucks or if within range, directly to the PapaDuck.  The DuckLinks do not relay data to other DuckLinks.  They are normally used when it is important to conserve power, size, weight, or other resource concerns.
 
-
-
-**Ducklink** – Has onboard WiFi captive portal, relays data from captive portal to nearest mama duck.  Can have any kind of sensor installed but is normally used when extreme low power consumption is needed, the duck may be put to sleep when not reading sensors to conserve power. 
-Detector Duck – Designed to detect LoRa signal to assist deploying more mama ducks to expand the mesh.  Will only detect mama and papa ducks, not other ducklings. This duck does not normally send data into the mesh, it is used by humans to determine where to deploy more mama ducks to increase the mesh.
+**Known DuckLink Types:**
+- **THE DuckLink** WiFi captive portal, a variety of sensors, and normally used for extreme low power environments using sleep modes
+- **DetectorDuck** detects LoRa signal strength to assist deploying MamaDuck ducks to expand the ClusterDuck Network, only detects MamaDucks and PapaDucks, used by humans
 
