@@ -17,7 +17,7 @@ When the ClusterDuck Protocol was first developed there existed three types of d
 The PapaDuck is the network gateway or uplink to the world wide web. When the PapaDuck receives a message from any other Duck, it will upload those transmission out of the network either to the internet, to a local area network server, or to a blind serial port using MQTT Server uplinks or TCP/IP protocols. The recipient server (MQTT or other) can be in the cloud, on a local PC, it doesn't really matter. This network gateway capacity is the primary function.  A PapaDuck could have sensors or a GPS, but it does not relay data throughout the ClusterDuck network (like a MamaDuck does).  
 
 **Known Papa Duck Types:**
-- **PapaDuck** MQTT Server uplinks
+- **PapaDuck** MQTT server uplink device
 - **BigDaddyDuck** PapaDuck to TCP/IP Network/Internet
 - **PapPi** PapaDuck built on a Raspberry PI for Local Arean Networks (LAN)
 - **DishDuck** – PapaDuck to Iridium satellite connection
@@ -31,33 +31,22 @@ A secondary function of the mama duck is to provide a captive web portal over Wi
 
 Other possible functions of the MamaDuck include acting as a variety of sensor foundations for almost any type of application from location (GPS), to temperature, humidity, moisture, air quality, movement, etc.  The Duck can read the sensors and create a message from the data, and again send it out to the network to eventually uplink out of the mesh.
 
-### Serial uplinks
-**Papi Duck** – mesh to blind serial out to local PC.
-
+**Known Mama Duck Types:**
+- **MamaDuck** network relay, may have a WiFi or other connectivities
+- **DiscoDuck** MamaDuck communications using a phone app for cellular and WiFi oversaturated environments 
+- **Porta Duck** – MamaDuck optimized for handheld battery operations.
+- **DuckEgg** – MamaDuck attached to a drone for aerial deployment, also known as a ClusterFlock
+- **DuckDuck** – MamaDuck optimized to fly in the air (on drones) and/or drop and float in water
+- **Where?Duck** – MamaDuck optimized for whereabouts and positioning with GPS.
+- **SpaceDuck** – MamaDuck optimized for high altitude, cold environments with sensors
+- **HopsLink** – MamaDuck with sensors optimized for beer delivery
+- **BluDuck** – MamaDuck optimized to use Bluetooth instead of WiFi for captive portal.
 
 The mesh is currently LoRa only but this may change.  There are many variants of the primary types of duck (papa, mama). Any duck type can have GPS, Real Time Clock or sensors installed, though in most cases the mama gets sensors captive portal, etc. Any duck type can use mains power, battery power, solar, wind or a mix of power sources. Some ducks are optimized for battery or solar operations as they are expected to be in the field when mains power is out and they may be downgraded to a duckling to reduce power comsumption. Any duck can be placed in a waterproof container and made to float, or may be tethered in trees when infrastructure is missing from emergency events. The types are described below.
 
 ## MamaDuck
 A mama duck is the mesh hub of the cluster duck protocol and moves data eventually towards a papa duck, data may hop between several mama ducks before finally getting to a papa duck. Mama ducks are cluster points for ducklings if used (ducklings are never relays) and Mama ducks can have a WiFi radio and serve web pages via it’s captive web portal and can have a wide range of sensors installed.  They send the submitted data into the mesh,  also they relay data further into the mesh to eventually to the papa duck to uplink out of the mesh.
-Known Mama Duck Types:
-Mama Duck – mesh to mesh network relay, may have a WiFi radio for captive portal but can be turned off to conserve power.
 
-
-**DiscoDuck** – optimized to be used where cellular and WiFi is saturated. Provides two way communication using an Android chat app.
- 	
-**Porta Duck** – heavily optimized for handheld battery operations.
- 	
-**ClusterFlock** – Ducklings attached to a drone for aerial deployment.
- 	
-**DuckDuck** – Ducklings optimized to be in the air (drone) and/or dropped in water.
- 	
-**GPS** – Duckling optimized for location servers with GPS.
- 	
-**Space Duck** – Optimized with sensors, may not have a WiFi captive portal.
- 	
-**HopsLink** – DuckLinks with sensors optimized for beer delivery.
- 	
-**BluDuck** – optimized to use Bluetooth instead of WiFi for captive portal.
 
 
 
