@@ -44,13 +44,6 @@ Other possible functions of the MamaDuck include acting as a variety of sensor f
 - **HopsLink** – MamaDuck with sensors optimized for beer delivery
 - **BluDuck** – MamaDuck optimized to use Bluetooth instead of WiFi for captive portal.
 
-
-## MamaDuck
-A mama duck is the mesh hub of the cluster duck protocol and moves data eventually towards a papa duck, data may hop between several mama ducks before finally getting to a papa duck. Mama ducks are cluster points for ducklings if used (ducklings are never relays) and Mama ducks can have a WiFi radio and serve web pages via it’s captive web portal and can have a wide range of sensors installed.  They send the submitted data into the mesh,  also they relay data further into the mesh to eventually to the papa duck to uplink out of the mesh.
-
-
-
-
 ## Ducklink 
 DuckLinks are a source of data at the edge of any ClusterDuck Network. While not currently seen often in the wild, they may have captive portals or sensor. DuckLinks share data with the MamaDucks or if within range, directly to the PapaDuck.  The DuckLinks do not relay data to other DuckLinks.  They are normally used when it is important to conserve power, size, weight, or other resource concerns.
 
