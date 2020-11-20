@@ -3,6 +3,10 @@
 # Welcome to the ClusterDuck Protocol!
 This is a firmware for Internet-of-Things electronics devices that utilizes LoRa (Long Range radio), Bluetooth, WiFi, and a variety of sensor integrations.  This customizable technology gives you the ability to set up ad-hoc networks for sensors or communications in areas where connectivity may be degraded.
 
+You might be here for one of several reasons:
+
+Or, read more about the foundation and how the ClusterDuck Protocol was brought to life.
+
 ## What is it?
 In 2017 Hurricane Maria, a category-5 hurricane, hit Puerto Rico and wreaked havoc on the island. Not only did it destroy people’s homes but also people’s ways of communicating. Cell towers and generators were destroyed leaving people not able to communicate with anybody. Communication is very crucial during a crisis. Without communications civilians cannot reach out for help nor can responders reach out to civilians for critical, life-saving information.
 
