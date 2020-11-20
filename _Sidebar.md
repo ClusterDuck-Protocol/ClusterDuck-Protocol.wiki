@@ -6,7 +6,7 @@
 
 [**Getting Started**](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/getting-started)
 
-
+## The Ducks
 - [Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
     - [DuckLink](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#ducklink)
     - [MamaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#mamaduck)
