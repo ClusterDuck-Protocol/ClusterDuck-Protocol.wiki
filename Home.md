@@ -7,7 +7,7 @@ You might be here looking for information on some key concepts:
 * I want to make my first Duck!  [Get Started](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/getting-started)
 * I want to watch some tutorial videos!  [CDP Video Tutorials](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
 * There are types of Ducks?  What is the difference between each?  [The Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
-* Ok so with this a Duck family what kind of projects are being built?  [Active Duck Projects](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects)
+* What kind of projects are being built with the Duck family?  [Active Duck Projects](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects)
 * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 * Just give me the API stuff. [CDP API Documentation](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 
