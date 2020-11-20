@@ -9,6 +9,9 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 1. [Upload the Firmware to the Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 1. Deploy the ClusterDuck Network  
 -->
+
+![https://i.imgur.com/Qk8gces.jpg](duck border)
+
 ## Get the Hardware
 * [List of hardware we have used and tested.](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware). There are several electronics boards we have used and tested.  While there are many we have tested and can confirm work, there may be many others that work we have not yet tried.  Some examples of hardware you can use to create a Duck:
     * [Heltec LoRa ESP32](https://www.amazon.com/MakerFocus-Development-Bluetooth-0-96inch-Display/dp/B076MSLFC9/ref=sr_1_5)
