@@ -27,18 +27,8 @@ Applications of the CDP have grown beyond Hurricane response to adapt for other 
 
 ## How does it work?
 ![Overview](https://i.imgur.com/G3jKXii.gif)
-To provide communication, the CDP generates an ad-hoc mesh network by deploying IoT devices. We call these devices Ducks and a network of them is called ClusterDuck Network (CDN). There are 3 basic types of Ducks at the heart of CDN: [DuckLink], [MamaDuck], and [PapaDuck]. 
+The ClusterDuck Protocol is a firmware that may be loaded on to small Internet-of-Things (IoT) electronics turning them into Ducks.  A Duck is an ad-hoc mesh network node that can connect to others in network clusters we call the ClusterDuck Network (CDN).  This network provides a foundation for communications and sensors in infrastructure-deprived environments. 
 
-Civilians connect with DuckLinks (without the need to have specific hardware or pre-downloaded software) to submit their emergency message. The DuckLinks communicates that message with the MamaDucks. And the MamaDucks communicate that message with the PapaDuck. The PapaDuck can push the message up to the cloud or store it locally.
-In the CDN, there are two methods of communication being utilized, WiFi and LoRa. Civilians use WiFi to communicate with the DuckLinks and the Ducks communicate with each other using LoRa technology. 
+Civilians, first responders, and others may connect to DuckLinks over WiFi or Bluetooth with their smartphone or computer to submit information to the network. These Ducks communicate that information with other Ducks, and ultimately up to the world wide web through a network gateway somewhere with a connection or over satellite.  Ducks with sensors attached can leverage the CDP to operate autonomously collecting data about their environment and help to provide response efforts and emergency personnel with improved situational awareness. 
 
-The DuckLinks serve as edge nodes that only transmit data. These function as remote sensors or as additional access points to a [Captive Portal]. MamaDucks inherit the same functionality of the DuckLinks, but also receive messages. MamaDucks repeat messages from DuckLinks and other MamaDucks until the message reaches a PapaDuck. PapaDucks are the endpoint of the network where all of the data is collected and can be stored or pushed up to the cloud.
-
-
-[Project OWL]: <https://www.project-owl.com/>
-[ClusterDuck Protocol]: <https://clusterduckprotocol.org/>
-[Slack Workspace]: <https://www.project-owl.com/slack>
-[Captive Portal]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Captive-Portal>
-[DuckLink]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#ducklink>
-[MamaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#mamaduck>
-[PapaDuck]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/ducks#papaduck>
+Interested in developing the CDP with us?  Read on in this wiki, fork the repo, submit an issue, or join active conversation in the [ClusterDuck Protocol public Slack channels.](http://www.project-owl.com/slack).
