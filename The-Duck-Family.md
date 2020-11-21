@@ -15,7 +15,7 @@ There are many variants of the primary types of Duck. Any Duck type can have GPS
 
 ![duck border](https://i.imgur.com/Qk8gces.jpg)
 
-## The PapaDuck
+## PapaDuck
 The PapaDuck is the network gateway or uplink to the world wide web. When the PapaDuck receives a message from any other Duck, it will upload those transmission out of the network either to the internet, to a local area network server, or to a blind serial port using MQTT Server uplinks or TCP/IP protocols. The recipient server (MQTT or other) can be in the cloud, on a local PC, it doesn't really matter. This network gateway capacity is the primary function.  A PapaDuck could have sensors or a GPS, but it does not relay data throughout the ClusterDuck network (like a MamaDuck does).  
 
 **Known PapaDuck Types:**
@@ -25,7 +25,7 @@ The PapaDuck is the network gateway or uplink to the world wide web. When the Pa
 - **DishDuck** – PapaDuck to Iridium satellite connection
 - **CellDuck** – PapaDuck to TCP/IP network via GSM or LTE or LTE/IoT data
 
-## The MamaDuck
+## MamaDuck
 Mama Duck functions on the mesh
 The MamaDuck can serve multiple functions and often operates as the core nodes that form a ClusterDuck network. The first primary function is a network repeater or relay, that is to say the MamaDuck receives messages from the network and if it has not already seen the message it will forward it onward.  If a MamaDuck has already forwarded a particular message, the device will drop the message and does not forward it further.  
 
