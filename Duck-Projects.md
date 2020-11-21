@@ -25,9 +25,6 @@ The SensorDuck is a special type of DuckLink that has a specific sensor attached
 
 [Infrared Motion](https://www.amazon.com/Onyehn-Pyroelectric-Infrared-Detector-Modules/dp/B07NPKMH58/ref=sr_1_5): detects motion using an infrared sensor
 
-**Example sensor integrations in the CDP firmware:**
-[GP2Y Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/DustSensorExample)
-
 ![duck border](https://i.imgur.com/YXloe0R.jpg)
 
 ## DuckEgg
