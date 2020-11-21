@@ -15,7 +15,7 @@ You might be here looking for information on some key concepts:
 
 ## Why did we make the ClusterDuck Protocol?
 ![Hurricane Florence](https://i.imgur.com/Qwg908E.jpg)
-In 2017 Hurricane Maria, a category-5 hurricane, brought unprecedented death and destruction to Puerto Rico.  This followed just days after similarly catastrophic Hurricanes Harvey in Texas and then Irma in the Caribbean, and barely a year later Hurricane Florence in the Carolinas.  Maria destroyed everything, but importantly our infrastructure for electricity and communications. Communications is a cornerstone of disaster response and without it, we have no means to reach out to loved ones, friends, or first responders.  Without this, our ability to organize and coordinate an effective response is dramatically impaired.
+In 2017 Hurricane Maria, a category-5 hurricane, brought unprecedented death and destruction to Puerto Rico.  This followed just days after similarly catastrophic Hurricanes Harvey in Texas and then Irma in the Caribbean, and barely a year later Hurricane Florence in the Carolinas.  Maria destroyed everything, but importantly our infrastructure for electricity and communications. Communications is a cornerstone of disaster response and without it, we have no means to reach out to loved ones, friends, or first responders.  Without modern networks, our ability to organize and coordinate an effective response is dramatically impaired.
 
 The [ClusterDuck Protocol](https://www.clusterduckprotocol.org) (CDP) was created by [Project OWL](https://www.project-owl.com) to solve this problem. When infrastructure is down, the CDP can help restore that 1% of critical communication that people need to find loved ones and first responders.
 
