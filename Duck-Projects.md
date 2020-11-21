@@ -11,18 +11,21 @@ There are a lot of benefits of the DetectorDuck. One of them is when setting up 
 ![SensorDuck](https://i.imgur.com/rJzOjvF.jpg)
 The SensorDuck is a special type of DuckLink that has a specific sensor attached to itself. The purpose of the SensorDucks are to deliver data regarding its environment using the sensors attached to itself. The idea is to use sensors to detect any anomalies that indicate a possible disaster so we can be better prepared. There are few SensorDucks already created:
 
-[BMP180]: collects weather data such as temperature and pressure. 
+[BMP180](https://www.amazon.com/JBtek-Barometric-Pressure-Temperature-Altitude/dp/B00UUS12PO/ref=sr_1_2): collects weather data such as temperature and pressure. 
 
-[BMP280]: collects weather data such as temperature and pressure. (upgrade from the BMP180)
+[BMP280](https://www.amazon.com/HiLetgo-Precision-BMP280-3-3-Atmospheric-Pressure/dp/B01ICN5QPU/ref=sr_1_1_sspa): collects weather data such as temperature and pressure. (upgrade from the BMP180)
 
-[GP2Y]: senses the air quality; how much dust in the air
+[DHT11](https://www.amazon.com/KeeYees-Temperature-Humidity-Single-Bus-Raspberry/dp/B07V5MTQJG/ref=sr_1_2_sspa): senses the temperature and humidity in the air
 
-[DHT11]: senses the temperature and humidity in the air
+[DHT22](https://www.amazon.com/HiLetgo-Temperature-Humidity-Electronic-Practice/dp/B01N9BA0O4/ref=sr_1_1_sspa):  updated temperature and humidity sensor
 
-[MQ7]: senses five different gases (H2, LPG, CH4, CO, EtOH)
+[MQ-X](https://www.amazon.com/Eiechip9PCS-Gas-Detection-Sensor-Module/dp/B079NJML69/ref=sr_1_1_sspa): senses a variety of gaseous elements or compounds
 
-[ADXL335]: measures the acceleration in the x, y, z direction
+[ADXL335](https://www.amazon.com/Adafruit-ADXL335-5V-Triple-axis-Accelerometer-Analog/dp/B00NAY2TUC/ref=sr_1_2): measures the acceleration in the x, y, z direction
 
+[Infrared Motion](https://www.amazon.com/Onyehn-Pyroelectric-Infrared-Detector-Modules/dp/B07NPKMH58/ref=sr_1_5): detects motion using an infrared sensor
+
+Example sensor integrations in the CDP firmware:
 [BMP180]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/BMP180Example
 [BMP280]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/BMP280Example
 [GP2Y]: https://github.com/Code-and-Response/ClusterDuck-Protocol/tree/master/examples/DustSensorExample
