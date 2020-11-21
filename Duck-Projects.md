@@ -29,6 +29,7 @@ The SensorDuck is a special type of DuckLink that has a specific sensor attached
 
 ## DuckEgg
 ![Duck Egg Drone](https://i.imgur.com/BjSHzNw.jpg)
+The DuckEgg is a special Duck design to attach to a custom Drone-mounted dropping mechanism.  This Duck can operate in air, flying attached to a drone (such as a DJI Phantom IV).  It may also be dropped onto either land or water, and can include a parachute to make landing more comfortable for the Duck.  This design is applicable for hard-to-reach environments or areas that are difficult for humans to traverse either on foot or in vehicles.
 
 ![duck border](https://i.imgur.com/YXloe0R.jpg)
 
