@@ -11,15 +11,15 @@ There are a lot of benefits of the DetectorDuck. One of them is when setting up 
 ![SensorDuck](https://i.imgur.com/rJzOjvF.jpg)
 The SensorDuck is a special type of DuckLink that has a specific sensor attached to itself. The purpose of the SensorDucks are to deliver data regarding its environment using the sensors attached to itself. The idea is to use sensors to detect any anomalies that indicate a possible disaster so we can be better prepared. There are few SensorDucks already created:
 
-[BMP180](https://www.amazon.com/JBtek-Barometric-Pressure-Temperature-Altitude/dp/B00UUS12PO/ref=sr_1_2): collects weather data such as temperature and pressure.  [BMP180 CDP Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/BMP180Example)
+[BMP180](https://www.amazon.com/JBtek-Barometric-Pressure-Temperature-Altitude/dp/B00UUS12PO/ref=sr_1_2): collects weather data such as temperature and pressure.  [BMP180 CDP Code Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/BMP180Example)
 
-[BMP280](https://www.amazon.com/HiLetgo-Precision-BMP280-3-3-Atmospheric-Pressure/dp/B01ICN5QPU/ref=sr_1_1_sspa): collects weather data such as temperature and pressure (upgrade from the BMP180). [BMP280 CDP Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/BMP280Example)
+[BMP280](https://www.amazon.com/HiLetgo-Precision-BMP280-3-3-Atmospheric-Pressure/dp/B01ICN5QPU/ref=sr_1_1_sspa): collects weather data such as temperature and pressure (upgrade from the BMP180). [BMP280 CDP Code Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/BMP280Example)
 
-[DHT11](https://www.amazon.com/KeeYees-Temperature-Humidity-Single-Bus-Raspberry/dp/B07V5MTQJG/ref=sr_1_2_sspa): senses the temperature and humidity in the air. [DHT11 CDP Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/DHT11Example)
+[DHT11](https://www.amazon.com/KeeYees-Temperature-Humidity-Single-Bus-Raspberry/dp/B07V5MTQJG/ref=sr_1_2_sspa): senses the temperature and humidity in the air. [DHT11 CDP Code Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/DHT11Example)
 
 [DHT22](https://www.amazon.com/HiLetgo-Temperature-Humidity-Electronic-Practice/dp/B01N9BA0O4/ref=sr_1_1_sspa):  updated temperature and humidity sensor
 
-[MQ-X](https://www.amazon.com/Eiechip9PCS-Gas-Detection-Sensor-Module/dp/B079NJML69/ref=sr_1_1_sspa): senses a variety of gaseous elements or compounds. [MQ7 CDP Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/MQ7Example)
+[MQ-X](https://www.amazon.com/Eiechip9PCS-Gas-Detection-Sensor-Module/dp/B079NJML69/ref=sr_1_1_sspa): senses a variety of gaseous elements or compounds. [MQ7 CDP Code Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/3.Sensor-Examples/MQ7Example)
 
 [ADXL335](https://www.amazon.com/Adafruit-ADXL335-5V-Triple-axis-Accelerometer-Analog/dp/B00NAY2TUC/ref=sr_1_2): measures the acceleration in the x, y, z direction
 
