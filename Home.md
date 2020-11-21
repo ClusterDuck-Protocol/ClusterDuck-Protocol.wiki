@@ -31,4 +31,4 @@ The ClusterDuck Protocol is a firmware that may be loaded on to small Internet-o
 
 Civilians, first responders, and others may connect to DuckLinks over WiFi or Bluetooth with their smartphone or computer to submit information to the network. These Ducks communicate that information with other Ducks, and ultimately up to the world wide web through a network gateway somewhere with a connection or over satellite.  Ducks with sensors attached can leverage the CDP to operate autonomously collecting data about their environment and help to provide response efforts and emergency personnel with improved situational awareness. 
 
-Interested in developing the CDP with us?  Read on in this wiki, fork the repo, submit an issue, or join active conversation in the [ClusterDuck Protocol public Slack channels.](http://www.project-owl.com/slack)
+**Interested in developing the CDP with us?**  Read on in this wiki, fork the repo, submit an issue, or join active conversation in the [ClusterDuck Protocol public Slack channels.](http://www.project-owl.com/slack)
