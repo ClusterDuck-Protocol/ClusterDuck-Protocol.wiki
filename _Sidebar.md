@@ -13,6 +13,7 @@
 - [Duck projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects)
     - [DetectorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#DetectorDuck)
     - [SensorDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#sensorduck)
+    - [DuckEgg](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/duck-projects#DuckEgg)
     - [DishDuck](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/DishDuck)
     - [Papi (DMS Lite)](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects#DMS-LITE)
 - [On-Going Projects](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/projects)
