@@ -1,4 +1,4 @@
-# ClusterDuck Protocol Leadership
+## ClusterDuck Protocol Leadership
 The ClusterDuck Protocol is an open-source development effort lead by individuals of various backgrounds around the world.  The current Technical Steering Committee members include:
 
 **Bryan Knouse**, Co-Founder and CEO Project OWL
