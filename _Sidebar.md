@@ -33,8 +33,9 @@
 - [Firmware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
 
-## FAQ 🤔
+## Additional Information 🤔
 - [FAQs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/frequently-asked-questions)
+- [CDP Leadership](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/technical-steering-committee)
    
 ## Developer resources 👩🏻‍💻
 - [Quick Start](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/API-And-Quickstart)
