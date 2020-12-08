@@ -53,5 +53,7 @@ You should be able to pull new commits directly to this folder in your Arduino l
 
 ## 3) Setup the board
 
-Now follow the steps to get started inside the Arduino IDE
+Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/firmware) to get started inside the Arduino IDE
+
+
 
