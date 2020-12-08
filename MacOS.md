@@ -1,7 +1,7 @@
 
  By following the steps below you can get a macOS Dev environment up and running in no time"
 
-## Install the IDE
+## 1) Install the IDE
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
   
@@ -23,7 +23,7 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
-## Install the neccesarry libraries
+## 2) Install the neccesarry libraries
 
 ### Script install (If GitHub SSH enabled)
     
@@ -31,3 +31,5 @@ If there is already a URL inside this box go to the end add a comma and then thi
     `./cdp-install-osx.sh <github_username>`
 
 ### Manual Install
+
+## 3) Setup the board
