@@ -1,6 +1,8 @@
 
  By following the steps below you can get a macOS Dev environment up and running in no time"
 
+## Install the IDE
+
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
   
 1. Install the Silicon Labs USB to UART Bridge VCP Driver From [Downloads Page](http://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver_10_6.zip). 
@@ -13,16 +15,19 @@
 
 If there is already a URL inside this box go to the end add a comma and then this URL
 
-4. Next, you will need to load the Heltec ESP32 Board to your Arduino IDE
+4. Next, you will need to load the  ESP32 Boards to your Arduino IDE
    
     From  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager]
     Search for "esp32". You should see the "esp32 by Espressif Systems" library. Install this library.
 
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
+
+## Install the neccesarry libraries
+
+### Script install (If GitHub SSH enabled)
     
 5. To run the script open a terminal cd into where you stored the script and run type the following:
     `./cdp-install-osx.sh <github_username>`
 
-***
-## FAQS
+### Manual Install
