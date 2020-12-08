@@ -10,6 +10,16 @@ Arduino IDE is a great place to start. Download the Arduino IDE here and get sta
 
  [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 
+1. Install the ESP32 core Library by opening the Arduino IDE and go to [Preferences]. In [Additional Boards Manager URLs] add the following string: 
+    https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
+     **If there is already a URL inside this box go to the end add a comma and then this URL**
+
+  2. Next, you will need to load the Heltec ESP32 Board to your Arduino IDE
+   
+    From  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager]
+    Search for "esp32". You should see the "esp32 by Espressif Systems" library. Install this library.
+    
+
 ### Add the necessary libraries 
 The next step will be installing the ClusterDuck Protocol and its required libraries. To do this you can clone the CDP onto your local machine or download the library as a .zip file and add it manually.
 
