@@ -25,11 +25,13 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 ## 2) Install the neccesarry libraries
 
-### Script install (If GitHub SSH enabled)
+#### Script install (If GitHub SSH enabled)
     
-5. To run the script open a terminal cd into where you stored the script and run type the following:
+Download the CDP libraries install script here
+To run the script open a terminal and cd  into the folder where you stored the script and  type the following:
+
     `./cdp-install-osx.sh <github_username>`
 
-### Manual Install
+#### Manual Install
 
 ## 3) Setup the board
