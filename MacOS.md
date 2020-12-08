@@ -17,7 +17,9 @@ If there is already a URL inside this box go to the end add a comma and then thi
    
     From  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager]
     Search for "esp32". You should see the "esp32 by Espressif Systems" library. Install this library.
-(Board esp32)](https://i.imgur.com/PrQthSA.png)
+
+
+![Board ESP32](https://i.imgur.com/PrQthSA.png)
     
 5. To run the script open a terminal cd into where you stored the script and run type the following:
     `./cdp-install-osx.sh <github_username>`
