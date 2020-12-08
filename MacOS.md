@@ -27,7 +27,8 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 #### Script install (If GitHub SSH enabled)
     
-Download the CDP libraries install script here
+Download the CDP libraries install script here.
+
 To run the script open a terminal and cd  into the folder where you stored the script and  type the following:
 
     `./cdp-install-osx.sh <github_username>`
