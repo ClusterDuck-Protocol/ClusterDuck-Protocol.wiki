@@ -22,7 +22,7 @@ If there is already a URL inside this box go to the end add a comma and then thi
     Search for "esp32". You should see the "esp32" by Espressif Systems" library. Install this library.
 
 
-![Board ESP32](https://i.imgur.com/lsgfMrO.png)
+![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
 ## 2. Install the necessary libraries
 
