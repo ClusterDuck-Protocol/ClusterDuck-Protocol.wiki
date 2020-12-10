@@ -26,7 +26,7 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 ## 2 Install the neccesarry libraries
 
-#### A. Script install (If GitHub SSH enabled)
+#### A. Script install (If GitHub SSH enabled) **Recommendend**
     
 Download the CDP libraries install script here.
 
@@ -34,7 +34,7 @@ To run the script open a terminal and cd  into the folder where you stored the s
 
     `./cdp-install-osx.sh <github_username>`
 
-#### B. Manual Install
+#### B. Manual Install 
 
 1. Open up a terminal or a git command prompt
 1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
@@ -51,6 +51,31 @@ _/Users/USER/Documents/Arduino/libraries_.
 
 
 You should be able to pull new commits directly to this folder in your Arduino library.
+
+#### C Zip Install
+
+To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
+
+Go to the following websites and download the Libraries:
+
+* [adafruit/Adafruit-BMP085-Library: A powerful but easy to use BMP085/BMP180 Library](https://github.com/adafruit/Adafruit-BMP085-Library)
+* [adafruit/Adafruit_BMP280_Library: Arduino Library for BMP280 sensors](https://github.com/adafruit/Adafruit_BMP280_Library)
+* [https://arduinojson.org/v6/doc/installation/](https://arduinojson.org/v6/doc/installation/) 
+* [me-no-dev/AsyncTCP: Async TCP Library for ESP32](https://github.com/me-no-dev/AsyncTCP)
+* [adafruit/DHT-sensor-library: Arduino library for DHT11, DHT22, etc Temperature & Humidity Sensors](https://github.com/adafruit/DHT-sensor-library)
+* [https://github.com/ThingPulse/esp8266-oled-ssd1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
+* [https://github.com/me-no-dev/ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+* [https://github.com/FastLED/FastLED](https://github.com/FastLED/FastLED)
+* [https://github.com/sandeepmistry/arduino-LoRa](https://github.com/jgromes/RadioLib)
+* [https://github.com/swatish17/MQ7-Library](https://github.com/swatish17/MQ7-Library)
+* [https://github.com/knolleary/pubsubclient](https://github.com/knolleary/pubsubclient)
+* [https://github.com/olikraus/u8g2](https://github.com/olikraus/u8g2)
+* [https://github.com/mkarawacki/wavesharesharpdustsensor](https://github.com/mkarawacki/wavesharesharpdustsensor)
+* [adafruit/Adafruit_Sensor: Common sensor library](https://github.com/adafruit/Adafruit_Sensor)
+* [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer)
+* [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
+* [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+
 
 ## 3 Setup the board
 
