@@ -57,28 +57,6 @@ Go to _Sketch > Include Library > Manage Libraries_:
 * Search for ArduinoJson and install _ArduinoJson by Benoit Blanchon_
 
 
-## Installing libraries by adding .Zip files
-
-To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
-
-Go to the following websites and download the Libraries:
-
-* [adafruit/Adafruit-BMP085-Library: A powerful but easy to use BMP085/BMP180 Library](https://github.com/adafruit/Adafruit-BMP085-Library)
-* [adafruit/Adafruit_BMP280_Library: Arduino Library for BMP280 sensors](https://github.com/adafruit/Adafruit_BMP280_Library)
-* [https://arduinojson.org/v6/doc/installation/](https://arduinojson.org/v6/doc/installation/) Version 6
-* [me-no-dev/AsyncTCP: Async TCP Library for ESP32](https://github.com/me-no-dev/AsyncTCP)
-* [adafruit/DHT-sensor-library: Arduino library for DHT11, DHT22, etc Temperature & Humidity Sensors](https://github.com/adafruit/DHT-sensor-library)
-* [https://github.com/ThingPulse/esp8266-oled-ssd1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
-* [https://github.com/me-no-dev/ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
-* [https://github.com/FastLED/FastLED](https://github.com/FastLED/FastLED)
-* [https://github.com/sandeepmistry/arduino-LoRa](https://github.com/sandeepmistry/arduino-LoRa)
-* [https://github.com/swatish17/MQ7-Library](https://github.com/swatish17/MQ7-Library)
-* [https://github.com/knolleary/pubsubclient](https://github.com/knolleary/pubsubclient)
-* [https://github.com/olikraus/u8g2](https://github.com/olikraus/u8g2)
-* [https://github.com/mkarawacki/wavesharesharpdustsensor](https://github.com/mkarawacki/wavesharesharpdustsensor)
-* [adafruit/Adafruit_Sensor: Common sensor library](https://github.com/adafruit/Adafruit_Sensor)
-* [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer) Version 2.0.1
-* [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
 
 
 # Load the Heltec ESP32 Board to your Arduino IDE:
