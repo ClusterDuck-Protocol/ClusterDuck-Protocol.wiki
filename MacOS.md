@@ -81,7 +81,7 @@ Go to the following websites and download the Libraries:
 
 ## 3 Setup the board
 
-Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/firmware) to get started inside the Arduino IDE
+Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/install) to get started inside the Arduino IDE
 
 
 
