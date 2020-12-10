@@ -37,7 +37,7 @@
 - [CDP Leadership](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/technical-steering-committee)
    
 ## Developer resources 👩🏻‍💻
-- [Quick Start](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/API-And-Quickstart)
+- [Design Document](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Design-Document)
 - [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 - [API](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 <!-- /MarkdownTOC -->
