@@ -11,7 +11,7 @@ Follow these steps to connect a device to IBM Watson IoT Platform
 
 1. After the service provisions, click `Launch`.
 
-    ![iot-platform-4](https://www.project-owl.com/assets/wiki/images/iot-platform-4.png)
+    ![iot-platform-4](https://www.project-owl.com/assets/wiki/iot-platform-4.png)
 
 1. Click `Add Device`.
 
