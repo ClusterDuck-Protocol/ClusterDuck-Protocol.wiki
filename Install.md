@@ -14,7 +14,7 @@ After you selected the correct port go to Tools -> Port and select the correct p
 For MacOs select USB_UART port
 For Windows try the different COM ports
 
-![ports](https://i.imgur.com/qfnJ5pR.png)
+![ports](https://i.imgur.com/lsgfMrO.png)
 
 
 ### 2. Select Duck:
