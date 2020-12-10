@@ -1,5 +1,3 @@
-
-## PlatformIO
 PlatformIO has its own IDE but what we use is the extension. This allows us to use our own favorite code editor to write firmware which is great! We don't have to download an IDE for each new tech hobby we have.
 
 
