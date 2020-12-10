@@ -6,8 +6,8 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 
 1. [Acquire ESP32 LoRa Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
 1. [Install Arduino IDE or PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
-1. [Install the ClusterDuck Protocol and Its required Libraries](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
-1. [Upload the Firmware to the Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
+1. [Install the ClusterDuck Protocol and Its required Libraries](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
+1. [Upload the Firmware to the Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
 1. Deploy the ClusterDuck Network  
 -->
 
@@ -22,45 +22,6 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
 * [Arduino IDE]
 * [PlatformIO]
 
-## Install 
-#### Arduino IDE
-After you installed the Arduino IDE follow these steps
-
-1. Open up a terminal or a git command prompt
-1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
-1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder 
-* **MacOs** _/Users/USER/Documents/Arduino/libraries_. 
-* **windows** _C:/Users/USER/Documents/Arduino/libraries._
-4. Navigate into the `ClusterDuck-Protocol` folder and open the `Libraries` folder
-5. Copy all the libraries form the ClusterDuck-Protocol `Libraries` folder and
-Paste it into your local Arduino IDE Libraries folder 
-* **MacOs** _/Users/USER/Documents/Arduino/libraries_.  
-* **windows** _C:/Users/USER/Documents/Arduino/libraries._
-6. Open Arduino IDE
-7. You should now be able to see the examples by going to File -> Examples -> ClusterDuck Protocol
-
-
-## Setting up the PapaDuck
-1. [Read about the PapaDuck]
-2. Setting up the PapaDuck requires an additional step compared to the other Ducks. Since PapaDuck communicates with the internet, it needs a cloud platform to connect to. We recommend IBM Watson IoT Platform. 
-   - [Create IBM Watson IoT Platform]
-3. Open PapaDuck example code
-* Open the Arduino IDE and go to File -> Examples -> ClusterDuck Protocol -> 1.Ducks -> PapaDuckExample
-4. Add your IBM Watson IoT credentials to the PapaDuck code.
-   * Navigate to ClusterDuck-Protocol-examples -> PapaDuckExample -> PapaDuckExample.ino
-   * Enter IBM Watson IoT Platform credentials inside the quotes. [Provide IMAGE]
-5. Using a data cable connect a LoRa board to the computer and upload the code into the board
-6. Compile the code into the board.
-That is it. Now you have a PapaDuck connected to the internet. Next is building a MamaDuck to complete the simple CDN.
-
-## Setting up the MamaDuck
-1. [Read about the MamaDuck]
-2. Open MamaDuck example code
-* Open the Arduino IDE and go to File -> Examples -> ClusterDuck Protocol -> 1.Ducks -> MamaDuckExample
-3. Using a data cable connect a LoRa board to the computer and upload the code into the board
-4. Compile the code into the board.
-
-#### And that is it! You should have a working ClusterDuck Network. Once again we went through how to build a simple CDN. If you would like to expand that, then you can add more MamaDucks (or DuckLinks) by getting more boards and repeating "Setting up the MamaDuck".
 
 
 <!--Links-->
