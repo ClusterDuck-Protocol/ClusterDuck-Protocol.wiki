@@ -24,6 +24,10 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
    - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 * [PlatformIO]
 
+## Setup the network 
+Follow these steps after you set up a IDE on your computer.
+[Installation manual](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
+
 
 
 <!--Links-->
