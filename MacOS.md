@@ -18,7 +18,7 @@ If there is already a URL inside this box go to the end add a comma and then thi
 4. Next, you will need to load the  ESP32 Boards to your Arduino IDE
    
     From  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager]
-    Search for "esp32". You should see the "esp32 by Espressif Systems" library. Install this library.
+    Search for "esp32". You should see the "esp32" by Espressif Systems" library. Install this library.
 
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
