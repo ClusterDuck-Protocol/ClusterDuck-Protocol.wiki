@@ -30,7 +30,7 @@
    - [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
    - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
-- [Firmware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
+- [Setup the network](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
 
 ## Additional Information 🤔
