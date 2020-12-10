@@ -28,7 +28,7 @@ _Note: every ClusterDuck network needs at least 1 MamaDuck and 1 PapaDuck_
 
 ### 2.1 Setup MamaDuck
 
-To setup a MamaDuck you need to set the DuckID on line number 24 between the "". You can modify the code for your needs or use any of the sensor example files in the SensoreExample Folder. For any api references and more explanation see [API reference](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html) or go to [the Source code](https://github.com/Code-and-Response/ClusterDuck-Protocol)
+To setup a MamaDuck you need to set the DuckID on line number 24 between the "". Each device is required to have a unique identifier to operate properly in the network. You can modify the code for your needs or use any of the sensor example files in the SensoreExample Folder. For any api references and more explanation see [API reference](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html) or go to [the Source code](https://github.com/Code-and-Response/ClusterDuck-Protocol)
 
 `// Set device ID between ""`
 
