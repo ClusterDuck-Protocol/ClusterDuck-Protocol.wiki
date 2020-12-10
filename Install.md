@@ -27,7 +27,7 @@ At this point you will need to choose what kind of Duck you want to make. There 
 _Note: every ClusterDuck network needs at least 1 MamaDuck and 1 PapaDuck_
 
 
-### 2.1 Setup MamaDuck
+### 3. Setup MamaDuck
 
 To setup a MamaDuck you need to set the DuckID on line number 24 between the "". Each device is required to have a unique identifier to operate properly in the network. You can modify the code for your needs or use any of the sensor example files in the SensoreExample Folder. For any api references and more explanation see [API reference](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html) or go to [the Source code](https://github.com/Code-and-Response/ClusterDuck-Protocol)
 
@@ -43,7 +43,7 @@ Click on the magnifying glass on the top right corner and set the baud rate at t
 
 ![Install](https://i.imgur.com/JyoCXZD.png)
 
-### 2.2 Setup PapaDuck
+### 4. Setup PapaDuck
 
 The second Duck you need to set up is the PapaDuck, Disconnect your Mama from the computer and get another development board. You need to connect the Papa to your local WiFi network. Go to File -> Examples -> ClusterDuck -> Ducks -> PapaDuck and open the PapaDuck example.
 
@@ -69,7 +69,7 @@ After you put in your credentials press upload, follow the same steps as the Mam
 
 If you see a lot of `..........` in the Serial monitor make sure your Wifi and IoT credentials are correct.
 
-### 3 Test the Ducks
+### 5. Test the Ducks
 
 Now you have setup two Ducks you can test the network. Follow these steps to make sure they both work.
 
