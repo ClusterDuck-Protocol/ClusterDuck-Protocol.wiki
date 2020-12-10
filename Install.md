@@ -56,7 +56,7 @@ If you want to set up your own IoT cloud solution follow [these](https://github.
         #define SSID        ""
         #define PASSWORD    ""
 
-        #define ORG         ""          // "quickstart" or use your organisation
+        #define ORG         ""          
         #define DEVICE_ID   ""
         #define DEVICE_TYPE "PAPA"
         #define TOKEN       ""
