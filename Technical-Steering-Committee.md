@@ -5,7 +5,7 @@ The ClusterDuck Protocol is an open-source development effort lead by individual
 
 **Nick Feuer**, Co-Founder and CTO Project OWL
 
-**Timo Wielink**, Co-Founder and Head of Product Project OWL
+**Timo Wielink**, Head of Product Project OWL
 
 **Daniel Krook**, CTO IBM Call for Code
 
