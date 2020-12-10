@@ -13,6 +13,7 @@
  
 `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` 
 
+
 If there is already a URL inside this box go to the end add a comma and then this URL
 
 4. Next, you will need to load the  ESP32 Boards to your Arduino IDE
