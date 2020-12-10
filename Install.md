@@ -5,7 +5,7 @@ After the Arduino IDE is set up on your operating system we can start flashing o
 ### 1. Connect and select the board
 
 Take one of your devices and plug it into your computer. 
-![Connected ESP32 board](https://i.imgur.com/pU3mEDg.png)
+![Connected ESP32 board](https://i.imgur.com/0Q0n1fN.png)
 Next go to Tools -> Board -> ESP32 Arduino and select your board.
 ![Boards](https://i.imgur.com/jn8EJB0.png)
 
