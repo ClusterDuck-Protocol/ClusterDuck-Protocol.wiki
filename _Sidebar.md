@@ -29,7 +29,7 @@
    - [Manual Install](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide)
    - [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
    - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
-- [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#platformio)
+- [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
 - [Firmware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/firmware)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
 
