@@ -28,7 +28,7 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
 
-#### A. Script install (If GitHub SSH enabled) **Recommendend**
+#### A. Script install (If GitHub SSH enabled) Recommended 
     
 Download the CDP libraries install script here.
 
