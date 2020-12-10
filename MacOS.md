@@ -1,7 +1,7 @@
 
  By following the steps below you can get a macOS Dev environment up and running in no time
 
-## 1 Install the IDE
+## 1. Install the IDE
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
   
@@ -24,7 +24,7 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 ![Board ESP32](https://i.imgur.com/lsgfMrO.png)
 
-## 2 Install the necessary libraries
+## 2. Install the necessary libraries
 
 There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
 
@@ -79,7 +79,7 @@ Go to the following websites and download the Libraries:
 * [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
 
 
-## 3 Setup the board
+## 3. Setup the board
 
 Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/install) to get started inside the Arduino IDE
 
