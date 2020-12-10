@@ -10,4 +10,7 @@ Arduino IDE is a great place to start. Download the Arduino IDE here and get sta
 
  [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 
+## Platform IO
+
+[Platform IO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
 
