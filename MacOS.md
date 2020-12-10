@@ -9,7 +9,7 @@
 
 **Note: Make sure Silicon Labs has the necessary security preferences (go to System Preferences -> Security and Privacy -> General and allow Silicon Labs).**
 
-3. Install the ESP32 core Library by opening the Arduino IDE and go to [Preferences]. In [Additional Boards Manager URLs] add the following string:
+3. Install the ESP32 core Library by opening the Arduino IDE menu and go to [File] > [Preferences]. In [Additional Boards Manager URLs] add the following string:
  
 `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` 
 
