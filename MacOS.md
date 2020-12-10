@@ -54,7 +54,7 @@ _/Users/USER/Documents/Arduino/libraries_.
 
 You should be able to pull new commits directly to this folder in your Arduino library.
 
-#### C Zip Install
+#### C. Zip Install
 
 To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
 
