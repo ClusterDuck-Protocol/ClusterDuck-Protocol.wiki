@@ -24,9 +24,9 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
-## 2 Install the neccesarry libraries
+## 2 Install the necessary libraries
 
-Choose A, B or C If you have SSH enabled on your GitHub we recommend the Script install. 
+There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
 
 #### A. Script install (If GitHub SSH enabled) **Recommendend**
     
