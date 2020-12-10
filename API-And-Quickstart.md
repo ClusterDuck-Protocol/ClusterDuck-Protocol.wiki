@@ -28,6 +28,7 @@ ClusterDuck Project Root
     ├── OTAPage.h               Over The Air web page
     ├── cdpcfg.h                CDP platform/board configuration
     └── index.h                 ClusterDuck Emergency Portal web page
+    └── wificredentials.        Wifi setup page 
 ```
 
 ### High level component diagram
