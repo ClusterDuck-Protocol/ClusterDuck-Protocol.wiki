@@ -19,6 +19,9 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 ## Get the Software
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE and PlatformIO.
 * [Arduino IDE]
+   - [Manual Install](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software#arduino-ide)
+   - [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
+   - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 * [PlatformIO]
 
 
