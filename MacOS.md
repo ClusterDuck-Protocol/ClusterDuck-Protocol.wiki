@@ -1,5 +1,5 @@
 
- By following the steps below you can get a macOS Dev environment up and running in no time"
+ By following the steps below you can get a macOS Dev environment up and running in no time
 
 ## 1 Install the IDE
 
