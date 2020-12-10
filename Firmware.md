@@ -1,18 +1,20 @@
-To create a basic clusterduck (network of ducks) all you need is a PapaDuck and a MamaDuck. We will go over how to do set up this basic clusterduck. 
+After the Arduino IDE is set up on your operating system we can start flashing our ducks. To create a basic clusterduck (network of ducks) all you need is a PapaDuck and a MamaDuck. We will go over how to do set up this basic clusterduck. 
 
-1. Select Duck:
+***
 
-    At this point you will need to choose what kind of Duck you want to make. There are Examples for different Ducks included in the ClusterDuck Protocol. Go to File -> Examples -> ClusterDuck. 
+### 1. Select Duck:
 
-    ![Using Cluster Duck examples](https://www.project-owl.com/assets/wiki/arduino_examples.png)
+At this point you will need to choose what kind of Duck you want to make. There are Examples for different Ducks included in the ClusterDuck Protocol. Go to File -> Examples -> ClusterDuck. 
 
-
-    **Choose an Example File** 
-
-    _Note: every ClusterDuck network needs at least 1 MamaDuck and 1 PapaDuck_
+![Using Cluster Duck examples](https://i.imgur.com/Zinhiiv.png)
 
 
-    **MamaDuckExample:** Choose a DuckID and modify the code for your needs for api references and more explanation see down below or go to [GitHub](https://github.com/Code-and-Response/ClusterDuck-Protocol)
+**Choose an Example File** 
+
+_Note: every ClusterDuck network needs at least 1 MamaDuck and 1 PapaDuck_
+
+
+**MamaDuckExample:** Choose a DuckID and modify the code for your needs for api references and more explanation see down below or go to [GitHub](https://github.com/Code-and-Response/ClusterDuck-Protocol)
 
 
     **PapaDuckExample:** For the papa you need to setup a WiFi connection 
@@ -71,3 +73,4 @@ To create a basic clusterduck (network of ducks) all you need is a PapaDuck and 
 
     To create the binary with Arduino IDE select Sketch->Export Compiled Binary. You will find this next to your sketch.
 
+### 
