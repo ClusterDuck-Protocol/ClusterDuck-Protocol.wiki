@@ -40,7 +40,7 @@ Click on the magnifying glass on the top right corner and set the baud rate at t
 
 ![Install](https://i.imgur.com/JyoCXZD.png)
 
-### 2.2 PapaDuckExample
+### 2.2 Setup PapaDuck
 
 The second Duck you need to set up is the PapaDuck, Disconnect your Mama from the computer and get another development board. You need to connect the Papa to your local WiFi network. Go to File -> Examples -> ClusterDuck -> Ducks -> PapaDuck and open the PapaDuck example.
 
