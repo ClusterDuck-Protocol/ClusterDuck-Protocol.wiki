@@ -7,7 +7,7 @@
   
 1. Install the Silicon Labs USB to UART Bridge VCP Driver From [Downloads Page](http://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver_10_6.zip). 
 
-**Note: Make sure Silicon Labs has the necessary security preferences. (go to System Preferences -> Security and Privacy -> General and allow Silicon Labs).**
+**Note: Make sure Silicon Labs has the necessary security preferences (go to System Preferences -> Security and Privacy -> General and allow Silicon Labs).**
 
 3. Install the ESP32 core Library by opening the Arduino IDE and go to [Preferences]. In [Additional Boards Manager URLs] add the following string:
  
