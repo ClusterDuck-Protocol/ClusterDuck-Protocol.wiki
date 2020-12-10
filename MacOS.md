@@ -1,7 +1,7 @@
 
  By following the steps below you can get a macOS Dev environment up and running in no time"
 
-## 1) Install the IDE
+## 1 Install the IDE
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
   
@@ -23,9 +23,9 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
-## 2) Install the neccesarry libraries
+## 2 Install the neccesarry libraries
 
-#### Script install (If GitHub SSH enabled)
+#### A. Script install (If GitHub SSH enabled)
     
 Download the CDP libraries install script here.
 
@@ -33,7 +33,7 @@ To run the script open a terminal and cd  into the folder where you stored the s
 
     `./cdp-install-osx.sh <github_username>`
 
-#### Manual Install
+#### B. Manual Install
 
 1. Open up a terminal or a git command prompt
 1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
@@ -51,7 +51,7 @@ _/Users/USER/Documents/Arduino/libraries_.
 
 You should be able to pull new commits directly to this folder in your Arduino library.
 
-## 3) Setup the board
+## 3 Setup the board
 
 Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/firmware) to get started inside the Arduino IDE
 
