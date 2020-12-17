@@ -30,11 +30,13 @@ There are 3 methods of installation. If you have SSH enabled on your GitHub, we 
 
 #### A. Script install (If GitHub SSH enabled) Recommended 
     
-Download the CDP libraries install script here.
+If you have SSH set up with your GitHub account you can use the CDP install script to run an install script for the ClusterDuck protocol.
 
-To run the script open a terminal and cd  into the folder where you stored the script and  type the following:
+1. Make sure SSH is enabled on your laptop with your GitHub Account, if not instructions to setup [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account)
+2. Fork the [ClusterDuck Protocol source code](https://github.com/Call-for-Code/ClusterDuck-Protocol) (This repository)
+3. Copy and run the following command in your terminal
 
-    `./cdp-install-osx.sh <github_username>`
+`curl -s https://clusterduckprotocol.org/assets/Wiki_Script/MacOs.sh | bash -s <YOUR GITHUB USERNAME>`
 
 #### B. Manual Install 
 
