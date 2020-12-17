@@ -34,7 +34,7 @@ If you have SSH set up with your GitHub account you can use the CDP install scri
 
 1. Make sure SSH is enabled on your laptop with your GitHub Account, if not instructions to setup [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account)
 2. Fork the [ClusterDuck Protocol source code](https://github.com/Call-for-Code/ClusterDuck-Protocol) (This repository)
-3. Copy and run the following command in your terminal
+3. Copy and run the following command in your terminal and change it to your github username
 
 `curl -s https://clusterduckprotocol.org/assets/Wiki_Script/MacOs.sh | bash -s <YOUR GITHUB USERNAME>`
 
