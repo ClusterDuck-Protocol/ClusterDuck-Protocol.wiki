@@ -39,5 +39,7 @@
 ## Developer resources 👩🏻‍💻
 - [Design Document](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Design-Document)
 - [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
+- [Customise]
+  -[OTA](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Over-the-Air-updates)
 - [API](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 <!-- /MarkdownTOC -->
