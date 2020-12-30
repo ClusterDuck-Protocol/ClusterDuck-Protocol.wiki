@@ -1,17 +1,16 @@
-If you have a ESP32 based board or a WiFi-capable development board you can use WiFi to update the duck's firmware. If you did not turn off WiFi on the duck OTA updating should always be available with the default examples.
+With a ESP32 based board or a WiFi-capable development board we can use WiFi to update a duck's firmware (as long as WiFi is enabled in the ducks).
 
-We will flash the new ducks by sending a compiled binary Duck Firmware over WiFi to the duck. The first step would be to compile the Binary in the Arduino IDE and then send it to the Duck.
-
+To flash a duck over-the-air (OTA), all we have to do is compile firmware as a binary in Arduino and send it to the ducks over WiFi. 
 ### 1. Compile the firmware into binary 
 
 Open the Arduino IDE and the example or firmware you want to send to the Duck. 
 
-Go to Sketch -> Export compiled Binary. The Exported Binary will be saved in the same folder as your `.INO` file
+Go to _Sketch_ -> _Export compiled Binary_. The Exported Binary will be saved in the same folder as your `.INO` file
 
 ![binary](https://i.imgur.com/ZsQScgE.png)
 
 
-### 2. Connect to the duck's WiFi 
+### 2. Connect to a duck's WiFi 
 
 ![Wifi ap](https://i.imgur.com/VNWIgdP.png)
 
@@ -19,7 +18,7 @@ _On the left the PapaDuck on the right a Mamaduck or DuckLink_
 
 ### 3. Go to 192.168.1.1/update
 
-You will need to open a browser and go to `http://192.168.1.1/update` and it will ask for your username and password.
+Once connected to a duck, open a browser and go to `http://192.168.1.1/update.` It will ask for your username and password.
 
 Default:
 
@@ -32,7 +31,7 @@ You will need to change the default username and password at line number [line n
 
 ### 4. Upload the compiled binary
 
-Once you are on the update page you can upload the compiled binary you want on your duck.
+Upload the compiled binary once you are in the update page.
 
 Click on Choose File and select the .bin folder from your computer.
 ![upload bin](https://i.imgur.com/ak8SDlI.png)
