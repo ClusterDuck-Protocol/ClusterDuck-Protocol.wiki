@@ -21,7 +21,7 @@ The PapaDuck is the network gateway or uplink to the world wide web. When the Pa
 **Known PapaDuck Types:**
 - **PapaDuck** MQTT server uplink device
 - **BigDaddyDuck** PapaDuck to TCP/IP Network/Internet
-- **PapPi** PapaDuck built on a Raspberry PI for Local Arean Networks (LAN)
+- **Papi** PapaDuck built on a Raspberry PI for Local Arean Networks (LAN)
 - **DishDuck** – PapaDuck to Iridium satellite connection
 - **CellDuck** – PapaDuck to TCP/IP network via GSM or LTE or LTE/IoT data
 
