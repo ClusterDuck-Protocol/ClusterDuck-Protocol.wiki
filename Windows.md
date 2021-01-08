@@ -35,7 +35,7 @@ If you have SSH set up with your GitHub account you can use the CDP install scri
 
 #### B. Manual Install 
 1. Install Git Bash [here](https://gitforwindows.org/)
-1. Open up a terminal or a git command prompt
+1. Open Git Bash
 1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
 1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder 
  _/Users/USER/Documents/Arduino/libraries_. 
