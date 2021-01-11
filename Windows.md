@@ -31,7 +31,7 @@ If you have SSH set up with your GitHub account you can use the CDP install scri
 2. Fork the [ClusterDuck Protocol source code](https://github.com/Call-for-Code/ClusterDuck-Protocol) (This repository)
 3. Copy and run the following command in [Git Bash](https://gitforwindows.org/) and change it to your github username
 
-`curl -s https://clusterduckprotocol.org/assets/Wiki_Script/Windows.sh | bash -s <YOUR GITHUB USERNAME>`
+`curl -s https://clusterduckprotocol.org/assets/Wiki_Script/windows.sh | bash -s <YOUR GITHUB USERNAME>`
 
 #### B. Manual Install 
 1. Install Git Bash [here](https://gitforwindows.org/)
