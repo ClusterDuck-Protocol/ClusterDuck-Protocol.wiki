@@ -49,7 +49,7 @@ The second Duck you need to set up is the PapaDuck, Disconnect your Mama from th
 
 For this duck you need to provide your local WiFi credentials for the WiFi network you want to connect to. Setup your SSID and Password between the “” in the code.
 
-If you want to set up your own IoT cloud solution follow [these](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform) steps. If you want to use Project OWL's DMS (Data Management System) reach out to us [here](https:www.project-owl.com/slack). For both you will need to provide your Credentials in the PapaDuck Example as shown below.
+If you want to set up your own IoT cloud solution follow [these](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform) steps. If you want to use Project OWL's DMS (Data Management System) reach out to us [here](https:www.project-owl.com/slack). For both you will need to provide your Credentials in the PapaDuck Example as shown below. 
 
 
 
@@ -68,6 +68,8 @@ If you want to set up your own IoT cloud solution follow [these](https://github.
 After you put in your credentials press upload, follow the same steps as the MamaDuck. After the upload is complete open the serial monitor and look for `PapaDuck setup complete` (You might need to restart the board to see the boot information in the serial monitor).
 
 If you see a lot of `..........` in the Serial monitor make sure your Wifi and IoT credentials are correct.
+
+Note: You will need to be connected to both WiFi and MQTT before receiving any messages.
 
 ### 5. Test the Ducks
 
