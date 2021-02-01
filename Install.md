@@ -29,11 +29,11 @@ _Note: every ClusterDuck network needs at least 1 MamaDuck and 1 PapaDuck_
 
 ### 3. Setup MamaDuck
 
-To setup a MamaDuck you need to set the DuckID on line number 24 between the "". Each device is required to have a unique identifier to operate properly in the network. You can modify the code for your needs or use any of the sensor example files in the SensoreExample Folder. For any api references and more explanation see [API reference](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html) or go to [the Source code](https://github.com/Code-and-Response/ClusterDuck-Protocol)
+To setup a MamaDuck you need to set the DuckID on line number 32 `std::vector<byte> devId = {'M', 'A', 'M', 'A', '0', '0', '0', '1'};`, Make sure the final DuckID is 8 characters long. Each device is required to have a unique identifier to operate properly in the network. You can modify the code for your needs or use any of the sensor example files in the SensoreExample Folder. For any api references and more explanation see [API reference](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html) or go to [the Source code](https://github.com/Code-and-Response/ClusterDuck-Protocol)
 
-`// Set device ID between ""`
+`// Set device ID by adding 8 caracthers`
 
-`MamaDuck duck = MamaDuck("DuckOne");`
+`std::vector<byte> devId = {'M', 'A', 'M', 'A', '0', '0', '0', '1'};`
 
 After you set the DuckID you can upload the Firmware to your development board. Click on the arrow shown below.
 ![uplaod](https://i.imgur.com/1QoOeGT.png)
