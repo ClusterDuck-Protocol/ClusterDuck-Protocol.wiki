@@ -1,7 +1,7 @@
 
 By following the steps below you can get a Windows Dev environment up and running in no time
 
-### WINDOWS Installation [video](https://www.youtube.com/watch?v=M9knICSWEC0&t=350s)
+### Windows Installation [video](https://www.youtube.com/watch?v=M9knICSWEC0&t=350s)
 
 ## 1. Install the IDE
 
