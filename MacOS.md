@@ -1,6 +1,8 @@
 
  By following the steps below you can get a macOS Dev environment up and running in no time
 
+### MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)
+
 ## 1. Install the IDE
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
