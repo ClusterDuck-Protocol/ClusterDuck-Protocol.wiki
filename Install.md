@@ -10,6 +10,8 @@ Next go to Tools -> Board -> ESP32 Arduino and select your board.
 
 ![Boards](https://i.imgur.com/jn8EJB0.png)
 
+Open the Arduino IDE
+
 After you selected the correct port go to Tools -> Port and select the correct port.
 For MacOs select USB_UART port
 For Windows try the different COM ports
