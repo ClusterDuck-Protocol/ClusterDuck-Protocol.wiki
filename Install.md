@@ -37,7 +37,7 @@ To setup a MamaDuck you need to set the DuckID on line number 32 `std::vector<by
 
 `// Set device ID by adding 8 caracthers`
 
-`std::vector<byte> devId = {'M', 'A', 'M', 'A', '0', '0', '0', '1'};`
+`std::strng deviceId = {"MAMADUCK"};`
 
 After you set the DuckID you can upload the Firmware to your development board. Click on the arrow shown below.
 ![uplaod](https://i.imgur.com/1QoOeGT.png)
