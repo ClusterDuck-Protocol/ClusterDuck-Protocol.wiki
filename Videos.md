@@ -15,4 +15,4 @@
 
 ## Episode 3: Setup and Upload a Duck | Simple CDP Network
 
-[![YT2B](https://img.youtube.com/vi/l2P9NIA1Os/0.jpg)](https://www.youtube.com/watch?v=l2P9NIA1Os)
+[![YT2B](https://img.youtube.com/vi/0l2P9NIA1Os/0.jpg)](https://www.youtube.com/watch?v=0l2P9NIA1Os)
