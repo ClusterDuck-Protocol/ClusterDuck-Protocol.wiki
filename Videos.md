@@ -11,3 +11,8 @@
 ## Episode 2B: CDP Install windows
 
 [![YT2B](https://img.youtube.com/vi/M9knICSWEC0/0.jpg)](https://www.youtube.com/watch?v=M9knICSWEC0)
+
+
+## Episode 3: Setup and Upload a Duck | Simple CDP Network
+
+[![YT2B](https://img.youtube.com/vi/l2P9NIA1Os/0.jpg)](https://www.youtube.com/watch?v=l2P9NIA1Os)
