@@ -2,3 +2,5 @@ We are working hard to create more ways to communicate with your ducks. We devel
 
 Learn more about it here:
 [DuckApp](https://github.com/Project-Owl/DuckApp)
+
+![Imgur](https://i.imgur.com/PJTfHpk.jpg)
