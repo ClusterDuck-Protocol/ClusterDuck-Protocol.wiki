@@ -11,7 +11,7 @@ In this section we will go over step-by-step how to acquire the needed hardware 
 -->
 
 ## 1. Get the Hardware
-* [List of hardware we have used and tested.](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware). There are several electronics boards we have used and tested.  While there are many we have tested and can confirm work, there may be many others that work we have not yet tried.  Some examples of hardware you can use to create a Duck:
+* [List of hardware we have used and tested.](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) There are several electronics boards we have used and tested.  While there are many we have tested and can confirm work, there may be many others that work we have not yet tried.  Some examples of hardware you can use to create a Duck:
     * [Heltec LoRa ESP32](https://www.amazon.com/MakerFocus-Development-Bluetooth-0-96inch-Display/dp/B076MSLFC9/ref=sr_1_5)
     * [TTGO T-Beam ESP32](https://www.amazon.com/TTGO-T-Beam-915Mhz-Wireless-Bluetooth/dp/B07PP7FTCZ/ref=sxts_sxwds-bia-wc-p13n1_0)
 * For a simple CDN, we need two Ducks (LoRa boards). (If you want to create a bigger network, you need to have more boards.)
