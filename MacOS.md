@@ -3,6 +3,8 @@
 
 ### MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)
 
+**Mac OS Big sure IDE compilation fix available [here](#Big_Sur)**
+
 ## 1. Install the IDE
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
@@ -86,6 +88,18 @@ Go to the following websites and download the Libraries:
 ## 3. Setup the board
 
 Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/install) to get started inside the Arduino IDE
+
+### Mac OS Big Sur Fix
+If your IDE won't compile because of an ESPtool.py problem run the following command and restart the iDE
+
+`mkdir -p ~/Documents/Arduino/hardware/espressif && \`
+`cd ~/Documents/Arduino/hardware/espressif && \`
+`git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \`
+`cd esp32 && \`
+`git submodule update --init --recursive --depth 1 && \`
+`cd tools && \`
+`python get.py `
+
 
 
 
