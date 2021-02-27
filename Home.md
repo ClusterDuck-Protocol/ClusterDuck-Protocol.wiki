@@ -26,7 +26,7 @@ Applications of the CDP have grown beyond Hurricane response to adapt for other 
 ![wiki-section-border](https://i.imgur.com/YXloe0R.jpg)
 
 ## How does it work?
-![Overview]([Imgur](https://i.imgur.com/axYU2k2.jpg))
+![Imgur](https://i.imgur.com/axYU2k2.jpg)
 The ClusterDuck Protocol is a firmware that may be loaded on to small Internet-of-Things (IoT) electronics turning them into Ducks.  A Duck is an ad-hoc mesh network node that can connect to others in network clusters we call the ClusterDuck Network (CDN).  This network provides a foundation for communications and sensors in infrastructure-deprived environments. 
 
 Civilians, first responders, and others may connect to DuckLinks over WiFi or Bluetooth with their smartphone or computer to submit information to the network. These Ducks communicate that information with other Ducks, and ultimately up to the world wide web through a network gateway somewhere with a connection or over satellite.  Ducks with sensors attached can leverage the CDP to operate autonomously collecting data about their environment and help to provide response efforts and emergency personnel with improved situational awareness. 
