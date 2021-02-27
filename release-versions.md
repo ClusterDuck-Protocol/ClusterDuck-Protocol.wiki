@@ -1,7 +1,4 @@
-ClusterDuck Protocol Release Versions 2021
-==========================================
-
-Timo Wielink | 21 January 2021
+Author: Timo Wielink 
 
 ### Why this Document?
 
