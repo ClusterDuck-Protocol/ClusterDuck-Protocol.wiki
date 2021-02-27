@@ -8,11 +8,11 @@ We need to track the updates and features being added to the CDP, we will define
 
 If you are adding a piece of code to the CDP we want to track all the changes being made, so everyone using the CDP knows what has been changed and most importantly knows its compatibility. We will base our version numbers on a very common standard called Semantic Versioning. This means that the Version number is based on 3 or 4 (If you have build numbers) numbers, that tell you where you are in development.
 
--   First Number: Tracks major changes
+-   **First Number:** Tracks major changes
 
--   Second Number: Tracks minor changes
+-   **Second Number:** Tracks minor changes
 
--   Third Number: Tracks patches or mere bug fixes
+-   **Third Number:** Tracks patches or mere bug fixes
 
 So for example, if the CDP is on V2.0.1 that means we are the second major update that likely won't work with V 1.x.x and that we have made no minor changes but we did patch one thing. 
 
