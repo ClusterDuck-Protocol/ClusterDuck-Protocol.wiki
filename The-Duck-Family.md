@@ -33,6 +33,8 @@ A secondary function of the mama duck is to provide a captive web portal over Wi
 
 Other possible functions of the MamaDuck include acting as a variety of sensor foundations for almost any type of application from location (GPS), to temperature, humidity, moisture, air quality, movement, etc.  The Duck can read the sensors and create a message from the data, and again send it out to the network to eventually uplink out of the mesh.
 
+[Customize your MamaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/customize)
+
 **Known MamaDuck Types:**
 - **MamaDuck** network relay, may have a WiFi or other connectivities
 - **DiscoDuck** MamaDuck communications using a phone app for cellular and WiFi oversaturated environments 
