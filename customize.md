@@ -27,7 +27,7 @@ MamaDuck duck = MamaDuck();
 void setup(){
 
   // Change the Duck SSID
-  duck.setupWifi(const char * ap = "DUCK CUSTOM PORTAL");
+  duck.setupWifi(const char * ap = "DUCK CUSTOM SSID");
 
 }
 ```
