@@ -26,6 +26,7 @@ MamaDuck duck = MamaDuck();
 
 void setup(){
 
+  // Change the Duck SSID
   duck.setupWifi(const char * ap = "DUCK CUSTOM PORTAL");
 
 }
@@ -38,19 +39,67 @@ void setup(){
 
 Chnage the baud rate, baudRate default: 115200
 
-`duck.setupRadio(int baudRate = 115200)`
+```
+#include <MamaDuck.h>
+
+// create a MamaDuck Instance
+MamaDuck duck = MamaDuck();
+
+void setup(){
+
+  // Change the Serial BaudRate
+  duck.setupRadio(int baudRate = 115200)
+
+}
+```
+
+
 
 ### Change the Lora Radio Configuration
 All of our supported development boards are defined in the [CDPCFG.h](https://github.com/Call-for-Code/ClusterDuck-Protocol/blob/master/src/include/cdpcfg.h)if you want to add another LoRa configuration to the setup us the following method:
 
-`setupRadio	(	float 	band = CDPCFG_RF_LORA_FREQ,
-int 	ss = CDPCFG_PIN_LORA_CS,
-int 	rst = CDPCFG_PIN_LORA_RST,
-int 	di0 = CDPCFG_PIN_LORA_DIO0,
-int 	di1 = CDPCFG_PIN_LORA_DIO1,
-int 	txPower = CDPCFG_RF_LORA_TXPOW 
-)	`
 
+```
+#include <MamaDuck.h>
+
+// create a MamaDuck Instance
+MamaDuck duck = MamaDuck();
+
+// LORA RF CONFIG
+#define LORA_FREQ 915.0 // Frequency Range. Set for US Region 915.0Mhz
+#define LORA_TXPOWER 20 // Transmit Power
+#define LORA_CS_PIN 18
+#define LORA_DIO0_PIN 26
+#define LORA_DIO1_PIN -1 // unused
+#define LORA_RST_PIN 14
+
+void setup(){
+
+  // Change the Serial BaudRate
+  duck.setupRadio(LORA_FREQ, LORA_CS_PIN, LORA_RST_PIN, LORA_DIO0_PIN, LORA_DIO1_PIN, LORA_TXPOWER);	
+
+}
+```
+
+
+### Change Captive Portal
+By default, every Duck has a Simple captive Portal that shows a simple message box for info. If you want to change the Captive Portal you can pass in a different portal in the `duck.setupWebserver();` setup. There is a [Custom Portal Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/2.Custom-Mama-Example/Custom-Portal-Example) that sets up an Emergency portal which you can modify yourself.
+```
+#include <MamaDuck.h>
+
+// create a MamaDuck Instance
+MamaDuck duck = MamaDuck();
+
+// You can build and modify your own Captive Portal by making edits to emergencyPortal.h 
+#include "emergencyPortal.h"
+
+void setup(){
+
+ // initialize web server, enabling the captive portal and pass in a Custom Captive portal from emergencyPortal.h
+  duck.setupWebServer(true, emergencyPortal);	
+
+}
+```
 
 
 
