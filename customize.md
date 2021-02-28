@@ -1,7 +1,7 @@
 #### Full API documentation can be found [here](https://call-for-code.github.io/ClusterDuck-Protocol/html/class_duck.html#a65753b7b6eb80c4639f6bf165b8db9a6)
 
 
-## MamaDuck
+## Edit the Duck's
 
 The default Mama Example has a class `duck.setupwithdefaults()` that sets up the minimum classed needed to use a MamaDuck, is sets up the following methods.
 
