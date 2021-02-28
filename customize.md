@@ -86,12 +86,13 @@ void setup(){
 By default, every Duck has a Simple captive Portal that shows a simple message box for info. If you want to change the Captive Portal you can pass in a different portal in the `duck.setupWebserver();` setup. There is a [Custom Portal Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/2.Custom-Mama-Example/Custom-Portal-Example) that sets up an Emergency portal which you can modify yourself.
 ```
 #include <MamaDuck.h>
+// You can build and modify your own Captive Portal by making edits to emergencyPortal.h 
+#include "emergencyPortal.h"
 
 // create a MamaDuck Instance
 MamaDuck duck = MamaDuck();
 
-// You can build and modify your own Captive Portal by making edits to emergencyPortal.h 
-#include "emergencyPortal.h"
+
 
 void setup(){
 
