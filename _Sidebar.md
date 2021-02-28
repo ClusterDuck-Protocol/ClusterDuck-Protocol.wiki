@@ -41,6 +41,6 @@
 - [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 - [Versioning](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/release-versions)
 - [Customize]()
-   - [OTA](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Over-the-Air-updates)
+- [OTA](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Over-the-Air-updates)
 - [API](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 <!-- /MarkdownTOC -->
