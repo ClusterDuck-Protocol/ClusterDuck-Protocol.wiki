@@ -87,7 +87,7 @@ By default, every Duck has a Simple captive Portal that shows a simple message b
 ```
 #include <MamaDuck.h>
 // You can build and modify your own Captive Portal by making edits to emergencyPortal.h 
-#include "emergencyPortal.h"
+#include "Portal.h"
 
 // create a MamaDuck Instance
 MamaDuck duck = MamaDuck();
@@ -96,11 +96,27 @@ MamaDuck duck = MamaDuck();
 
 void setup(){
 
- // initialize web server, enabling the captive portal and pass in a Custom Captive portal from emergencyPortal.h
-  duck.setupWebServer(true, emergencyPortal);	
+ // initialize web server, enabling the captive portal and pass in a Custom Captive portal from Portal.h
+  duck.setupWebServer(true,CustomPortal);	
 
 }
 ```
+You will need to have a PORTAL.h inside of your sketch folder and needs to look something like this;
+
+```
+#ifndef PORTAL_H
+#define PORTAL_H
+
+const char CustomPortal[] PROGMEM = R"=====(
+<!DOCTYPE html>
+<HTML>
+// YOUR HTML PORTAL
+</html>
+)=====";
+
+#endif
+```
+
 
 
 
