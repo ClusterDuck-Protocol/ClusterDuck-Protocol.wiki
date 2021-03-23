@@ -90,7 +90,7 @@ Go to the following websites and download the Libraries:
 Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/install) to get started inside the Arduino IDE
 
 ### Mac OS Big Sur Fix
-If your IDE won't compile because of an ESPtool.py problem run the following command and restart the iDE
+If your IDE does not compile because of an ESPtool.py problem run the following command and restart the iDE
 
 `mkdir -p ~/Documents/Arduino/hardware/espressif && \`
 `cd ~/Documents/Arduino/hardware/espressif && \`
