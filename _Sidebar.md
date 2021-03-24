@@ -32,9 +32,6 @@
 - [Setup the network](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
 - [Setting up the IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
 
-## Additional Information 🤔
-- [FAQs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/frequently-asked-questions)
-- [CDP Leadership](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/technical-steering-committee)
    
 ## Developer resources 👩🏻‍💻
 - [Design Document](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Design-Document)
@@ -43,4 +40,8 @@
 - [Customize](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/customize)
 - [OTA](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Over-the-Air-updates)
 - [API](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
+
+## Additional Information 🤔
+- [FAQs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/frequently-asked-questions)
+- [CDP Leadership](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/technical-steering-committee)
 <!-- /MarkdownTOC -->
