@@ -3,7 +3,7 @@
 In order for the PapaDuck to communicate with the internet, you need to create a device in the IBM Watson IoT Platform. Creating a device allows you to connect your an IoT device (in this case, the PapaDuck) to IBM Watson. You are telling IBM Watson to let the device connect to the internet and receive its data.
 
 Follow these steps to connect a device to IBM Watson IoT Platform
-1. Create an IBM Cloud account through [this link](https://ibm.biz/BdqiVW). Fill out all the required information and confirm your email address.
+1. Create an IBM Cloud account through [this link](https://developer.ibm.com/callforcode/solutions/projects/get-started/). Fill out all the required information and confirm your email address.
 1. Follow this link to provision an instance of the [IBM Watson IoT Platform](https://cloud.ibm.com/catalog/services/internet-of-things-platform). Note: you can also find this by [browsing through the catalog](https://cloud.ibm.com/catalog).
 1. Make sure the Lite plan is selected and click `Create`.  You can change the `Service Name` if you want to, but it's not required.
 
