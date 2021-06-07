@@ -1,0 +1,4 @@
+For this project, we set up a Travis build server to compile the ClusterDuck Protocol Example files. Travis will tell us if a pull request or current branch has any errors in it by compiling the example files for an ESP32 device.
+
+_NOTE: The new Arduino CLI breaks our compilation method, we reverted back to 0.17.0_
+
