@@ -2,3 +2,5 @@ For this project, we set up a Travis build server to compile the ClusterDuck Pro
 
 _NOTE: The new Arduino CLI breaks our compilation method, we reverted back to 0.17.0_
 
+
+Visit Travis [here](https://travis-ci.com/github/Call-for-Code/ClusterDuck-Protocol).
