@@ -38,6 +38,7 @@
 - [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 - [Versioning](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/release-versions)
 - [Customize](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/customize)
+- [OTA](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Travis-build-server)
 - [OTA](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Over-the-Air-updates)
 - [API](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 
