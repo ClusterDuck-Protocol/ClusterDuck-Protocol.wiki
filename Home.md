@@ -10,6 +10,10 @@ You might be here looking for information on some key concepts:
 * What kind of projects are being built with the Duck family?  [Active Duck Projects](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects)
 * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
 * Just give me the API stuff. [CDP API Documentation](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
+* I want to join the community to learn more! 
+  * [Weekly town hall is every Monday at 2pm ET](https://meet.google.com/unq-duaq-ygj)
+  * Weekly livestreams are every Thursday at 1pm ET
+  * [Join us in Slack](https://www.project-owl.com/slack)
 
 ![wiki-section-border](https://i.imgur.com/YXloe0R.jpg)
 
