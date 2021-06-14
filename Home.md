@@ -12,7 +12,7 @@ You might be here looking for information on some key concepts:
 * Just give me the API stuff. [CDP API Documentation](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 * I want to join the community to learn more! 
   * [Weekly town hall is every Monday at 2pm ET](https://meet.google.com/unq-duaq-ygj)
-  * Weekly livestreams are every Thursday at 1pm ET
+  * [Weekly livestreams are every Thursday at 1pm ET](https://www.youtube.com/channel/UCsQPZNes8Vov_nWSh1huk2w)
   * [Join us in Slack](https://www.project-owl.com/slack)
 
 ![wiki-section-border](https://i.imgur.com/YXloe0R.jpg)
