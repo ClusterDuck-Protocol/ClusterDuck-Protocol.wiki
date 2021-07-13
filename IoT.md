@@ -2,6 +2,7 @@
 
 In order for the PapaDuck to communicate with the internet, you need to create a device in the IBM Watson IoT Platform. Creating a device allows you to connect your an IoT device (in this case, the PapaDuck) to IBM Watson. You are telling IBM Watson to let the device connect to the internet and receive its data.
 
+### Connect a Pyrrha device to IBM Watson IoT Platform
 Follow these steps to connect a device to IBM Watson IoT Platform
 1. Create an IBM Cloud account through [this link](https://developer.ibm.com/callforcode/solutions/projects/get-started/). Fill out all the required information and confirm your email address.
 1. Follow this link to provision an instance of the [IBM Watson IoT Platform](https://cloud.ibm.com/catalog/services/internet-of-things-platform). Note: you can also find this by [browsing through the catalog](https://cloud.ibm.com/catalog).
@@ -39,4 +40,7 @@ Follow these steps to connect a device to IBM Watson IoT Platform
 
 1. Open `PapaDuckExample.ino` and replace `ORG`, `DEVICE_ID`, `DEVICE_TYPE`, and `TOKEN` with the information from the summary screen. Make sure you also have the correct WiFi SSID and password filled out in that file as well. After you flash the duck with this information, you'll see data flowing through the IBM Watson IoT Platform.
 
-![iot-platform-11](https://www.project-owl.com/assets/wiki/iot-platform-11.png)
+TBD - add screenshot here
+
+### Connect an application to IBM Watson IoT Platform
+TBD
