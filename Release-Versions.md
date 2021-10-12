@@ -40,6 +40,8 @@ We need to track these version numbers in GitHub and make the necessary releases
 
 -   [Library.json](https://github.com/Call-for-Code/ClusterDuck-Protocol/blob/master/library.json)
 
+-   duckUtils.h
+
 After the Pull request is merged we need to decide if a GitHub Release is necessary. 
 
 ### GitHub releases 
