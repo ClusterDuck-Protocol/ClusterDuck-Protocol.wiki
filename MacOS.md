@@ -5,6 +5,8 @@
 
 **Mac OS Big sure IDE compilation fix available [here](#Big_Sur)**
 
+** TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)
+
 ## 1. Install the IDE
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
