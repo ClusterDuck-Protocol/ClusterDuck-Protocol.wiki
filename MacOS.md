@@ -5,7 +5,7 @@
 
 **Mac OS Big sure IDE compilation fix available [here](#Big_Sur)**
 
-** TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)
+**TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)
 
 ## 1. Install the IDE
 
