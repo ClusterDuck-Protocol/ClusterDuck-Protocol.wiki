@@ -25,11 +25,11 @@ To get a basic setup of CDP running on some electronics, we first need to do a f
 * For a simple CDN, you will want to make at least two Ducks. (If you want to create a bigger network, you need to have more boards.)
 
 ## 2. Get the Software
-We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE and PlatformIO.
+We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE, but some community members have used PlatformIO.
 * [Arduino IDE]
-   - [Windows](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/windows)
-   - [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
-   - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
+   - [Install Arduino IDE and CDP on Windows](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/windows)
+   - [Install Arduino IDE and CDP on Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
+   - [Install Arduino IDE and CDP on MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 * [PlatformIO]
 
 ## 3. Setup the network 
