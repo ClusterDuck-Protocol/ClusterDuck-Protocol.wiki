@@ -3,7 +3,7 @@
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## Meet The Duck Family
-When the ClusterDuck Protocol was first developed there existed three "species" of ducks:  MamaDucks, PapaDucks, and DuckLinks. More recently, we've found the community developing endless variants to this original concept.  We provide this information as background for new members to the community.
+When the ClusterDuck Protocol was first developed there existed three "species" of ducks:  MamaDucks, PapaDucks, and DuckLinks. More recently, the CDP community has developed endless variants to this original concept.  We provide this information as background for new members to the community.
 
 * **PapaDuck** is a network gateway that forwards activity and data on any ClusterDuck Network up to the cloud.
 
