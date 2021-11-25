@@ -44,7 +44,9 @@ There are 3 optional methods you can use to install libraries and dependencies o
 
 #### Method B. Manual Install 
 
-Open up a terminal or a git command prompt`git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`Run inside the copied 'ClusterDuck-Protocol' the following `git submodule update --init --recursive`
+1. Open up a terminal or a git command prompt
+2. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
+3. Run inside the copied 'ClusterDuck-Protocol' the following `git submodule update --init --recursive`
 4. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder 
  _/Users/USER/Documents/Arduino/libraries_. 
 5. Navigate into the `ClusterDuck-Protocol` folder and open the `Libraries` folder
