@@ -1,4 +1,4 @@
-![Table of Contents](https://i.imgur.com/Twfwysx.png)
+![Table of Contents](https://i.imgur.com/u3RRbMG.png)
 
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
  [🏠 **Home**](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki)<br/>
