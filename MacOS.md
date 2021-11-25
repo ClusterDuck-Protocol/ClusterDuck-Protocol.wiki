@@ -13,8 +13,8 @@ Some helpful links:
 * **TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)**
 
 * **Mac OS Big Sur Fix** If your IDE does not compile because of an ESPtool.py problem run the following command and then restart Arduino IDE
-1. `mkdir -p ~/Documents/Arduino/hardware/espressif && \`
-2. `cd ~/Documents/Arduino/hardware/espressif && \`
+    `mkdir -p ~/Documents/Arduino/hardware/espressif && \`
+    `cd ~/Documents/Arduino/hardware/espressif && \`
 3. `git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \`
 4. `cd esp32 && \`
 5. `git submodule update --init --recursive --depth 1 && \`
