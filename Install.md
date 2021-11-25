@@ -8,9 +8,7 @@ Take one of your devices and plug it into your computer.
 
 ![Connected ESP32 board](https://i.imgur.com/QzFIkpw.jpg)
 
-Open the Arduino IDE
-
-Next go to Tools -> Board -> ESP32 Arduino and select your board.
+Then, open the Arduino IDE and go to Tools -> Board -> ESP32 Arduino and select your board.
 
 ![Boards](https://i.imgur.com/jn8EJB0.png)
 
