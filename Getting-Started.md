@@ -22,7 +22,7 @@ To get a basic setup of CDP running on some electronics, we first need to do a f
 * [List of hardware we have used and tested.](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) There are several electronics boards we have used and tested.  While there are many we have tested and can confirm work, there may be many others that work we have not yet tried.  Some examples of hardware you can use to create a Duck:
     * [Heltec LoRa ESP32](https://www.amazon.com/MakerFocus-Development-Bluetooth-0-96inch-Display/dp/B076MSLFC9/ref=sr_1_5)
     * [TTGO T-Beam ESP32](https://www.amazon.com/TTGO-T-Beam-915Mhz-Wireless-Bluetooth/dp/B07PP7FTCZ/ref=sxts_sxwds-bia-wc-p13n1_0)
-* For a simple CDN, you will want at least two Ducks (two of the above electronics boards). (If you want to create a bigger network, you need to have more boards.)
+* For a simple CDN, you will want to make at least two Ducks. (If you want to create a bigger network, you need to have more boards.)
 
 ## 2. Get the Software
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE and PlatformIO.
