@@ -67,8 +67,6 @@ You should be able to pull new commits directly to this folder in your Arduino l
 
 #### Method C. Zip Install
 
-To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
-
 Go to the following websites and download the Libraries:
 
 * [adafruit/Adafruit-BMP085-Library: A powerful but easy to use BMP085/BMP180 Library](https://github.com/adafruit/Adafruit-BMP085-Library)
@@ -88,6 +86,8 @@ Go to the following websites and download the Libraries:
 * [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer)
 * [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
 * [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+
+To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
