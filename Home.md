@@ -1,4 +1,4 @@
-![](https://i.imgur.com/zAiusvz.jpg)
+![](https://i.imgur.com/dMlrvTK.jpg)
 
 # Welcome to the ClusterDuck Protocol (CDP)!
 The CDP is a firmware for Internet-of-Things electronics devices that utilizes LoRa (Long Range radio), Bluetooth, WiFi, and a variety of sensor integrations.  This customizable technology gives you the ability to set up ad-hoc sensor and communications networks in areas where connectivity may be degraded, hard to work with, or nonexistent.
