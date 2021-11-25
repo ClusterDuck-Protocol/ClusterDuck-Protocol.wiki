@@ -3,7 +3,7 @@
 This page documents the steps to install Arduino IDE on macOS, set up your Dev environment, and prepare to upload the CDP on your electronics.
 
 Some helpful links:
-* **MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)
+* **MacOS installation** [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)
 
 * **Mac OS Big sure IDE compilation fix available [here](#Big_Sur)**
 
