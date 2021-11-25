@@ -1,4 +1,8 @@
-After the Arduino IDE is set up on your operating system we can start flashing our ducks. To create a basic ClusterDuck Network (CDN) we recommend at least two devices, a MamaDuck and a PapaDuck. If you want a larger network, you can make as many Ducks as you want.  In this section we will step-by-step set up your basic ClusterDuck Network. 
+After the Arduino IDE is set up on your operating system we can start flashing our ducks. To create a basic ClusterDuck Network (CDN) we recommend at least two devices, a MamaDuck and a PapaDuck. If you want a larger network, you can make as many Ducks as you want.  In this section we will step-by-step set up your basic ClusterDuck Network. This will happen in at least 4 steps:
+1. Connect the first electronic board and select it in your IDE (such as Arduino)
+2. Select the Duck We Will Make
+3. Setting Up a MamaDuck
+4. Setting Up a PapaDuck
 
 ***
 
@@ -21,7 +25,7 @@ For Windows try the different COM ports
 ![ports](https://i.imgur.com/HH6fo4o.png)
 
 
-### 2. Select Duck:
+### 2. Select the Duck We Will Make
 
 At this point you will need to choose what kind of Duck you want to make. There are Examples for different Ducks included in the ClusterDuck Protocol. We recommend starting with a MamaDuck, Go to File -> Examples -> ClusterDuck -> Ducks -> MamaDuck
 
@@ -31,7 +35,7 @@ At this point you will need to choose what kind of Duck you want to make. There 
 _Note: every ClusterDuck network needs at least 1 MamaDuck and 1 PapaDuck_
 
 
-### 3. Setup MamaDuck
+### 3. Setting Up a MamaDuck
 
 To setup a MamaDuck you need to set the DuckID on line number 32 `std::vector<byte> devId = {'M', 'A', 'M', 'A', '0', '0', '0', '1'};`, Make sure the final DuckID is 8 characters long. Each device is required to have a unique identifier to operate properly in the network. You can modify the code for your needs or use any of the sensor example files in the SensoreExample Folder. For any api references and more explanation see [API reference](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html) or go to [the Source code](https://github.com/Code-and-Response/ClusterDuck-Protocol)
 
@@ -47,7 +51,7 @@ Click on the magnifying glass on the top right corner and set the baud rate at t
 
 ![Install](https://i.imgur.com/JyoCXZD.png)
 
-### 4. Setup PapaDuck
+### 4. Setting Up a PapaDuck
 
 The second Duck you need to set up is the PapaDuck, Disconnect your Mama from the computer and get another development board. You need to connect the Papa to your local WiFi network. Go to File -> Examples -> ClusterDuck -> Ducks -> PapaDuck and open the PapaDuck example.
 
