@@ -15,7 +15,7 @@ Additional information about CDP and the community:
 * I want to join the community to learn more! 
   * [Weekly town hall is every Monday at 2pm ET](https://meet.google.com/unq-duaq-ygj)
   * [Weekly livestreams are every Thursday at 1pm ET](https://www.youtube.com/channel/UCsQPZNes8Vov_nWSh1huk2w)
-  * [Join us in Slack](https://www.project-owl.com/slack)
+* Having trouble?  The best way to speak with developers is to find us in Slack.  The community is here all day, every day.  [Join us in Slack](https://www.project-owl.com/slack)
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
