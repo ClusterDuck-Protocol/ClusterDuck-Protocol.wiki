@@ -27,6 +27,8 @@ Some helpful links:
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
+
 ## Part Two: Install the necessary libraries
 
 There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
