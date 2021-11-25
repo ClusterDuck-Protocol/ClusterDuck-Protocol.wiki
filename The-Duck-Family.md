@@ -5,11 +5,11 @@
 ## Meet The Duck Family
 When the ClusterDuck Protocol was first developed there existed three "species" of ducks:  MamaDucks, PapaDucks, and DuckLinks. However, in most networks we've seen only two types of Ducks are primarily utilized (MamaDucks and PapaDucks) with a specialized third type (DuckLinks) for extreme low power use and edge sensors.
 
-**PapaDuck** is a network gateway that forwards activity and data on any ClusterDuck Network up to the cloud.
+* **PapaDuck** is a network gateway that forwards activity and data on any ClusterDuck Network up to the cloud.
 
-**MamaDuck** acts as a network node, repeater, and in some cases a sensor device. The MamaDucks are the core elements that hold together ClusterDuck networks as they grow in size and activity.
+* **MamaDuck** acts as a network node, repeater, and in some cases a sensor device. The MamaDucks are the core elements that hold together ClusterDuck networks as they grow in size and activity.
 
-**DuckLink** is an edge network node and often used for sensor readings.
+* **DuckLink** is an edge network node and often used for sensor readings.
 
 **All Ducks can be built from of a variety of electronics.  See [list of hardware](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) for more information.**
 
