@@ -5,7 +5,7 @@ This page documents the steps to install Arduino IDE on macOS, set up your Dev e
 Some helpful links:
 * **MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)**
 
-* **Mac OS Big sure IDE compilation fix available [here](#Big_Sur)**
+* **Mac OS Big Sur IDE compilation bug fix available [here](#Big_Sur)**
 
 * **TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)**
 
