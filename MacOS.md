@@ -22,10 +22,7 @@ Some helpful links:
 
 3. Install the ESP32 core Library by opening the Arduino IDE menu and go to [File] > [Preferences]. In [Additional Boards Manager URLs] add the following string:  `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` - if there is already a URL here, add a comma at the end and then add this URL.
 
-4. Next, you will need to load the  ESP32 Boards to your Arduino IDE
-   
-    From  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager]
-    Search for "esp32". You should see the "esp32" by Espressif Systems" library. Install this library.
+4. Next, you will need to load the  ESP32 Boards to your Arduino IDE.  From  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager], Search for "esp32". You should see the "esp32" by Espressif Systems" library. Install this library.
 
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
