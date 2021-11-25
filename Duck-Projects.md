@@ -1,3 +1,10 @@
+The following list is a set of projects actively under development by the CDP community.  While this highlights some projects, these are not the only projects that community members are working on.  Find us in Slack to see the latest development.  This page will discuss several ongoing efforts including:
+* **DetectorDuck**
+* **SensorDuck**
+* **DuckEgg**
+* **DishDuck**
+* **DMS Lite**
+
 ## DetectorDuck
 When the CDN is up and running, how would you know if you are in range of the network? The solution is the DetectorDuck. A DetectorDuck can detect other Ducks close by. It uses an innate feature of a Duck that calculates a value called the Received Signal Strength Indicator (RSSI). The RSSI value tells how strong a signal is being received. If the RSSI is low, then the signal is weak and if it is high, then the signal is strong. Based on the RSSI value, a DetectorDuck can turn green (great signal), purple (good signal), red (fair signal), and blue (no signal). 
 
