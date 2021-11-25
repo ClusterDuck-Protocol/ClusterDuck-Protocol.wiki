@@ -15,7 +15,7 @@ You might be here looking for information on some key concepts:
   * [Weekly livestreams are every Thursday at 1pm ET](https://www.youtube.com/channel/UCsQPZNes8Vov_nWSh1huk2w)
   * [Join us in Slack](https://www.project-owl.com/slack)
 
-![wiki-section-border](https://i.imgur.com/c1A060l.png)
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## Why did we make the ClusterDuck Protocol?
 ![Hurricane Florence](https://i.imgur.com/Qwg908E.jpg)
