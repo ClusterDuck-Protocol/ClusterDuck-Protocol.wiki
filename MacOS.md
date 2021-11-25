@@ -91,6 +91,7 @@ Go to the following websites and download the Libraries:
 * [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
 * [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
 
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## Part Three: Upload CDP to Electronics
 
