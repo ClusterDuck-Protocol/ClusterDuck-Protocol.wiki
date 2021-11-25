@@ -11,7 +11,7 @@ Some helpful links:
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
-## 1. Install the IDE
+## 1. Install the Arduino IDE on MacOS
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
   
