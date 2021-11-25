@@ -8,6 +8,8 @@ This page documents the steps to install Arduino IDE on Windows, set up your Dev
 Some helpful links:
 * **Windows Installation [video](https://www.youtube.com/watch?v=M9knICSWEC0&t=350s)**
 
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
+
 ## Part One: Install Arduino IDE on Windows
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select Windows
