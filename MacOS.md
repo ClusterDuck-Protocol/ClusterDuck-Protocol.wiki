@@ -11,7 +11,7 @@ Some helpful links:
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
-## 1. Install the Arduino IDE on MacOS
+## Part One: Install the Arduino IDE on MacOS
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select MacOS
   
@@ -27,7 +27,7 @@ Some helpful links:
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
-## 2. Install the necessary libraries
+## Part Two: Install the necessary libraries
 
 There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
 
