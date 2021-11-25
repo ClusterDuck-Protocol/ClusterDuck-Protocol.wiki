@@ -32,9 +32,11 @@ If you have SSH set up with your GitHub account you can use the CDP install scri
 
 1. Make sure SSH is enabled on your laptop with your GitHub Account, if not instructions to setup [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account)
 2. Fork the [ClusterDuck Protocol source code](https://github.com/Call-for-Code/ClusterDuck-Protocol) (This repository)
-3. Copy and run the following command in [Git Bash](https://gitforwindows.org/) and change it to your github username
+3. Copy and run the following command in [Git Bash](https://gitforwindows.org/) and change it to your github username `curl -s https://clusterduckprotocol.org/assets/Wiki_Script/windows.sh | bash -s <YOUR GITHUB USERNAME>`
 
-`curl -s https://clusterduckprotocol.org/assets/Wiki_Script/windows.sh | bash -s <YOUR GITHUB USERNAME>`
+
+***
+
 
 #### B. Manual Install 
 1. Install Git Bash [here](https://gitforwindows.org/)
@@ -51,8 +53,11 @@ _/Users/USER/Documents/Arduino/libraries_.
 6. Open Arduino IDE
 7. You should now be able to see the examples by going to File -> Examples -> ClusterDuck Protocol
 
-
 You should be able to pull new commits directly to this folder in your Arduino library.
+
+
+***
+
 
 #### C. Zip Install
 
