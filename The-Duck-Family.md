@@ -15,7 +15,7 @@ When the ClusterDuck Protocol was first developed there existed three types of d
 
 There are many variants of the primary types of Duck. Any Duck type can have GPS, Real Time Clock or a variety of sensors, though in most cases the MamaDuck is used for sensors, captive portal, and other customization. Any Duck type can use dedicated power, battery power, solar power, wind or a mix of power sources. Some Ducks are optimized for battery or solar operations as they are expected to be in the field when the power grid is out or nonexistent. Any Duck can be placed in a waterproof container and made to float, or may be tethered in trees when infrastructure is missing from disasters. Duck types are further described below.
 
-![duck border](https://i.imgur.com/Qk8gces.jpg)
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## PapaDuck
 The PapaDuck is the network gateway or uplink to the world wide web. When the PapaDuck receives a message from any other Duck, it will upload those transmission out of the network either to the internet, to a local area network server, or to a blind serial port using MQTT Server uplinks or TCP/IP protocols. The recipient server (MQTT or other) can be in the cloud, on a local PC, it doesn't really matter. This network gateway capacity is the primary function.  A PapaDuck could have sensors or a GPS, but it does not relay data throughout the ClusterDuck network (like a MamaDuck does).  
