@@ -14,17 +14,9 @@ Some helpful links:
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select Windows
  
-2. Install the ESP32 core Library by opening the Arduino IDE menu and go to [File] > [Preferences]. In [Additional Boards Manager URLs] add the following string:
- 
-`https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` 
+2. Install the ESP32 core Library by opening the Arduino IDE menu and go to [File] > [Preferences]. In [Additional Boards Manager URLs] add the following string: `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` - if there is already a URL here, add a comma at the end and then add this URL.
 
-If there is already a URL inside this box go to the end add a comma and then this URL
-
-3. Next, you will need to load the  ESP32 Boards to your Arduino IDE
-   
-    From  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager]
-    Search for "esp32". You should see the "esp32" by Espressif Systems" library. Install this library.
-
+3. Next, you will need to load the  ESP32 Boards to your Arduino IDE, from  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager] and Search for "esp32". You should see the "esp32" by Espressif Systems" library. Install this library.
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
