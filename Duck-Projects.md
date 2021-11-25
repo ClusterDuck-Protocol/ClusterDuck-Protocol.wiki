@@ -5,7 +5,7 @@ When the CDN is up and running, how would you know if you are in range of the ne
 
 There are a lot of benefits of the DetectorDuck. One of them is when setting up the CDN. it can be difficult to figure out where to deploy a Duck in the field. When deploying a Duck, we need to make sure it is connected fairly well with nearby Ducks. That is where the DetectorDuck comes in and makes sure that Ducks receive adequate signal from other nearby Ducks. It works by broadcasting a ping every 3 seconds and calculates the RSSI value of the pong of the nearest Duck device. 
 
-![duck border](https://i.imgur.com/YXloe0R.jpg)
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## SensorDuck
 ![SensorDuck](https://i.imgur.com/rJzOjvF.jpg)
@@ -25,13 +25,13 @@ The SensorDuck is a special type of DuckLink that has a specific sensor attached
 
 [Infrared Motion](https://www.amazon.com/Onyehn-Pyroelectric-Infrared-Detector-Modules/dp/B07NPKMH58/ref=sr_1_5): detects motion using an infrared sensor
 
-![duck border](https://i.imgur.com/YXloe0R.jpg)
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## DuckEgg
 ![Duck Egg Drone](https://i.imgur.com/BjSHzNw.jpg)
 The DuckEgg is a special Duck design to attach to a custom Drone-mounted dropping mechanism.  This Duck can operate in air, flying attached to a drone (such as a DJI Phantom IV).  It may also be dropped onto either land or water, and can include a parachute to make landing more comfortable for the Duck.  This design is applicable for hard-to-reach environments or areas that are difficult for humans to traverse either on foot or in vehicles.
 
-![duck border](https://i.imgur.com/YXloe0R.jpg)
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## DishDuck
 
@@ -45,7 +45,7 @@ The DishDuck is a PapaDuck with an additional device attached to itself called t
 
 ![](https://www.project-owl.com/assets/iridium_explain.jpg)
 
-![duck border](https://i.imgur.com/YXloe0R.jpg)
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## DMS LITE
 Now that we have the network set up. How do we see that data? We can use the Data Management System Lite Version or DMS-Lite. The DMS-Lite is an open-source platform that anybody can use to see the data coming through from the clusterduck network.  
