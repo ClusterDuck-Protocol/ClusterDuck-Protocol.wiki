@@ -7,6 +7,8 @@ To get a basic setup of CDP running on some electronics, we first need to do a f
 2. Get the CDP firmware downloaded, and a compiler to run it on (such as Arduino IDE).
 3. Load up your Ducks and start quacking.
 
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
+
 <!--
 
 1. [Acquire ESP32 LoRa Development Boards](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
