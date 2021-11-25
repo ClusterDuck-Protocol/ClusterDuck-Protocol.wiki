@@ -1,6 +1,6 @@
 ![CDP and Apple](https://i.imgur.com/EJJ037w.jpg)
 
-This page documents the steps to install Arduino IDE on macOS, set up your Dev environment, and prepare to upload the CDP on your electronics.
+This page documents the steps to install Arduino IDE on macOS, set up your Dev environment, and prepare to upload the CDP on your electronics.  This page will go through Part One: Install Arduino IDE on MacOS, Part Two: Install Libraries and Dependencies, and Part Three: Upload CDP to electronics.
 
 Some helpful links:
 * **MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)**
@@ -29,7 +29,7 @@ Some helpful links:
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
-## Part Two: Install the necessary libraries
+## Part Two: Install Libraries and Dependencies
 
 There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
 
