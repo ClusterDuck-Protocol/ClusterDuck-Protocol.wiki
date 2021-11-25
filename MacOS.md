@@ -14,12 +14,12 @@ Some helpful links:
 
 * **Mac OS Big Sur Fix** If your IDE does not compile because of an ESPtool.py problem run the following command and then restart Arduino IDE
 
-&nbsp;&nbsp;&nbsp;&nbsp;`mkdir -p ~/Documents/Arduino/hardware/espressif && \`
-&nbsp;&nbsp;&nbsp;&nbsp;`cd ~/Documents/Arduino/hardware/espressif && \`
-&nbsp;&nbsp;&nbsp;&nbsp;`git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \`
-&nbsp;&nbsp;&nbsp;&nbsp;`cd esp32 && \`
-&nbsp;&nbsp;&nbsp;&nbsp;`git submodule update --init --recursive --depth 1 && \`
-&nbsp;&nbsp;&nbsp;&nbsp;`cd tools && \`
+&nbsp;&nbsp;&nbsp;&nbsp;`mkdir -p ~/Documents/Arduino/hardware/espressif && \` \
+&nbsp;&nbsp;&nbsp;&nbsp;`cd ~/Documents/Arduino/hardware/espressif && \` \
+&nbsp;&nbsp;&nbsp;&nbsp;`git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \` \
+&nbsp;&nbsp;&nbsp;&nbsp;`cd esp32 && \` \
+&nbsp;&nbsp;&nbsp;&nbsp;`git submodule update --init --recursive --depth 1 && \` \
+&nbsp;&nbsp;&nbsp;&nbsp;`cd tools && \` \
 &nbsp;&nbsp;&nbsp;&nbsp;`python get.py `
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
