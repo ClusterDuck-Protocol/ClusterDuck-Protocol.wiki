@@ -24,9 +24,9 @@ Some helpful links:
 
 ## Part Two: Install Libraries and Dependencies
 
-There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
+There are 3 different methods you can use to install libraries and dependencies on your machine. If you have SSH enabled on your GitHub, we recommend method A: Script installation as it will be the fastest and easiest.  Method B: Manual Install, or Method C: Zip Install will also work if you prefer either of those.
 
-#### A. Script install (If GitHub SSH enabled) Recommended 
+#### Method A. Script Installation
     
 If you have SSH set up with your GitHub account you can use the CDP install script to run an install script for the ClusterDuck protocol.
 
