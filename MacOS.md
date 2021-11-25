@@ -1,6 +1,6 @@
 ![CDP and Apple](https://i.imgur.com/EJJ037w.jpg)
 
-By following the steps below you can get a macOS Dev environment up and running in no time
+This page documents the steps to install Arduino IDE on macOS, set up your Dev environment, and prepare to upload the CDP on your electronics.
 
 ### MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)
 
