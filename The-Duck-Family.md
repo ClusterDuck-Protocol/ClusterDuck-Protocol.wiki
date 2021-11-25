@@ -9,7 +9,7 @@ When the ClusterDuck Protocol was first developed there existed three "species" 
 
 **MamaDuck** acts as a network node, repeater, and in some cases a sensor device. The MamaDucks are the core elements that hold together ClusterDuck networks as they grow in size and activity.
 
-**DuckLink** is an edge network node, typically smaller, lower power, and typically used for occasional sensor readings.
+**DuckLink** is an edge network node and often used for sensor readings.
 
 **All Ducks can be built from of a variety of electronics.  See [list of hardware](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) for more information.**
 
