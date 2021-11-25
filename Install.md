@@ -1,14 +1,14 @@
 After the Arduino IDE is set up on your operating system we can start flashing our ducks. To create a basic ClusterDuck Network (CDN) we recommend at least two devices, a MamaDuck and a PapaDuck. If you want a larger network, you can make as many Ducks as you want.  
 
 In this section we will step-by-step set up your basic ClusterDuck Network. This will happen in at least 4 steps:
-1. Connect the first electronic board and select it in your IDE (such as Arduino IDE)
+1. Connect and select the electronic board
 2. Select the Duck We Will Make
 3. Setting Up a MamaDuck
 4. Setting Up a PapaDuck
 
 ***
 
-### 1. Connect and select the board
+### 1. Connect and select the electronic board
 
 Take one of your devices and plug it into your computer. 
 
