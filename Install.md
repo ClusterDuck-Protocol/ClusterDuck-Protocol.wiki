@@ -1,4 +1,4 @@
-After the Arduino IDE is set up on your operating system we can start flashing our ducks. To create a basic clusterduck (network of ducks) all you need is a PapaDuck and a MamaDuck. We will go over how to do set up this basic clusterduck. 
+After the Arduino IDE is set up on your operating system we can start flashing our ducks. To create a basic ClusterDuck Network (CDN) we recommend at least two devices, a MamaDuck and a PapaDuck. If you want a larger network, you can make as many Ducks as you want.  In this section we will step-by-step set up your basic ClusterDuck Network. 
 
 ***
 
