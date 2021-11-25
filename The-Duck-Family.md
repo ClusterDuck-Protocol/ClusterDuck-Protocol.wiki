@@ -1,5 +1,7 @@
 ![Duck Family](https://i.imgur.com/r6wx2TG.jpg)
-![duck border](https://i.imgur.com/Qk8gces.jpg)
+
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
+
 ## Meet The Duck Family
 When the ClusterDuck Protocol was first developed there existed three types of ducks:  MamaDucks, PapaDucks, and DuckLinks. However, in most networks we've seen only two types of Ducks are primarily utilized (MamaDucks and PapaDucks) with a specialized third type (DuckLinks) for extreme low power use and edge sensors.
 
