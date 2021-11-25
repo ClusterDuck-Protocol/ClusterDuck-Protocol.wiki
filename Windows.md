@@ -1,10 +1,13 @@
 ![CDP and Windows](https://i.imgur.com/KFtn0qL.jpg)
 
-By following the steps below you can get a Windows Dev environment up and running in no time
+This page documents the steps to install Arduino IDE on Windows, set up your Dev environment, and prepare to upload the CDP on your electronics.  This page will go through:
+* **Part One:** Install Arduino IDE on Windows
+* **Part Two:** Install Libraries and Dependencies
+* **Part Three:** Upload CDP to electronics.
 
 ### Windows Installation [video](https://www.youtube.com/watch?v=M9knICSWEC0&t=350s)
 
-## 1. Install the IDE
+## Part One: Install Arduino IDE on Windows
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select Windows
  
@@ -22,7 +25,7 @@ If there is already a URL inside this box go to the end add a comma and then thi
 
 ![Board ESP32](https://i.imgur.com/PrQthSA.png)
 
-## 2. Install the necessary libraries
+## Part Two: Install Libraries and Dependencies
 
 There are 3 methods of installation. If you have SSH enabled on your GitHub, we recommend the Script installation method.
 
@@ -79,7 +82,7 @@ Go to the following websites and download the Libraries:
 * [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
 
 
-## 3. Setup the board
+## Part Three: Upload CDP to electronics.
 
 Now follow [these steps](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/install) to get started inside the Arduino IDE
 
