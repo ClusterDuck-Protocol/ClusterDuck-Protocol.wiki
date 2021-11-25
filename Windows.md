@@ -1,3 +1,4 @@
+![CDP and Windows](https://i.imgur.com/KFtn0qL.jpg)
 
 By following the steps below you can get a Windows Dev environment up and running in no time
 
