@@ -7,9 +7,7 @@ This page documents the steps to install Arduino IDE on macOS, set up your Dev e
 
 Some helpful links:
 * **MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)**
-
 * **TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)**
-
 
 **Mac OS Big Sur Fix** If your IDE does not compile because of an ESPtool.py problem run the following commands in order and then restart Arduino IDE:
 
