@@ -5,7 +5,8 @@ This page documents the steps to install Arduino IDE on Windows, set up your Dev
 * **Part Two:** Install Libraries and Dependencies
 * **Part Three:** Upload CDP to electronics.
 
-### Windows Installation [video](https://www.youtube.com/watch?v=M9knICSWEC0&t=350s)
+Some helpful links:
+* **Windows Installation [video](https://www.youtube.com/watch?v=M9knICSWEC0&t=350s)**
 
 ## Part One: Install Arduino IDE on Windows
 
