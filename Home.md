@@ -27,7 +27,7 @@ The [ClusterDuck Protocol](https://www.clusterduckprotocol.org) (CDP) was create
 
 Applications of the CDP have grown beyond Hurricane response to adapt for other natural disasters (such as earthquakes, wildfires), cellular congestion (large events, festivals, sports), sensor networks (farmland, offshore industrials), and more. Working with the Linux Foundation, Project OWL [open-sourced the CDP in March 2020](https://www.linuxfoundation.org/press-release/2020/03/the-linux-foundation-open-sources-hardware-of-disaster-relief-project-that-won-first-call-for-code-global-challenge-led-by-ibm/) to supercharge development and more rapidly put this in the hands of the people and communities who need it most.
 
-![wiki-section-border](https://i.imgur.com/YXloe0R.jpg)
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## How does it work?
 ![Imgur](https://i.imgur.com/axYU2k2.jpg)
