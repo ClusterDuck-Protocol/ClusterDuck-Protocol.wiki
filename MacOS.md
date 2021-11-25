@@ -38,7 +38,7 @@ Some helpful links:
 
 ## Part Two: Install Libraries and Dependencies
 
-There are 3 optional methods you can use to install libraries and dependencies on your machine. If you have SSH enabled on your GitHub, we recommend method A: Script installation as it will be the fastest and easiest.  Method B: Manual Install, or Method C: Zip Install will also work if you prefer either of those.
+There are 3 different methods you can use to install libraries and dependencies on your machine. If you have SSH enabled on your GitHub, we recommend method A: Script installation as it will be the fastest and easiest.  Method B: Manual Install, or Method C: Zip Install will also work if you prefer either of those.
 
 #### Method A. Script Installation
 
