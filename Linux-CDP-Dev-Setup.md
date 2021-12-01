@@ -1,3 +1,10 @@
+![CDP and Linux](https://i.imgur.com/iihVWYj.jpg)
+
+This page documents the steps to install Arduino IDE on Linux, set up your Dev environment, and prepare to upload the CDP on your electronics.  This page will go through:
+* **Part One:** Install Arduino IDE on Linux
+* **Part Two:** Install Libraries and Dependencies
+* **Part Three:** Upload CDP to electronics.
+
 ### Preferred method of setup (Script Install): 
   1. First please get [Arduino IDE](https://www.arduino.cc/en/main/software) Installed. Once you have it successfully installed please open and run it just one time and close it out, This populates some folders and required pieces.
 
