@@ -5,6 +5,8 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
 * **Part Two:** Install Libraries and Dependencies
 * **Part Three:** Upload CDP to electronics.
 
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
+
 ### Preferred method of setup (Script Install): 
   1. First please get [Arduino IDE](https://www.arduino.cc/en/main/software) Installed. Once you have it successfully installed please open and run it just one time and close it out, This populates some folders and required pieces.
 
