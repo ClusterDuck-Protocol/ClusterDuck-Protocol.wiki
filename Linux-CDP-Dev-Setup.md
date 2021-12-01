@@ -15,6 +15,8 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
 
   1. Now we have Python 3 and Arduino IDE installed we are getting closer to completing the environment setup. You will need to install PySerial a dependency for CDP. Install it by running this in a terminal: `pip3 install pyserial`
 
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
+
 ### **Part Two:** Install and run ClusterDuck_Automator_for_Linux:
 
  1. Next, install the ClusterDuck_Automator_for_Linux script. The git clone will install the check_ClusterDuck_dependencies bash script.  The first time it's run it will create the install_ClusterDuck_libraries bash script. Just some script magic to make it clear what to run to check things and to install things. Eventually, it might even have a update_ClusterDuck_libraries script but not today.  Eventually, the script will exist somewhere within the Project Owl repositories but for now.
@@ -30,6 +32,8 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
 	`./check_ClusterDuck_dependencies`
 	
 	The output will tell you if you have a clean environment with all the necessary pieces in place. Resolve any missing software errors by installing them using your distro's tools.  Once that is done you can now proceed to the install of the ClusterDuck-Protocol libraries.
+
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ### **Part Three:** Install ClusterDuck-Protocol libraries:
 1. To install run the script install_ClusterDuck_libraries like this: 
