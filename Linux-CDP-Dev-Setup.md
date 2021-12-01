@@ -76,7 +76,7 @@ If nothing is in the box and it is empty “Additional Boards Manager URLs” pl
 
 Now Enjoy and Go Flash Ducks!  
 
-***
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 # FAQS: 
 1.  ser_open(): can't open device "/dev/ttyACM0": Permission denied error. In order to solve this issue, you must give permissions to use the serial ports. You can do that with the following commands:
