@@ -1,9 +1,9 @@
 ![CDP and Linux](https://i.imgur.com/iihVWYj.jpg)
 
 This page documents the steps to install Arduino IDE on Linux, set up your Dev environment, and prepare to upload the CDP on your electronics.  This page will go through:
-* **Part One:** Preferred method of setup (Script Install):
-* **Part Two:** Install and run ClusterDuck_Automator_for_Linux:
-* **Part Three:** Upload CDP to electronics.
+* **Part One:** Preferred method of setup (Script Install)
+* **Part Two:** Install and run ClusterDuck_Automator_for_Linux
+* **Part Three:** Install ClusterDuck-Protocol libraries
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
@@ -31,7 +31,7 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
 	
 	The output will tell you if you have a clean environment with all the necessary pieces in place. Resolve any missing software errors by installing them using your distro's tools.  Once that is done you can now proceed to the install of the ClusterDuck-Protocol libraries.
 
-### Install ClusterDuck-Protocol libraries :
+### **Part Three:** Install ClusterDuck-Protocol libraries:
 1. To install run the script install_ClusterDuck_libraries like this: 
 
 	`./install_ClusterDuck_libraries`
