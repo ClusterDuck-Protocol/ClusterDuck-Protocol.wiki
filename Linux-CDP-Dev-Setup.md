@@ -42,7 +42,7 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
 
 2.  The script will clone the latest CDP down and set up all necessary libraries in the proper places. Once that has completed you are now ready to use the Clusterduck Protocol libraries and flash some ducks.
 
-***
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ##  Manual Install for Linux DEV setup:
 **This section is to do a manual install in case the preferred method above failed**
@@ -60,6 +60,8 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
 If nothing is in the box and it is empty “Additional Boards Manager URLs” please add the following string: https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 
  1. Once you have done that you need to select Tools > Board > Boards Manager, and in the pop-up window type “esp32” into the search field. You should see the “esp32 by Espressif Systems” library. Install this library.
+
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ### Github Setup: 
  1. Open up a terminal or a git command prompt and make sure your are in the Arduino IDE libraries folder.  
