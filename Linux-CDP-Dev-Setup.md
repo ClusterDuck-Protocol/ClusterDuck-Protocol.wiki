@@ -1,13 +1,13 @@
 ![CDP and Linux](https://i.imgur.com/iihVWYj.jpg)
 
 This page documents the steps to install Arduino IDE on Linux, set up your Dev environment, and prepare to upload the CDP on your electronics.  This page will go through:
-* **Part One:** Install Arduino IDE on Linux
-* **Part Two:** Install Libraries and Dependencies
+* **Part One:** Preferred method of setup (Script Install):
+* **Part Two:** Install and run ClusterDuck_Automator_for_Linux:
 * **Part Three:** Upload CDP to electronics.
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
-### Preferred method of setup (Script Install): 
+### **Part One:** Preferred method of setup (Script Install): 
   1. First please get [Arduino IDE](https://www.arduino.cc/en/main/software) Installed. Once you have it successfully installed please open and run it just one time and close it out, This populates some folders and required pieces.
 
   1. Now you have the IDE installed, you will now need to install Python 3 and make it your default Python on your machine. You can do this by running the following in your terminal: 
@@ -15,7 +15,7 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
 
   1. Now we have Python 3 and Arduino IDE installed we are getting closer to completing the environment setup. You will need to install PySerial a dependency for CDP. Install it by running this in a terminal: `pip3 install pyserial`
 
-### Install and run ClusterDuck_Automator_for_Linux:
+### **Part Two:** Install and run ClusterDuck_Automator_for_Linux:
 
  1. Next, install the ClusterDuck_Automator_for_Linux script. The git clone will install the check_ClusterDuck_dependencies bash script.  The first time it's run it will create the install_ClusterDuck_libraries bash script. Just some script magic to make it clear what to run to check things and to install things. Eventually, it might even have a update_ClusterDuck_libraries script but not today.  Eventually, the script will exist somewhere within the Project Owl repositories but for now.
 	
