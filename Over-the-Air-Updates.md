@@ -18,7 +18,7 @@ _On the left the PapaDuck on the right a Mamaduck or DuckLink_
 
 ### 3. Go to 192.168.1.1/update
 
-Once connected to a duck, open a browser and go to `http://192.168.1.1/update.` It will ask for your username and password.
+Connect to a duck's WiFi (e.g. PapaDuck Setup, or MamaDck), open a browser and go to `http://192.168.1.1/update.` It will ask for your username and password.
 
 Default:
 
