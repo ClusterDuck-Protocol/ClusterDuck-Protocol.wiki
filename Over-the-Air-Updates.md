@@ -22,8 +22,8 @@ Connect to a duck's WiFi (e.g. PapaDuck Setup, or MamaDck), open a browser and g
 
 Default:
 
-* Username: username
-* Password: password 
+* Username: user
+* Password: pass
 
 You will need to change the default username and password at line number [line number 307 and 308 of CDPCFG.h](https://github.com/Call-for-Code/ClusterDuck-Protocol/blob/9c0a58a67ec825d8268fba0186ec1bc3ca11c272/src/include/cdpcfg.h#L307)
 
