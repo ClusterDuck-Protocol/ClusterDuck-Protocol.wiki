@@ -22,6 +22,9 @@ $ sudo usermod -a -G dialout <username>
 $ sudo chmod a+rw /dev/ttyACM0
 * Replace username with your devices name & Replace /dev/ttyACM0 with your USB Port
 * That can be found inside Arduino IDE via TOOLS > Port 
+
+### A fatal error occurred: Failed to write to target RAM (result was 01070000)
+This can happen if you are trying to upload to a T-Beam on macOS Big Sur. Try downloading the driver from this thread https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/issues/139.
     
 ## Setup Issues
 
