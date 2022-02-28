@@ -1,1 +1,1 @@
-ClusterDuck Protocol 2021 https://www.clusterduckprotocol.org
+ClusterDuck Protocol 2020-2022 https://www.clusterduckprotocol.org
