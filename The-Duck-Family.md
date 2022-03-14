@@ -43,7 +43,7 @@ Other possible functions of the MamaDuck include acting as a variety of sensor f
 - **PortaDuck** – MamaDuck optimized for handheld battery operations.
 - **DuckEgg** – MamaDuck attached to a drone for aerial deployment, also known as a ClusterFlock
 - **DuckDuck** – MamaDuck optimized to fly in the air (on drones) and/or drop and float in water
-- **Where?Duck** – MamaDuck optimized for whereabouts and positioning with GPS.
+- **LocDuck** – MamaDuck optimized for whereabouts and positioning with GPS.
 - **SpaceDuck** – MamaDuck optimized for high altitude, cold environments with sensors
 - **HopsLink** – MamaDuck with sensors optimized for beer delivery
 - **BluDuck** – MamaDuck optimized to use Bluetooth instead of WiFi for captive portal.
