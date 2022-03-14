@@ -40,7 +40,7 @@ Other possible functions of the MamaDuck include acting as a variety of sensor f
 **Known MamaDuck Types:**
 - **MamaDuck** network relay, may have a WiFi or other connectivities
 - **DiscoDuck** MamaDuck communications using a phone app for cellular and WiFi oversaturated environments 
-- **Porta Duck** – MamaDuck optimized for handheld battery operations.
+- **PortaDuck** – MamaDuck optimized for handheld battery operations.
 - **DuckEgg** – MamaDuck attached to a drone for aerial deployment, also known as a ClusterFlock
 - **DuckDuck** – MamaDuck optimized to fly in the air (on drones) and/or drop and float in water
 - **Where?Duck** – MamaDuck optimized for whereabouts and positioning with GPS.
@@ -52,6 +52,6 @@ Other possible functions of the MamaDuck include acting as a variety of sensor f
 DuckLinks are a source of data at the edge of any ClusterDuck Network. While not currently seen often in the wild, they may have captive portals or sensor. DuckLinks share data with the MamaDucks or if within range, directly to the PapaDuck.  The DuckLinks do not relay data to other DuckLinks.  They are normally used when it is important to conserve power, size, weight, or other resource concerns.
 
 **Known DuckLink Types:**
-- **THE DuckLink** WiFi captive portal, a variety of sensors, and normally used for extreme low power environments using sleep modes
+- **DuckLink** WiFi captive portal, a variety of sensors, and normally used for extreme low power environments using sleep modes
 - **DetectorDuck** detects LoRa signal strength to assist deploying MamaDuck ducks to expand the ClusterDuck Network, only detects MamaDucks and PapaDucks, used by humans
 
