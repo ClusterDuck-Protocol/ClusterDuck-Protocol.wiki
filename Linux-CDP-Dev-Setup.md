@@ -22,6 +22,9 @@ This page documents the steps to install Arduino IDE on Linux, set up your Dev e
  1. Next, install the ClusterDuck_Automator_for_Linux script. The git clone will install the check_ClusterDuck_dependencies bash script.  The first time it's run it will create the install_ClusterDuck_libraries bash script. Just some script magic to make it clear what to run to check things and to install things. Eventually, it might even have a update_ClusterDuck_libraries script but not today.  Eventually, the script will exist somewhere within the Project Owl repositories but for now.
 	
 	`git clone https://github.com/dmandala/ClusterDuck_Automator_for_Linux.git`
+2. move into the cloned directory 
+        `cd ClusterDuck_Automator_for_Linux`
+
 
  2. Now you need to run the script. It should be executable, but if it happens it is not yet executable you can solve this by doing:
 
