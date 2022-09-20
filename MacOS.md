@@ -10,14 +10,13 @@ Some helpful links:
 * **TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)**
 
 **Mac OS Big Sur Fix** If your IDE does not compile because of an ESPtool.py problem run the following commands in order and then restart Arduino IDE:
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. `mkdir -p ~/Documents/Arduino/hardware/espressif && \` \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. `cd ~/Documents/Arduino/hardware/espressif && \` \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. `git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \` \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. `cd esp32 && \` \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. `git submodule update --init --recursive --depth 1 && \` \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. `cd tools && \` \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7. `python get.py `
+ `mkdir -p ~/Documents/Arduino/hardware/espressif && \` \
+`cd ~/Documents/Arduino/hardware/espressif && \` \
+`git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \` \
+`cd esp32 && \` \
+`git submodule update --init --recursive --depth 1 && \` \
+`cd tools && \` \
+`python get.py `
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
