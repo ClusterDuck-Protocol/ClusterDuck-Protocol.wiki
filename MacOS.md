@@ -37,18 +37,39 @@ Some helpful links:
 
 ## Part Two: Install Libraries and Dependencies
 
-There are 3 different methods you can use to install libraries and dependencies on your machine. If you have SSH enabled on your GitHub, we recommend method A: Script installation as it will be the fastest and easiest.  Method B: Manual Install, or Method C: Zip Install will also work if you prefer either of those.
+In the fall of 2022, we changed our codebase to not depend on an included libraries folder anymore but to be able to install all the needed libraries through your IDE (Arduino IDE or PlatformIO).
 
-#### Method A. Script Installation
+#### Method A. Install libraries with the Arduino IDE (After V3.1)
+After successfully installing the Arduino IDE you can add the ClusterDuck Protocol and the necessary libraries inside the Arduino IDE. 
 
-1. Make sure SSH is enabled on your laptop with your GitHub Account, if not instructions to setup [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account)
-2. Fork the [ClusterDuck Protocol source code](https://github.com/Call-for-Code/ClusterDuck-Protocol) (This repository)
-3. Copy and run the following command in your terminal and change it to your github username `curl -s https://clusterduckprotocol.org/assets/Wiki_Script/MacOs.sh | bash -s <YOUR GITHUB USERNAME>`
-4. Done!
+1.Go to the Arduino IDE menu and go to [Tools] > [Manage Libraries]. 
+2.Inside the Libraries manager search and install the following libraries.
+
+* [adafruit/Adafruit-BMP085-Library: A powerful but easy to use BMP085/BMP180 Library](https://github.com/adafruit/Adafruit-BMP085-Library)
+* [adafruit/Adafruit_BMP280_Library: Arduino Library for BMP280 sensors](https://github.com/adafruit/Adafruit_BMP280_Library)
+* [https://arduinojson.org/v6/doc/installation/](https://arduinojson.org/v6/doc/installation/) 
+* [me-no-dev/AsyncTCP: Async TCP Library for ESP32](https://github.com/me-no-dev/AsyncTCP)
+* [adafruit/DHT-sensor-library: Arduino library for DHT11, DHT22, etc Temperature & Humidity Sensors](https://github.com/adafruit/DHT-sensor-library)
+* [https://github.com/ThingPulse/esp8266-oled-ssd1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
+* [https://github.com/me-no-dev/ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+* [https://github.com/FastLED/FastLED](https://github.com/FastLED/FastLED)
+* [https://github.com/sandeepmistry/arduino-LoRa](https://github.com/jgromes/RadioLib)
+* [https://github.com/swatish17/MQ7-Library](https://github.com/swatish17/MQ7-Library)
+* [https://github.com/knolleary/pubsubclient](https://github.com/knolleary/pubsubclient)
+* [https://github.com/olikraus/u8g2](https://github.com/olikraus/u8g2)
+* [https://github.com/mkarawacki/wavesharesharpdustsensor](https://github.com/mkarawacki/wavesharesharpdustsensor)
+* [adafruit/Adafruit_Sensor: Common sensor library](https://github.com/adafruit/Adafruit_Sensor)
+* [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer)
+* [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
+* [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+
+_**Note: EspAsyncwebserver and Crypto libraries have to be added manual, see method C**_
+
+
 
 ***
 
-#### Method B. Manual Install 
+#### Method B. Manual Install (Before version V3.1)
 
 1. Open up a terminal or a git command prompt
 2. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
