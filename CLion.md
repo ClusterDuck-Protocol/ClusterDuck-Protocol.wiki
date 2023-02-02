@@ -63,3 +63,5 @@ Even if you don't do this, the code will still compile, given other conditions o
 The lib folder is in the top of your directory tree, and the libraries are right below, with typical C++ project structure. If you want to include directories from CMakeLists, then you will have to have all those libraries locally somewhere. But, you will have code completion working.
 
 One of those other conditions is typical C++ formatting helper functions. I noticed that .ino files from the Arduino IDE allow you to define helper functions in any order, meaning the parser will look first, compile later. CLion follows standard rules in that all helpers have to be defined before they're used, so many of the sketch files will have to be re-arranged.
+
+Thank you @[Brenton](https://github.com/BrentonPoke) for spear heading how to deploy CDP using CLion!
