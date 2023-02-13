@@ -4,7 +4,7 @@ Currently in the CDP, the default form that civilians fill out is extracted from
 
 ## Access the control panel
 
-Once you are connected to your mama's Acces Point navigate to `192.168.1.1/control` and this is where you can find multiple configurations settings
+Once you are connected to your mama's Acces Point navigate to `192.168.1.1/controlpanel` and this is where you can find multiple configurations settings
 
 ![portal](https://www.project-owl.com/assets/cluster_demo_vector.gif)
 
