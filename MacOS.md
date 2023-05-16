@@ -62,6 +62,7 @@ After successfully installing the Arduino IDE you can add the ClusterDuck Protoc
 * [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer)
 * [espressif/arduino-esp32: Arduino core for the ESP32](https://github.com/espressif/arduino-esp32)
 * [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+* [https://github.com/bakercp/CRC32](https://github.com/bakercp/CRC32/tree/70bf68d2ba9c5b130b500a0e5515e6db4c295cfd)
 
 _**Note: EspAsyncwebserver and Crypto libraries have to be added manual, see method C**_
 
