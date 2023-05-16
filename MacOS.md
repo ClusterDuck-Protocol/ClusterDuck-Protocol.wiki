@@ -56,7 +56,7 @@ After successfully installing the Arduino IDE you can add the ClusterDuck Protoc
 * [https://github.com/sandeepmistry/arduino-LoRa](https://github.com/jgromes/RadioLib)
 * [https://github.com/swatish17/MQ7-Library](https://github.com/swatish17/MQ7-Library)
 * [https://github.com/knolleary/pubsubclient](https://github.com/knolleary/pubsubclient)
-* [https://github.com/olikraus/u8g2](https://github.com/olikraus/u8g2)
+* [https://github.com/olikraus/u8g2](https://github.com/olikraus/u8g2) *Need to install through Library manager!*
 * [https://github.com/mkarawacki/wavesharesharpdustsensor](https://github.com/mkarawacki/wavesharesharpdustsensor)
 * [adafruit/Adafruit_Sensor: Common sensor library](https://github.com/adafruit/Adafruit_Sensor)
 * [Arduino-timer](https://www.arduinolibraries.info/libraries/arduino-timer)
