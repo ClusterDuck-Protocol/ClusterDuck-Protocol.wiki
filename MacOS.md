@@ -9,14 +9,17 @@ Some helpful links:
 * **MacOS installation [video](https://www.youtube.com/watch?v=7jzA2RQVLWU&t=43s)**
 * **TTGO CH9102 driver fix [here](https://github.com/Xinyuan-LilyGO/LilyGo-T-Call-SIM800/files/7037260/CH9102_Mac_Driver.zip)**
 
-**Mac OS Big Sur Fix** If your IDE does not compile because of an ESPtool.py problem run the following commands in order and then restart Arduino IDE:
- `mkdir -p ~/Documents/Arduino/hardware/espressif && \` \
-`cd ~/Documents/Arduino/hardware/espressif && \` \
-`git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \` \
-`cd esp32 && \` \
-`git submodule update --init --recursive --depth 1 && \` \
-`cd tools && \` \
-`python get.py `
+** macOS Big Sur Fix** 
+If your IDE does not compile because of an ESPtool.py problem run the following commands in order and then restart Arduino IDE:
+ ```
+mkdir -p ~/Documents/Arduino/hardware/espressif && \
+cd ~/Documents/Arduino/hardware/espressif && \
+git clone https://github.com/espressif/arduino-esp32.git esp32 --depth 1 && \
+cd esp32 && \
+git submodule update --init --recursive --depth 1 && \
+cd tools && \
+python get.py 
+```
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
@@ -39,7 +42,7 @@ Some helpful links:
 
 In the fall of 2022, we changed our codebase to not depend on an included libraries folder anymore but to be able to install all the needed libraries through your IDE (Arduino IDE or PlatformIO).
 
-#### Method A. Install libraries with the Arduino IDE (After V3.1)
+#### Method A - Install libraries with the Arduino IDE (After V3.1)
 After successfully installing the Arduino IDE you can add the ClusterDuck Protocol and the necessary libraries inside the Arduino IDE. 
 
 1.Go to the Arduino IDE menu and go to [Tools] > [Manage Libraries]. 
@@ -70,7 +73,7 @@ _**Note: EspAsyncwebserver and Crypto libraries have to be added manual, see met
 
 ***
 
-#### Method B. Manual Install (Before version V3.1)
+#### Method B - Manual Install (Before version V3.1)
 
 1. Open up a terminal or a git command prompt
 2. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
@@ -86,7 +89,7 @@ You should be able to pull new commits directly to this folder in your Arduino l
 
 ***
 
-#### Method C. Zip Install
+#### Method C - Zip Install
 
 Go to the following websites and download the Libraries:
 
@@ -109,6 +112,23 @@ Go to the following websites and download the Libraries:
 * [ESPAscyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
 
 To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
+
+#### Method D - Automated-Script (Requires Python)
+
+Once ClusterDuck Protocol repository is installed:
+
+1. Open terminal and navigate to the ClusterDuck Protocol repo.
+
+2. Install a Python package called "requests"
+   ```
+   pip install requests
+   ```
+
+3. Run the automation script
+   ```
+   python install-dependencies.py
+   ```
+
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
