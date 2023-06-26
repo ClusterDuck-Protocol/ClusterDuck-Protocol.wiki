@@ -14,7 +14,9 @@ Some helpful links:
 
 1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software) and make sure to select Windows
  
-2. Install the ESP32 core Library by opening the Arduino IDE menu and go to [File] > [Preferences]. In [Additional Boards Manager URLs] add the following string: `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` - if there is already a URL here, add a comma at the end and then add this URL.
+2. Install the ESP32 core Library 
+   * Open the Arduino IDE Menu -> [File] -> [Preferences]. 
+   * In [Additional Boards Manager URLs] add the following string: `https://dl.espressif.com/dl/package_esp32_index.json,https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` - if there is already a URL here, add a comma at the end and then add this URL.
 
 3. Next, you will need to load the  ESP32 Boards to your Arduino IDE, from  Arduino IDE menu, select [Tools] > [Board] > [Boards Manager] and Search for "esp32". You should see the "esp32" by Espressif Systems" library. Install this library.
 
@@ -40,18 +42,18 @@ If you have SSH set up with your GitHub account you can use the CDP install scri
 
 #### B. Manual Install 
 1. Install Git Bash [here](https://gitforwindows.org/)
-1. Open Git Bash
-1. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
-1. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder 
+2. Open Git Bash
+3. `git clone --recursive https://github.com/Call-for-Code/ClusterDuck-Protocol.git`
+4. Copy the `ClusterDuck-Protocol`folder into your local Arduino Libraries folder 
  _/Users/USER/Documents/Arduino/libraries_. 
 
-4. Navigate into the `ClusterDuck-Protocol` folder and open the `Libraries` folder
-5. Copy all the libraries form the ClusterDuck-Protocol `Libraries` folder and
+5. Navigate into the `ClusterDuck-Protocol` folder and open the `Libraries` folder
+6. Copy all the libraries form the ClusterDuck-Protocol `Libraries` folder and
 Paste it into your local Arduino IDE Libraries folder 
 _/Users/USER/Documents/Arduino/libraries_.  
 
-6. Open Arduino IDE
-7. You should now be able to see the examples by going to File -> Examples -> ClusterDuck Protocol
+7. Open Arduino IDE
+8. You should now be able to see the examples by going to File -> Examples -> ClusterDuck Protocol
 
 You should be able to pull new commits directly to this folder in your Arduino library.
 
@@ -83,11 +85,13 @@ Go to the following websites and download the Libraries:
 
 To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
 
-#### Method D - Automated-Script (Requires Python)
+#### Method D - Automated Script (Requires Python 3)
+
+*This automated script will provide you the core libraries needed to run a basic ClusterDuck Network (no sensors)*
 
 Once ClusterDuck Protocol repository is installed:
 
-1. Open command prompt and navigate to the ClusterDuck Protocol repo.
+1. Open terminal and navigate to the ClusterDuck Protocol repo.
 
 2. Install a Python package called "requests"
    ```
@@ -98,6 +102,8 @@ Once ClusterDuck Protocol repository is installed:
    ```
    python install-dependencies.py
    ```
+
+Once the program is completed, the necessary libraries will be installed in the Arduino libraries folder.
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
