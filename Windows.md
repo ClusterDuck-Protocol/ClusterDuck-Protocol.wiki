@@ -83,6 +83,22 @@ Go to the following websites and download the Libraries:
 
 To add Libraries by zip files. Go to _Sketch > include Library > add .zip Library…_
 
+#### Method D - Automated-Script (Requires Python)
+
+Once ClusterDuck Protocol repository is installed:
+
+1. Open command prompt and navigate to the ClusterDuck Protocol repo.
+
+2. Install a Python package called "requests"
+   ```
+   pip install requests
+   ```
+
+3. Run the automation script
+   ```
+   python install-dependencies.py
+   ```
+
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 ## Part Three: Upload CDP to electronics.
