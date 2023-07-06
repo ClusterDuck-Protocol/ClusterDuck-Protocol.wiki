@@ -1,13 +1,13 @@
 ## ClusterDuck Protocol Leadership
 The ClusterDuck Protocol is an open-source development effort lead by individuals of various backgrounds around the world.  The current Technical Steering Committee members include:
 
-**Bryan Knouse**, Co-Founder and CEO Project OWL
+**Bryan Knouse**, Co-Founder and CEO, OWL
 
-**Nick Feuer**, Co-Founder and CTO Project OWL
+**Charlie Evans**, Co-Founder and Chief Architect, OWL
 
-**Timo Wielink**, Head of Product Project OWL
+**Timo Wielink**, Head of Product, OWL
 
-**Daniel Krook**, CTO IBM Call for Code
+**Daniel Krook**, Senior Director, Developer Experience, Cloud Native Computing Foundation
 
 **Amir Nathoo**, Former Technical Lead Ubiquiti, Inc.
 
