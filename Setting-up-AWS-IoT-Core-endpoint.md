@@ -46,7 +46,18 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 3. Click on the **IoT Core** from the search bar to initialize a new IoT Core instance.
 
   
+## Setup a device policy in IoT Core
 
+1. Navigate to Policies in the left menu bar and create new policy 
+
+2. Set a policy name and add the following 4 Effects
+* Publish
+* Recieve
+* Subscribe
+* Connect
+
+Add a `*` to all policy resources
+  ![Policy](https://i.imgur.com/KbbybiK.png)
 
 
 ## Creating Devices and Obtaining Certificates
@@ -59,44 +70,51 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 3. Create a new name for your Papa Duck
    ![Device Details](https://i.imgur.com/HLSSigh.png)
 
+3. Attach your policy to your Thing
+   ![Policy](https://i.imgur.com/12ls5eT.png)
+
 4. During this process, you will also be prompted to download the required certificates; make sure to keep them in a safe place.
    ![Credntials Save](https://i.imgur.com/1ARdaVH.png)
 
 
 
+
 ## Using ClusterDuck Protocol's Papa Duck Example for AWS IoT Core
 
-1. Clone or download the ClusterDuck Protocol repository from GitHub.
-   ![GitHub Repository](image-link-here)
+1. Clone or download the ClusterDuck Protocol repository from [GitHub](https://github.com/Call-for-Code/ClusterDuck-Protocol).
 
 2. Open the **Papa Duck Example for AWS IoT Core** in Arduino IDE.
-   ![Open Papa Duck in Arduino IDE](image-link-here)
+   
 
-3. Read the example code to understand how it interacts with AWS IoT Core.
-   ![Read Example Code](image-link-here)
 
 
 
 ## Applying Credentials
+1. Open **MQTT Test Client** inside your AWS IoT Core dashboard to retrieve your endpoint
+   ![AWS Endpoint](https://i.imgur.com/xwmCTIs.png)
 
-1. Open the Papa Duck Example code in Arduino IDE.
-   ![Open Code in Arduino IDE](image-link-here)
+2. Make sure to put your endpoint in the `PapaDuck.h` file in the designated spot inside `char server[] = ORG "YOUR ENDPOINT";`
 
-2. Replace the placeholders for the AWS IoT Core certificates with the certificates you downloaded earlier.
-   ![Replace Placeholders](image-link-here)
+3. Give your PapaDuck a unique ID of 8 characters
+  ![Input info](https://i.imgur.com/GIByYnz.png)
+
+2. Replace the endpoint and the ThingID with the correct info in `secrets.h`
+
+5. Open the ROOT CA 1, Public Key, and Private key in a code editor and copy and paste the contents in the designated spot in `secrets.h`
+* Root CA 1 = Amazon Root CA 1
+* Public Certificate = Device Certificate (Top one)
+* Private Key = Private Key File
+
 
 
 
 ## Testing Data Upload to AWS IoT Core
 
 1. Upload the modified Papa Duck Example to one of your Duck IoT devices using the Arduino IDE.
-   ![Upload via Arduino IDE](image-link-here)
 
-2. In the AWS IoT Core dashboard, navigate to **"Test"** to observe the data being uploaded.
-   ![Navigate to Test](image-link-here)
+2. In the AWS IoT Core dashboard, navigate to **"Test"** to observe the data being uploaded. You need a MamaDuck to be on and streaming some data, try sending on a low interval to keep testing.
 
 3. Ensure that the data is being transmitted successfully.
-   ![Data Transmission](image-link-here)
 
 ---
 
