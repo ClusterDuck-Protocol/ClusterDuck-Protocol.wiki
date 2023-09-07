@@ -33,7 +33,7 @@
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
 - [CLion](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/clion)
 - [Setup a network](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
-- [Create a IBM Watson IoT Platform](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/IoT#setting-up-the-ibm-watson-iot-platform)
+- [Create an AWS IoT Core Endpoint](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Setting-up-AWS-IoT-Core-endpoint)
 
 ## 👩🏻‍💻 Developer resources 
 - [Design Document](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Design-Document)
