@@ -1,42 +1,122 @@
-## Setting up the AWS IoT Core Platform
+# Setting Up AWS IoT Core with ClusterDuck Protocol: A Step-By-Step Guide
 
-In order for the PapaDuck to communicate with the internet, you need to create a device in the IBM Watson IoT Platform. Creating a device allows you to connect your an IoT device (in this case, the PapaDuck) to IBM Watson. You are telling IBM Watson to let the device connect to the internet and receive its data.
+This guide will help you set up AWS IoT Core to work with the ClusterDuck Protocol. It aims to provide a straightforward process for initializing AWS IoT Core, adding devices, and pushing data to external systems.
 
-Follow these steps to connect a device to IBM Watson IoT Platform
-1. Create an IBM Cloud account through [this link](https://developer.ibm.com/callforcode/solutions/projects/get-started/). Fill out all the required information and confirm your email address.
-1. Follow this link to provision an instance of the [IBM Watson IoT Platform](https://cloud.ibm.com/catalog/services/internet-of-things-platform). Note: you can also find this by [browsing through the catalog](https://cloud.ibm.com/catalog).
-1. Make sure the Lite plan is selected and click `Create`.  You can change the `Service Name` if you want to, but it's not required.
+## Table of Contents
 
-    ![iot-platform-3](https://www.project-owl.com/assets/wiki/iot-platform-3.png)
+- [Prerequisites](#prerequisites)
+- [Setting Up an AWS Account](#setting-up-an-aws-account)
+- [Configuring an AWS IoT Core Instance](#configuring-an-aws-iot-core-instance)
+- [Creating Devices and Obtaining Certificates](#creating-devices-and-obtaining-certificates)
+- [Using ClusterDuck Protocol's Papa Duck Example for AWS IoT Core](#using-clusterduck-protocols-papa-duck-example-for-aws-iot-core)
+- [Applying Credentials](#applying-credentials)
+- [Testing Data Upload to AWS IoT Core](#testing-data-upload-to-aws-iot-core)
+- [Setting Up Rules to Push Data to External Systems](#setting-up-rules-to-push-data-to-external-systems)
 
-1. After the service provisions, click `Launch`.
+---
 
-    ![iot-platform-4](https://www.project-owl.com/assets/wiki/iot-platform-4.png)
+## Prerequisites
 
-1. Click `Add Device`.
+- Basic knowledge of AWS and IoT concepts.
+- Installed ClusterDuck Protocol on your IoT devices.
 
-    ![iot-platform-5](https://www.project-owl.com/assets/wiki/iot-platform-5.png)
+---
 
-1. Enter your `Device Type` and `Device ID`, then click `Next`.
+## Setting Up an AWS Account
 
-    ![iot-platform-6](https://www.project-owl.com/assets/wiki/iot-platform-6.png)
+1. Visit the [AWS Management Console](https://aws.amazon.com/console/). You can sign up for a free AWS account [here](https://aws.amazon.com/free/).
 
-1. Filling out anything in the `Device Information` tab is optional, click `Next`.
 
-    ![iot-platform-7](https://www.project-owl.com/assets/wiki/iot-platform-7.png)
+2. Click on **"Sign in to the Console"** if you already have an account or **"Create a new AWS account"** to set up a new account.
+  
 
-1. Leave the field for `Authentication Token` blank, as one will be generated automatically. You can specify your own if you prefer. Click `Next`.
+3. Follow the on-screen prompts to complete the account setup.
+ 
 
-    ![iot-platform-8](https://www.project-owl.com/assets/wiki/iot-platform-8.png)
 
-1. Ensure that the `Summary` page looks good, then click `Finish`.
 
-    ![iot-platform-9](https://www.project-owl.com/assets/wiki/iot-platform-9.png)
+## Configuring an AWS IoT Core Instance
 
-1. You'll see the authentication token listed, ensure that you do not misplace it, otherwise, you will have to regenerate a new token.
+1. Log in to your AWS account.
+  
 
-    ![iot-platform-10](https://www.project-owl.com/assets/wiki/iot-platform-10.png)
+2. Navigate to **Services** and select **IoT Core**.
+      ![AWS Management Console](https://i.imgur.com/wC2tO2q.png)
 
-1. Open `PapaDuckExample.ino` and replace `ORG`, `DEVICE_ID`, `DEVICE_TYPE`, and `TOKEN` with the information from the summary screen. Make sure you also have the correct WiFi SSID and password filled out in that file as well. After you flash the duck with this information, you'll see data flowing through the IBM Watson IoT Platform.
+3. Click on the **IoT Core** from the search bar to initialize a new IoT Core instance.
 
-![iot-platform-11](https://www.project-owl.com/assets/wiki/iot-platform-11.png)
+  
+
+
+
+## Creating Devices and Obtaining Certificates
+
+1. Navigate to things in the left menu bar
+
+2. Click **"Create New Thing"** to add a new device.
+   ![Create Device](https://i.imgur.com/DjFKi2W.png)
+
+3. Create a new name for your Papa Duck
+   ![Device Details](https://i.imgur.com/HLSSigh.png)
+
+4. During this process, you will also be prompted to download the required certificates; make sure to keep them in a safe place.
+   ![Credntials Save](https://i.imgur.com/1ARdaVH.png)
+
+
+
+## Using ClusterDuck Protocol's Papa Duck Example for AWS IoT Core
+
+1. Clone or download the ClusterDuck Protocol repository from GitHub.
+   ![GitHub Repository](image-link-here)
+
+2. Open the **Papa Duck Example for AWS IoT Core** in Arduino IDE.
+   ![Open Papa Duck in Arduino IDE](image-link-here)
+
+3. Read the example code to understand how it interacts with AWS IoT Core.
+   ![Read Example Code](image-link-here)
+
+
+
+## Applying Credentials
+
+1. Open the Papa Duck Example code in Arduino IDE.
+   ![Open Code in Arduino IDE](image-link-here)
+
+2. Replace the placeholders for the AWS IoT Core certificates with the certificates you downloaded earlier.
+   ![Replace Placeholders](image-link-here)
+
+
+
+## Testing Data Upload to AWS IoT Core
+
+1. Upload the modified Papa Duck Example to one of your Duck IoT devices using the Arduino IDE.
+   ![Upload via Arduino IDE](image-link-here)
+
+2. In the AWS IoT Core dashboard, navigate to **"Test"** to observe the data being uploaded.
+   ![Navigate to Test](image-link-here)
+
+3. Ensure that the data is being transmitted successfully.
+   ![Data Transmission](image-link-here)
+
+---
+
+## Setting Up Rules to Push Data to External Systems
+
+1. In the AWS IoT Core dashboard, go to **"Act"** > **"Rules"**.
+   ![Go to Rules](image-link-here)
+
+2. Click **"Create"** to set up a new rule.
+   ![Create Rule](image-link-here)
+
+3. Configure the rule to forward incoming data from your IoT device to an external system of your choice.
+   ![Configure Rule](image-link-here)
+
+4. Save the rule and test to confirm that data is being forwarded appropriately.
+   ![Test Rule](image-link-here)
+
+
+
+Congratulations, you've successfully set up AWS IoT Core to work with your ClusterDuck Protocol devices! For further assistance or more advanced configurations, you may refer to the official AWS IoT Core documentation.
+
+
+
