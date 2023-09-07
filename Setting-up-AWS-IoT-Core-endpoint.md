@@ -107,30 +107,17 @@ Add a `*` to all policy resources
 
 
 
-
-## Testing Data Upload to AWS IoT Core
-
-1. Upload the modified Papa Duck Example to one of your Duck IoT devices using the Arduino IDE.
-
-2. In the AWS IoT Core dashboard, navigate to **"Test"** to observe the data being uploaded. You need a MamaDuck to be on and streaming some data, try sending on a low interval to keep testing.
-
-3. Ensure that the data is being transmitted successfully.
-
 ---
 
 ## Setting Up Rules to Push Data to External Systems
 
 1. In the AWS IoT Core dashboard, go to **"Act"** > **"Rules"**.
-   ![Go to Rules](image-link-here)
 
 2. Click **"Create"** to set up a new rule.
-   ![Create Rule](image-link-here)
 
 3. Configure the rule to forward incoming data from your IoT device to an external system of your choice.
-   ![Configure Rule](image-link-here)
-
+  
 4. Save the rule and test to confirm that data is being forwarded appropriately.
-   ![Test Rule](image-link-here)
 
 
 
