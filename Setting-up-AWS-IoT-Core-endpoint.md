@@ -52,7 +52,7 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 
 2. Set a policy name and add the following 4 Effects
 * Publish
-* Recieve
+* Receive
 * Subscribe
 * Connect
 
