@@ -62,19 +62,21 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 
 ## Creating Devices and Obtaining Certificates
 
-1. Navigate to things in the left menu bar
+1. In the left Menu bar, navigate to Manage -> Things.
 
-2. Click **"Create New Thing"** to add a new device.
+2. Click **"Create Things"** to add a new device.
    ![Create Device](https://i.imgur.com/DjFKi2W.png)
 
-3. Create a new name for your Papa Duck
+3. Create a new name for your Papa Duck and click "Next"
    ![Device Details](https://i.imgur.com/HLSSigh.png)
 
-3. Attach your policy to your Thing
+4. Click on "Auto-generate a new certificate (recommended)" and click "Next"
+
+5. Attach your policy to your Thing and click on "Create thing"
    ![Policy](https://i.imgur.com/12ls5eT.png)
 
-4. During this process, you will also be prompted to download the required certificates; make sure to keep them in a safe place.
-   ![Credntials Save](https://i.imgur.com/1ARdaVH.png)
+6. During this process, you will also be prompted to download the required certificates; make sure to keep them in a safe place.
+   ![Credentials Save](https://i.imgur.com/1ARdaVH.png)
 
 
 
