@@ -46,11 +46,13 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 3. Click on the **IoT Core** from the search bar to initialize a new IoT Core instance.
 
   
-## Setup a device policy in IoT Core
+## Setup a Device Policy in IoT Core
 
-1. Navigate to Policies in the left menu bar and create new policy 
+1. In the left menu bar, navigate to Security->Policies.\
 
-2. Set a policy name and add the following 4 Effects
+2. Click on "Create policy" 
+
+3. Set a policy name and add the following 4 Effects
 * Publish
 * Receive
 * Subscribe
