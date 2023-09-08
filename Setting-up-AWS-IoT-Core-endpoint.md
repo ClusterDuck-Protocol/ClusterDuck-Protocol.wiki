@@ -33,8 +33,6 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 3. Follow the on-screen prompts to complete the account setup.
  
 
-
-
 ## Configuring an AWS IoT Core Instance
 
 1. Log in to your AWS account.
@@ -53,13 +51,13 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 2. Click on "Create policy" 
 
 3. Set a policy name and add the following 4 Effects
-* Publish
-* Receive
-* Subscribe
-* Connect
+   * Iot:Publish
+   * Iot:Receive
+   * Iot:Subscribe
+   * Iot:Connect
 
-Add a `*` to all policy resources
-  ![Policy](https://i.imgur.com/KbbybiK.png)
+4. Add a `*` to all policy resources
+   ![Policy](https://i.imgur.com/KbbybiK.png)
 
 
 ## Creating Devices and Obtaining Certificates
