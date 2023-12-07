@@ -8,6 +8,13 @@ In this section we will step-by-step set up your basic ClusterDuck Network. This
 
 ***
 
+### WARNING
+
+Arduino will ask you that there are updates to the current libraries (see red box in image below). DO NOT update. Currently CDP is works on certain versions and might not work if some libraries are updated.
+
+![UpdateLibraries](https://github.com/Call-for-Code/ClusterDuck-Protocol/assets/17665316/af54d276-292a-475a-9164-55926533b12a)
+
+
 ### 1. Connect and select the electronic board
 
 Take one of your devices and plug it into your computer. 
