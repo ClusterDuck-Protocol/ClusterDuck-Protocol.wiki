@@ -14,7 +14,8 @@ To test for hopping, we need to deploy at least three Ducks: 2 MamaDucks and 1 P
 1. Messages are sent by the MamaDuck and the DuckLink
 2. Messages are received by the PapaDuck (from the MamaDuck and DuckLink)
 3. The hopping mechanism is working
-# EVALUATION
+
+## EVALUATION
 1. Are the messages being received from both MamaDucks?
 2. Are the received data packets from the network what is expected?
    * Sometimes we successfully receive the packet but the data inside is not the same as the data that was sent. Make sure it is the data that you are expecting
