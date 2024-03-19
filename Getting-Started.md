@@ -19,10 +19,24 @@ To get a basic setup of CDP running on some electronics, we first need to do a f
 -->
 
 ## 1. Get the Hardware
-* [List of hardware we have used and tested.](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/hardware) There are several electronics boards we have used and tested.  While there are many we have tested and can confirm work, there may be many others that work we have not yet tried.  Some examples of hardware you can use to create a Duck:
-    * [Heltec LoRa ESP32](https://www.amazon.com/MakerFocus-Development-Bluetooth-0-96inch-Display/dp/B076MSLFC9/ref=sr_1_5)
-    * [TTGO T-Beam ESP32](https://www.amazon.com/TTGO-T-Beam-915Mhz-Wireless-Bluetooth/dp/B07PP7FTCZ/ref=sxts_sxwds-bia-wc-p13n1_0)
-* For a simple CDN, you will want to make at least two Ducks. (If you want to create a bigger network, you need to have more boards.)
+The minimal hardware to create a Duck is a microcontroller with a LoRa board, a power source, a data transfer cable, and an enclosure (optional). There are many combinations of electronics, batteries, and enclosures that can be used. We also open source few 3D print files for enclosures. Coming Soon!
+
+Here are the boards currently supported by CDP:
+
+* [Heltec LoRa ESP32 v2](https://heltec.org/project/wifi-lora-32/)
+
+* [Heltec LoRa ESP32 v3](https://www.amazon.com/HiLetgo-Display-Development-Bluetooth-Unsoldered/dp/B07WHRS2XG)
+
+* [TTGO T-Beam SX127x](https://www.lilygo.cc/products/t-beam-softrf?variant=43170139865269)
+
+* [TTGO T-Beam SX126x](https://www.lilygo.cc/products/t-beam-softrf?variant=43170139734197)
+
+* [CubeCell ASR6501 (SX1262x)](https://heltec.org/project/htcc-ab01-v2/)
+
+* [CubeCell GPS (SX1262x)](https://heltec.org/project/htcc-ab02s/)
+ 
+* For a simple ClusterDuck Network, you will want to make at least two Ducks. 
+  * If you want to create a bigger network, you need to have more boards.
 
 ## 2. Get the Software
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE, but some community members have used PlatformIO.
