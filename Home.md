@@ -29,17 +29,14 @@ Civilians, first responders, and others may connect to Ducks over WiFi or Blueto
 # Resources
 * I want to make my first Duck!  [Getting Started](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/getting-started)
 * I want to watch some tutorial videos!  [CDP Video Tutorials](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
-* I want the API stuff. [CDP API Documentation](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
-* I want to join the community to learn more! 
-  * [Weekly town hall is every Monday at 2pm ET](https://meet.google.com/unq-duaq-ygj)
-* Additional Information:
-  * There are types of Ducks?  What is the difference between each?  [The Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
-  * What kind of projects are being built with the Duck family?  [Active Duck Projects](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/duck-projects)
-  * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
-* Having trouble?  The best way to speak with developers is to find us in Slack.  The community is here all day, every day.  [Join us in Slack](https://www.project-owl.com/slack)
+* I want to create my unique Duck. [CDP API Documentation](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
+* I want to join the community to learn more! [Weekly town hall is every Monday at 2pm ET in Discord](https://discord.com/events/1210303390983131228/1216918661776805918)
+* There are types of Ducks?  What is the difference between each?  [The Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
+* I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
+* Having trouble?  Reach out to us directly in Discord.  The community is here all day, every day.  [Join us in Discord](https://discord.gg/Cbgbzq353z)
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
-**Interested in developing the CDP with us?**  Read on in this wiki, fork the repo, submit an issue, or join active conversation in the [ClusterDuck Protocol public Slack channels.](http://www.project-owl.com/slack)  Say hello when you do!
+**Interested in developing the CDP with us?**  Read this wiki, fork the repo, submit an issue, or just say "Hello!" in the ClusterDuck Protocol [Discord](https://discord.gg/Cbgbzq353z)!
 
 
