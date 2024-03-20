@@ -19,7 +19,7 @@
    - [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
    - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 - [CLion](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/clion)
-- [Setup a Network](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
+- [Install using Arduino](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
 - [Create an AWS IoT Core Endpoint](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Setting-up-AWS-IoT-Core-endpoint)
 
 ## 👩🏻‍💻 Developer resources 
