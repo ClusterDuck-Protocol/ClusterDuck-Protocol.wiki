@@ -14,12 +14,13 @@
 - [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
-- [Arduino IDE](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
-   - [Windows](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/windows)
-   - [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
-   - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
+- Install using Arduino   
+   - [Arduino IDE](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
+      - [Windows](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/windows)
+      - [Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
+      - [MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
+  - [Upload Firmare](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Upload-Firmware-using-Arduino)
 - [CLion](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/clion)
-- [Install using Arduino](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
 - [Create an AWS IoT Core Endpoint](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Setting-up-AWS-IoT-Core-endpoint)
 
 ## 👩🏻‍💻 Developer resources 
