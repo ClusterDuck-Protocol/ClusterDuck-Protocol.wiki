@@ -1,11 +1,11 @@
 ![Building some Ducks](https://i.imgur.com/smbjro1.jpg)
 ## Let's Build Some Ducks!
-In this section we will go over step-by-step how to acquire the needed hardware and software, upload the ClusterDuck Protocol firmware to a device, and ultimately how to assemble several Ducks into a simple ClusterDuck Network (CDN). A simple CDN consists of a MamaDuck and a PapaDuck ([Read about the Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)). With these two Ducks, we can generate a small network, connect to it with our phones, send data, and collect it. 
+In this section we will go over step-by-step what hardware you need, how to download the software, upload the ClusterDuck Protocol firmware to a device, and ultimately assemble Ducks to create a simple ClusterDuck Network (CDN). A simple CDN consists of a MamaDuck and a PapaDuck ([Read about the Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)). With these two Ducks, we can generate a small network, connect to it with our phones, send data, and collect it. 
 
-To get a basic setup of CDP running on some electronics, we first need to do a few things:
-1. Get some hardware electronics where we will upload CDP! (options listed below)
-2. Get the CDP firmware downloaded, and a compiler to run it on (such as Arduino IDE).
-3. Load up your Ducks and start quacking.
+To get a basic CDP setuP, we will:
+1. Get the Hardware!
+2. Setup the Software!
+3. Setup the Network!
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
@@ -38,7 +38,7 @@ Here are the boards currently supported by CDP:
 * For a simple ClusterDuck Network, you will want to make at least two Ducks. 
   * If you want to create a bigger network, you need to have more boards.
 
-## 2. Get the Software
+## 2. Setup the Software
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE, but some community members have used PlatformIO.
 * I want to use Arduino IDE (most common)
    - [Install Arduino IDE and CDP on Windows](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/windows)
@@ -46,11 +46,11 @@ We need a compiler to compile and upload code to each of the Ducks. We recommend
    - [Install Arduino IDE and CDP on MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
 * I want to use PlatformIO
 
-## 3. Setup the network 
+## 3. Setup the Network 
 Follow these steps after you set up a IDE on your computer.
 [Installation manual](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
 
-
+![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 <!--Links-->
 [Read the ClusterDuck Protocol (CDP)]: <https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki>
