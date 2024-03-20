@@ -13,16 +13,16 @@ Applications of the CDP have grown beyond Hurricane response to adapt for other 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 # What is the ClusterDuck Protocol?
-The ClusterDuck Protocol (CDP) is a firmware for Internet-of-Things electronics devices to communicate with each other using LoRa (Long Range radio), Bluetooth, and/or WiFi. This customizable firmware gives us the ability to set up communications and sensor networks in areas where connectivity may be fragile, hard to work with, or nonexistent.
+The ClusterDuck Protocol (CDP) is a radio protocol for Internet-of-Things devices to communicate with each other using LoRa (Long Range radio), Bluetooth, and/or WiFi. This customizable firmware gives us the ability to set up communications and sensor networks in areas where connectivity may be fragile, hard to work with, or nonexistent.
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
 # How does the ClusterDuck Protocol work?
 ![Imgur](https://i.imgur.com/axYU2k2.jpg)
 
-The ClusterDuck Protocol is a firmware that may be loaded on to small Internet-of-Things (IoT) electronics turning them into Ducks.  A Duck is an ad-hoc mesh network node that connect to others to create a network cluster that we call the ClusterDuck Network (CDN).  This network provides a foundation for communications and sensors in infrastructure-deprived environments. 
+A Duck is an ad-hoc mesh network node that connect to other Ducks (and eventually a gateway to Internet) to create a network cluster that we call the ClusterDuck Network (CDN).  This network provides a foundation for communications and sensors in infrastructure-deprived environments. Ducks with integrated sensors can leverage the CDP to autonomously collect data about their environment to provide situational awareness.
 
-Civilians, first responders, and others may connect to Ducks over WiFi or Bluetooth with their smartphone or computer to submit critical information to the network. These Ducks communicate that information with other Ducks, and ultimately to the internet through a network gateway.  Ducks with integrated sensors can leverage the CDP to autonomously collect data about their environment to provide response efforts and emergency personnel with improved situational awareness. 
+One of the first use cases was for disaster relief. Civilians, first responders, and others may connect to Ducks over WiFi or Bluetooth with their smartphone or computer to submit critical information to the network.  
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
