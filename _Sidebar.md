@@ -25,9 +25,7 @@
 
 ## 👩🏻‍💻 Resources 
 - [Standard Network Test](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Standard-Network-Test)
-- [Design Document](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Design-Document)
 - [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
-- [Versioning](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/release-versions)
 - [Customize Your Duck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/customize)
 - [QuackOverflow (StackOverflow for CDP)](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/discussions/categories/q-a)
 
