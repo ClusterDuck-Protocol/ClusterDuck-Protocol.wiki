@@ -27,6 +27,49 @@ PlatformIO has its own IDE but what we use is the extension. This allows us to u
 ![Imgur](https://i.imgur.com/xHeneMx.png)
 
 
+##  Configure Your First ClusterDuck Network on PlatformIO using VSCode
+### Step 0: Install PlatformIO’s Extension
+If you do not have VSCode, install it [here](https://code.visualstudio.com/download).
+
+1. Go to VSCode’s extension manager and search for the ‘PlatformIO IDE’ extension.
+
+![Imgur](https://i.imgur.com/cIpFXwm.png)
+
+### Step 1: Clone the CDP Repository
+
+1. In terminal, navigate to your desired folder. (usually in Documents folder)
+
+2. Clone the CDP repository: `git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git`
+
+3. Navigate to the CDP repository: `cd ClusterDuck Protocol`
+
+![Imgur](https://i.imgur.com/2SllGvO.png)
+
+### Step 2: Configure MamaDuck
+
+1. Click on the PlatformIO icon on the sidebar.
+
+2. Click on Pick a Folder and open ClusterDuck-Protocol/examples/1.Ducks/MamaDuck when prompted.
+
+![Imgur](https://i.imgur.com/PPq8Hqo.png)
+
+3. In the MamaDuck.ino file, set your MamaDuck ID on line 33: `std::string deviceId("MAMA0001");` Make sure the final ID is 8 characters long.
+You can use the default. Each device is required to have a unique identifier to operate properly in the network.
+
+![Imgur](https://i.imgur.com/rOH81y6.png)
+
+4. In the platformio.ini file, the configurations to build your MamaDuck is in there. All you have to do is select the environment you are using. In my case, I'm using a Heltec Wifi Lora 32 V2, so I can select its environment as the default by commenting it out in this file. 
+_Note that I’m selecting the production environment because I want to use the released CDP instead of a local copy. If you clone the CDP repo, modify some files, and want to build one of the examples to reflect your changes, you should select the local environment instead._
+
+5. After setting your MamaDuck ID and board environment, click the upload icon on the taskbar. 
+
+![Imgur](https://i.imgur.com/LjkQBR7.png)
+
+6. If the upload was successful, click on the serial monitor icon on the taskbar and check that your MamaDuck was configured correctly. Once the setup is completed, you should see a `[MAMA]: Setup OK!` message in the serial
+
+![Imgur](https://i.imgur.com/ao7U5p9.png)
+
+
 [PlatformIO]: <https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide>
 [Arduino IDE]: <https://www.arduino.cc/en/Main/Software>
 [USB to UART Bridge VCP Driver]: <https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers>
