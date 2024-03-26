@@ -1,6 +1,5 @@
-#  Configure Your First ClusterDuck Network on PlatformIO
+# VSCode IDE
 
-## Using VSCode
 ### Step 0: Install PlatformIO’s Extension
 If you do not have VSCode, install it [here](https://code.visualstudio.com/download).
 
@@ -67,7 +66,7 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
    ![imgur](https://i.imgur.com/jTg04PQ.png)
 
 
-## Using CLI
+# Using CLI
 
 1. Clone the ClusterDuck Protocol repository
 
