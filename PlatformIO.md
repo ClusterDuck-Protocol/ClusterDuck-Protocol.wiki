@@ -46,11 +46,16 @@ _There are two PapaDuck examples listed in ClusterDuck-Protocol/examples/1.Ducks
 The PapaDuck example forwards all messages (except pings) to the cloud, while the PapaDuck-Basic doesn’t send to the cloud. We’ll be using the PapaDuck-Basic to communicate with our MamaDuck and output messages to the serial monitor in JSON format._
 1. Disconnect your MamaDuck from the computer and get another development board.
 2. On a new window (or by clicking Open in the PlatformIO extension on the same window –shown with an asterisk), open the ClusterDuck-Protocol/examples/1.Ducks/PapaDuck-Basic as a PlatformIO project.
+
 ![Imgur](https://i.imgur.com/ETsMFd4.png)
+
 3. In the platformio.ini file choose your board development. In my case, I used the TTGO T-Beam (with a SX127x LoRa module). 
 4. Click the upload icon on the taskbar.
+
 ![Imgur](https://i.imgur.com/d7qDRoL.png)
+
 5. If the upload was successful, click on the serial monitor icon on the taskbar and check that your PapaDuck-Basic was configured correctly. Once the setup is completed, you should see a `[PAPA]: Setup OK!` message in the serial.
+
 ![Imgur](https://i.imgur.com/JqE5PpI.png)
 
 ## Step 4: Test the Network
