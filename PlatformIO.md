@@ -1,7 +1,7 @@
 # VSCode IDE
 
 ### Step 0: Install PlatformIO’s Extension
-If you do not have VSCode, install it [here](https://code.visualstudio.com/download).
+   If you do not have VSCode, install it [here](https://code.visualstudio.com/download).
 
 1. Go to VSCode’s extension manager and search for the ‘PlatformIO IDE’ extension.
 
@@ -97,7 +97,7 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
    ```
    platformio run -e local_heltec_wifi_lora_32_V3 -t upload
    ```
-The `-e` command selects the environment. The `-t` targets the board
+   The `-e` command selects the environment. The `-t` targets the board
 
 5. You are done. The build and upload should be successful and you are ready to create your own CDP network!
 
