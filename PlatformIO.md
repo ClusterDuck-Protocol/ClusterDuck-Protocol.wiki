@@ -1,41 +1,12 @@
-PlatformIO has its own IDE but what we use is the extension. This allows us to use our own favorite code editor to write firmware which is great! We don't have to download an IDE for each new tech hobby we have.
-
-
-### Installing ClusterDuck-Protocol global
-
-1. From the [PIO Home](https://docs.platformio.org/en/latest/integration/ide/vscode.html#setting-up-the-project) tab select `Libraries`
-1. Search for `ClusterDuck Protocol` and install it
-
-### Installing ClusterDuck-Protocol for project only
-
-1. Create a `New Project` from the [PIO Home](https://docs.platformio.org/en/latest/integration/ide/vscode.html#setting-up-the-project) tab
-1. Choose a name, select the `Heltec Wifi LoRa 32 (V2) (Heltec Automation)` as board and `Arduino` as framework
-1. Open the `platformio.ini` within your newly created project and add `lib_deps = ClusterDuck Protocol` at the end.
-
-### Manual Install 
-
-1. Clone the CDP Repository to your local Machine
-2. Go to PIO Home and click on Open project 
-![Imgur](https://i.imgur.com/nLvanUW.png)
-
-3. Navigate to your local repository and open an example File (You will need 1 MamaDuck and 1 Papaduck for a simple network)
-![Imgur](https://i.imgur.com/HvY1JCj.png)
-4. Edit your Platformio.ini on line number 23 to your local repository path.
-  **Remove ClusterDuck Protocol on line 22**
-![Imgur](https://i.imgur.com/XFAdBeC.png)
-5. click on the Check Icon to compile the Example 
-![Imgur](https://i.imgur.com/xHeneMx.png)
-
-
-##  Configure Your First ClusterDuck Network on PlatformIO using VSCode
-### Step 0: Install PlatformIO’s Extension
+#  Configure Your First ClusterDuck Network on PlatformIO using VSCode
+## Step 0: Install PlatformIO’s Extension
 If you do not have VSCode, install it [here](https://code.visualstudio.com/download).
 
 1. Go to VSCode’s extension manager and search for the ‘PlatformIO IDE’ extension.
 
 ![Imgur](https://i.imgur.com/cIpFXwm.png)
 
-### Step 1: Clone the CDP Repository
+## Step 1: Clone the CDP Repository
 
 1. In terminal, navigate to your desired folder. (usually in Documents folder)
 
@@ -45,7 +16,7 @@ If you do not have VSCode, install it [here](https://code.visualstudio.com/downl
 
 ![Imgur](https://i.imgur.com/2SllGvO.png)
 
-### Step 2: Configure MamaDuck
+## Step 2: Configure MamaDuck
 
 1. Click on the PlatformIO icon on the sidebar.
 
@@ -70,7 +41,7 @@ _Note that I’m selecting the production environment because I want to use the 
 ![Imgur](https://i.imgur.com/ao7U5p9.png)
 
 
-### Step 3: Configure PapaDuck-Basic
+## Step 3: Configure PapaDuck-Basic
 _There are two PapaDuck examples listed in ClusterDuck-Protocol/examples/1.Ducks: PapaDuck and PapaDuck-Basic. 
 The PapaDuck example forwards all messages (except pings) to the cloud, while the PapaDuck-Basic doesn’t send to the cloud. We’ll be using the PapaDuck-Basic to communicate with our MamaDuck and output messages to the serial monitor in JSON format._
 1. Disconnect your MamaDuck from the computer and get another development board.
@@ -82,7 +53,7 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
 5. If the upload was successful, click on the serial monitor icon on the taskbar and check that your PapaDuck-Basic was configured correctly. Once the setup is completed, you should see a `[PAPA]: Setup OK!` message in the serial.
 ![Imgur](https://i.imgur.com/JqE5PpI.png)
 
-### Step 4: Test the Network
+## Step 4: Test the Network
 1. With your PapaDuck-Basic still connected to your computer and its serial monitor open, plug your MamaDuck into any power source. Make sure both boards have their antennas attached.
 2. Look in the serial monitor for any incoming messages from the MamaDuck. If messages start showing up, your network is working! 
 
