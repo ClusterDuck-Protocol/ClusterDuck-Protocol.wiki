@@ -14,7 +14,7 @@
 - [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
-  - [VSCode IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#using-vscode)
+  - [VSCode IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/PlatformIO#vscode-ide)
   - [CLI](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#using-cli)
 - Arduino   
    - [Arduino IDE](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
