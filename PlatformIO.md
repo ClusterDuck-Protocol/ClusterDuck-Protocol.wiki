@@ -1,12 +1,14 @@
-#  Configure Your First ClusterDuck Network on PlatformIO using VSCode
-## Step 0: Install PlatformIO’s Extension
+#  Configure Your First ClusterDuck Network on PlatformIO
+
+## Using VSCode
+### Step 0: Install PlatformIO’s Extension
 If you do not have VSCode, install it [here](https://code.visualstudio.com/download).
 
 1. Go to VSCode’s extension manager and search for the ‘PlatformIO IDE’ extension.
 
 ![Imgur](https://i.imgur.com/cIpFXwm.png)
 
-## Step 1: Clone the CDP Repository
+### Step 1: Clone the CDP Repository
 
 1. In terminal, navigate to your desired folder. (usually in Documents folder)
 
@@ -16,7 +18,7 @@ If you do not have VSCode, install it [here](https://code.visualstudio.com/downl
 
 ![Imgur](https://i.imgur.com/2SllGvO.png)
 
-## Step 2: Configure MamaDuck
+### Step 2: Configure MamaDuck
 
 1. Click on the PlatformIO icon on the sidebar.
 
@@ -41,7 +43,7 @@ _Note that I’m selecting the production environment because I want to use the 
 ![Imgur](https://i.imgur.com/ao7U5p9.png)
 
 
-## Step 3: Configure PapaDuck-Basic
+### Step 3: Configure PapaDuck-Basic
 _There are two PapaDuck examples listed in ClusterDuck-Protocol/examples/1.Ducks: PapaDuck and PapaDuck-Basic. 
 The PapaDuck example forwards all messages (except pings) to the cloud, while the PapaDuck-Basic doesn’t send to the cloud. We’ll be using the PapaDuck-Basic to communicate with our MamaDuck and output messages to the serial monitor in JSON format._
 1. Disconnect your MamaDuck from the computer and get another development board.
@@ -58,15 +60,45 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
 
 ![Imgur](https://i.imgur.com/JqE5PpI.png)
 
-## Step 4: Test the Network
+### Step 4: Test the Network
 1. With your PapaDuck-Basic still connected to your computer and its serial monitor open, plug your MamaDuck into any power source. Make sure both boards have their antennas attached.
 2. Look in the serial monitor for any incoming messages from the MamaDuck. If messages start showing up, your network is working! 
 
 ![imgur](https://i.imgur.com/jTg04PQ.png)
 
 
+## Using CLI
 
+1. Clone the ClusterDuck Protocol repository
 
+```git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git``` 
+
+2. Navigate to the example you want to upload. For this example, we will go to DuckLink.
+
+```
+cd ClusterDuckProtocol/examples/1.Ducks/DuckLink
+```
+
+3. Connect the your board and select the environment in the `platform.ini` file and save it. Remember to uncomment out the environment that you will be using (remove the ';' in the beginning of the line). This case we are using `heltec_wifi_lora_32_V3`.
+```
+[platformio]
+
+default_envs = heltec_wifi_lora_32_V3
+;  default_envs = ttgo_t_beam
+;  default_envs = zeroUSB
+;  default_envs = cubecell_gps
+;  default_envs = cubecell_board_v2
+;  default_envs = test_heltec_wifi_lora_32_V3
+;  default_envs = test_cubecell_board_v2
+```
+
+4. Upload the firmware using the following command:
+```
+platformio run -e local_heltec_wifi_lora_32_V3 -t upload
+```
+The `-e` command selects the environment. The `-t` targets the board
+
+5. You are done. The build and upload should be successful and you are ready to create your own CDP network!
 
 
 [PlatformIO]: <https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide>
