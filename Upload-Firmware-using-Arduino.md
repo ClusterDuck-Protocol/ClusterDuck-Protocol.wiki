@@ -1,62 +1,16 @@
-After the Arduino IDE is set up on your operating system we can start flashing our ducks. To create a basic ClusterDuck Network (CDN) we recommend at least two devices, a MamaDuck and a PapaDuck. If you want a larger network, you can make as many Ducks as you want.  
-
-In this section we will step-by-step set up your basic ClusterDuck Network. This will happen in at least 4 steps:
-1. Connect and select the electronic board
-2. Select the Duck We Will Make
-3. Setting Up a MamaDuck
-4. Setting Up a PapaDuck
-
-***
-
-### WARNING
-
-Arduino will ask you that there are updates to the current libraries (see red box in image below). DO NOT update. Currently CDP is works on certain versions and might not work if some libraries are updated.
-
-![UpdateLibraries](https://github.com/Call-for-Code/ClusterDuck-Protocol/assets/17665316/af54d276-292a-475a-9164-55926533b12a)
+### 1. Install ClusterDUck Porotl
 
 
-### 1. Connect and select the electronic board
-
-Take one of your devices and plug it into your computer. 
-
-![Connected ESP32 board](https://i.imgur.com/QzFIkpw.jpg)
-
-Then, open the Arduino IDE and go to Tools -> Board -> ESP32 Arduino and select your board.
-
-![Boards](https://i.imgur.com/jn8EJB0.png)
-
-
-
-After you selected the correct port go to Tools -> Port and select the correct port.
-For MacOs select USB_UART port
-For Windows try the different COM ports
-
-![ports](https://i.imgur.com/HH6fo4o.png)
-
-
-### 2. Select the Duck We Will Make
-
-At this point you will need to choose what kind of Duck you want to make. There are Examples for different Ducks included in the ClusterDuck Protocol. We recommend starting with a MamaDuck, Go to File -> Examples -> ClusterDuck -> Ducks -> MamaDuck
+### 2. Open sketch 
+To navigate different Ducks included in the ClusterDuck Protocol. We recommend starting with a MamaDuck, Go to File -> Examples -> ClusterDuck -> Ducks -> MamaDuck
 
 ![Using Cluster Duck examples](https://i.imgur.com/Zinhiiv.png)
 
 
-_Note: every ClusterDuck network needs at least 1 MamaDuck and 1 PapaDuck_
-
-
 ### 3. Setting Up a MamaDuck
 
-To setup a MamaDuck you need to set the DuckID on line number 32 `std::vector<byte> devId = {'M', 'A', 'M', 'A', '0', '0', '0', '1'};`, Make sure the final DuckID is 8 characters long. Each device is required to have a unique identifier to operate properly in the network. You can modify the code for your needs or use any of the sensor example files in the SensoreExample Folder. For any api references and more explanation see [API reference](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html) or go to [the Source code](https://github.com/Code-and-Response/ClusterDuck-Protocol)
+In the MamaDuck.ino file, set your MamaDuck ID on line 33: std::string deviceId("MAMA0001"); Make sure the final ID is 8 characters long. You can use the default. Each device is required to have a unique identifier to operate properly in the network.
 
-`// Set device ID by adding 8 caracthers`
-
-`std::strng deviceId = {"MAMADUCK"};`
-
-After you set the DuckID you can upload the Firmware to your development board. Click on the arrow shown below.
-![uplaod](https://i.imgur.com/1QoOeGT.png)
-
-If the upload is successful is will say upload done and you can open the serial Monitor to see the activity of your duck.
-Click on the magnifying glass on the top right corner and set the baud rate at the bottom to `115200`
 
 ![Install](https://i.imgur.com/JyoCXZD.png)
 
