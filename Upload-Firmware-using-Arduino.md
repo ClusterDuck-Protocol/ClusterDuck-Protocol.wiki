@@ -23,7 +23,7 @@ Make sure that you have the correct board and port selected. Compile and upload 
 ![Serial Baud Rate](https://i.imgur.com/31TxU17.png)
 
 ### 4. Setting Up a PapaDuck
-Our example network will have two types of ducks. Disconnect your MamaDuck from the computer and plug in a another development board. Open the Basic PapaDuck sketch in `File -> Examples -> ClusterDuck-Protocol/examples/1.Ducks/PapaDuck-Basic`.
+Our example network will have two types of ducks. Disconnect your MamaDuck from the computer and plug in a another development board. Open the `PapaDuck-Basic.ino` sketch in `File -> Examples -> ClusterDuck-Protocol/examples/1.Ducks/PapaDuck-Basic`.
 
 With your PapaDuck-Basic still connected to your computer and its serial monitor open, plug your MamaDuck into any power source. Make sure both boards have their antennas attached.
 
