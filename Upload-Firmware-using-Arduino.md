@@ -1,7 +1,7 @@
 ### 1. Install ClusterDuck Protocol and Dependencies
 Search the library manager for "ClusterDuck Protocol" and install the latest release. You will be prompted in the bottom right corner of the IDE to install the library dependencies, click "install all".
 
-![Install ClusterDuck Dependencies](https://imgur.com/Jma9nJr)
+![Install ClusterDuck Dependencies](https://i.imgur.com/Jma9nJr.png)
 
 
 ### 2. Open sketch 
