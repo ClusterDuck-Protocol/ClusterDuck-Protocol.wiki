@@ -1,9 +1,11 @@
 ### 1. Install ClusterDuck Protocol and Dependencies
 Search the library manager for "ClusterDuck Protocol" and install the latest release. You will be prompted in the bottom right corner of the IDE to install the library dependencies, click install.
 
+[pic of clusterduck lib manager and install prompt]
+
 
 ### 2. Open sketch 
-To navigate different the different Duck examples included in the ClusterDuck Protocol. We recommend starting with a MamaDuck, Go to File -> Examples -> ClusterDuck Protocol -> 1. Ducks -> MamaDuck
+The ClusterDuck Protocol includes base examples for building different types of ducks. To set up a network, you will need 2 or more ducks. We recommend starting with a MamaDuck. Open the MamaDuck.ino sketch in File -> Examples -> ClusterDuck Protocol -> 1. Ducks -> MamaDuck
 
 ![Using Cluster Duck examples](https://i.imgur.com/Zinhiiv.png)
 
