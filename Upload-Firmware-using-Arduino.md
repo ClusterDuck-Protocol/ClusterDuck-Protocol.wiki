@@ -7,7 +7,7 @@ Search the library manager for "ClusterDuck Protocol" and install the latest rel
 ### 2. Open sketch 
 The ClusterDuck Protocol includes base examples for building different types of ducks. To set up a network, you will need 2 or more ducks. We recommend starting with a MamaDuck. Open the MamaDuck.ino sketch in File -> Examples -> ClusterDuck Protocol -> 1. Ducks -> MamaDuck
 
-![Opening CDP Examples](https://imgur.com/x2gB0fU)
+![Opening CDP Examples](https://i.imgur.com/x2gB0fU.png)
 
 
 ### 3. Setting Up a MamaDuck
