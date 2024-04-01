@@ -1,13 +1,13 @@
 ### 1. Install ClusterDuck Protocol and Dependencies
 Search the library manager for "ClusterDuck Protocol" and install the latest release. You will be prompted in the bottom right corner of the IDE to install the library dependencies, click "install all".
 
-[pic]
+![Install ClusterDuck Dependencies](https://imgur.com/Jma9nJr)
 
 
 ### 2. Open sketch 
 The ClusterDuck Protocol includes base examples for building different types of ducks. To set up a network, you will need 2 or more ducks. We recommend starting with a MamaDuck. Open the MamaDuck.ino sketch in File -> Examples -> ClusterDuck Protocol -> 1. Ducks -> MamaDuck
 
-![Using Cluster Duck examples](https://i.imgur.com/Zinhiiv.png)
+![Opening CDP Examples](https://imgur.com/x2gB0fU)
 
 
 ### 3. Setting Up a MamaDuck
@@ -20,7 +20,7 @@ The deviceId must be exactly 8 characters long. For our tutorial, we will use th
 
 Make sure that you have the correct board and port selected. Compile and upload the sketch to your device, then check the serial monitor to make sure it's working. The monitor baud rate must be set to `115200`.
 
-[pic]
+![Serial Baud Rate](https://imgur.com/31TxU17)
 
 ### 4. Setting Up a PapaDuck
 Our example network will have two types of ducks. Disconnect your MamaDuck from the computer and plug in a another development board. Open the Basic PapaDuck sketch in File -> Examples -> ClusterDuck-Protocol/examples/1.Ducks/PapaDuck-Basic.
@@ -29,4 +29,4 @@ With your PapaDuck-Basic still connected to your computer and its serial monitor
 
 Look in the serial monitor of the PapaDuck for any incoming messages from the MamaDuck. If messages start showing up, your network is working!
 
-[pic]
+![PapaDuck Receiving Messages](https://imgur.com/VlDUEgl)
