@@ -20,7 +20,7 @@ The deviceId must be exactly 8 characters long. For our tutorial, we will use th
 
 Make sure that you have the correct board and port selected. Compile and upload the sketch to your device, then check the serial monitor to make sure it's working. The monitor baud rate must be set to `115200`.
 
-![Serial Baud Rate](https://imgur.com/31TxU17)
+![Serial Baud Rate](https://i.imgur.com/31TxU17.png)
 
 ### 4. Setting Up a PapaDuck
 Our example network will have two types of ducks. Disconnect your MamaDuck from the computer and plug in a another development board. Open the Basic PapaDuck sketch in File -> Examples -> ClusterDuck-Protocol/examples/1.Ducks/PapaDuck-Basic.
@@ -29,4 +29,4 @@ With your PapaDuck-Basic still connected to your computer and its serial monitor
 
 Look in the serial monitor of the PapaDuck for any incoming messages from the MamaDuck. If messages start showing up, your network is working!
 
-![PapaDuck Receiving Messages](https://imgur.com/VlDUEgl)
+![PapaDuck Receiving Messages](https://i.imgur.com/VlDUEgl.png)
