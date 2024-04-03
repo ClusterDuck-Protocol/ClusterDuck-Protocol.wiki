@@ -22,10 +22,7 @@ The PapaDuck is the network gateway or uplink to the world wide web. When the Pa
 
 **Known PapaDuck Types:**
 - **PapaDuck** MQTT server uplink device
-- **BigDaddyDuck** PapaDuck to TCP/IP Network/Internet
-- **Papi** PapaDuck built on a Raspberry PI for Local Arean Networks (LAN)
-- **DishDuck** – PapaDuck to Iridium satellite connection
-- **CellDuck** – PapaDuck to TCP/IP network via GSM or LTE or LTE/IoT data
+- **Papi** PapaDuck built on a Raspberry PI for Local Area Networks (LAN)
 
 ## MamaDuck
 Mama Duck functions on the mesh
@@ -36,17 +33,6 @@ A secondary function of the mama duck is to provide a captive web portal over Wi
 Other possible functions of the MamaDuck include acting as a variety of sensor foundations for almost any type of application from location (GPS), to temperature, humidity, moisture, air quality, movement, etc.  The Duck can read the sensors and create a message from the data, and again send it out to the network to eventually uplink out of the mesh.
 
 [Customize your MamaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/customize)
-
-**Known MamaDuck Types:**
-- **MamaDuck** network relay, may have a WiFi or other connectivities
-- **DiscoDuck** MamaDuck communications using a phone app for cellular and WiFi oversaturated environments 
-- **PortaDuck** – MamaDuck optimized for handheld battery operations.
-- **DuckEgg** – MamaDuck attached to a drone for aerial deployment, also known as a ClusterFlock
-- **DuckDuck** – MamaDuck optimized to fly in the air (on drones) and/or drop and float in water
-- **LocDuck** – MamaDuck optimized for whereabouts and positioning with GPS.
-- **SpaceDuck** – MamaDuck optimized for high altitude, cold environments with sensors
-- **HopsLink** – MamaDuck with sensors optimized for beer delivery
-- **BluDuck** – MamaDuck optimized to use Bluetooth instead of WiFi for captive portal.
 
 ## Ducklink 
 DuckLinks are a source of data at the edge of any ClusterDuck Network. While not currently seen often in the wild, they may have captive portals or sensor. DuckLinks share data with the MamaDucks or if within range, directly to the PapaDuck.  The DuckLinks do not relay data to other DuckLinks.  They are normally used when it is important to conserve power, size, weight, or other resource concerns.
