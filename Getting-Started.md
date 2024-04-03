@@ -40,11 +40,8 @@ Here are the boards currently supported by CDP:
 
 ## 2. Setup the Software
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE, but some community members have used PlatformIO.
-* I want to use Arduino IDE (most common)
-   - [Install Arduino IDE and CDP on Windows](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/windows)
-   - [Install Arduino IDE and CDP on Linux](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/Linux-CDP-Dev-Setup/)
-   - [Install Arduino IDE and CDP on MacOs](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/MacOS)
-* I want to use PlatformIO
+* I want to use [Arduino IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/software)(most common)
+* I want to use [PlatformIO](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio)
 
 ## 3. Setup the Network 
 Follow these steps after you set up a IDE on your computer.
