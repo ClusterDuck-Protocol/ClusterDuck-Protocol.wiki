@@ -56,7 +56,7 @@ void setup(){
 
 
 ### Change the Lora Radio Configuration
-All of our supported development boards are defined in the [CDPCFG.h](https://github.com/Call-for-Code/ClusterDuck-Protocol/blob/master/src/include/cdpcfg.h)if you want to add another LoRa configuration to the setup us the following method:
+All of our supported development boards are defined in the [CDPCFG.h](https://github.com/Call-for-Code/ClusterDuck-Protocol/blob/master/src/include/cdpcfg.h) if you want to add another LoRa configuration to the setup us the following method:
 
 
 ```
@@ -80,45 +80,3 @@ void setup(){
 
 }
 ```
-
-
-### Change the Captive Portal
-By default, every Duck has a Simple captive Portal that shows a simple message box for info. If you want to change the Captive Portal you can pass in a different portal in the `duck.setupWebserver();` setup. There is a [Custom Portal Example](https://github.com/Call-for-Code/ClusterDuck-Protocol/tree/master/examples/2.Custom-Mama-Example/Custom-Portal-Example) that sets up an Emergency portal which you can modify yourself.
-```
-#include <MamaDuck.h>
-// You can build and modify your own Captive Portal by making edits to emergencyPortal.h 
-#include "Portal.h"
-
-// create a MamaDuck Instance
-MamaDuck duck = MamaDuck();
-
-
-
-void setup(){
-
- // initialize web server, enabling the captive portal and pass in a Custom Captive portal from Portal.h
-  duck.setupWebServer(true,CustomPortal);	
-
-}
-```
-You will need to have a PORTAL.h inside of your sketch folder and needs to look something like this;
-
-```
-#ifndef PORTAL_H
-#define PORTAL_H
-
-const char CustomPortal[] PROGMEM = R"=====(
-<!DOCTYPE html>
-<HTML>
-// YOUR HTML PORTAL
-</html>
-)=====";
-
-#endif
-```
-
-
-
-
-
-
