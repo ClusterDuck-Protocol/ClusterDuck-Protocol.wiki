@@ -28,8 +28,6 @@ One of the first use cases was for disaster relief. Civilians, first responders,
 
 # Resources
 * I want to make my first Duck!  [Getting Started](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/getting-started)
-* I want to watch some tutorial videos!  [CDP Video Tutorials](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
-* I want to create my unique Duck. [CDP API Documentation](https://call-for-code.github.io/ClusterDuck-Protocol/html/index.html)
 * I want to join the community to learn more! [Weekly town hall is every Monday at 2pm ET in Discord](https://discord.com/events/1210303390983131228/1216918661776805918)
 * There are types of Ducks?  What is the difference between each?  [The Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
 * I am fairly experienced, and I want to understand CDP data structures.  [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
