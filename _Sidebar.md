@@ -16,9 +16,8 @@
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
   - [VSCode IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/PlatformIO#vscode-ide)
   - [CLI](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#using-cli)
-- Arduino   
-   - [Arduino IDE](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)
-  - [Upload Firmare](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Upload-Firmware-using-Arduino)
+- [Arduino](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)   
+  - [Upload Firmware](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Upload-Firmware-using-Arduino)
 - [CLion](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/clion)
 - [Create an AWS IoT Core Endpoint](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Setting-up-AWS-IoT-Core-endpoint)
 
