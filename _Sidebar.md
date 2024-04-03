@@ -11,7 +11,7 @@
 - [PapaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#papaduck)
 
 ## ⚙️ Install CDP
-- [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos)
+<!-- - [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos) -->
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
   - [VSCode IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/PlatformIO#vscode-ide)
