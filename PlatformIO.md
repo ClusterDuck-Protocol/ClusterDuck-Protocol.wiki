@@ -2,13 +2,13 @@
 
 Prerequisites: We need [VSCode](https://code.visualstudio.com/download).
 
-### Step 0: Install PlatformIO’s Extension
+### Step 1: Install PlatformIO’s Extension
 
 1. Go to VSCode’s extension manager and search for the ‘PlatformIO IDE’ extension.
 
    ![Imgur](https://i.imgur.com/cIpFXwm.png)
 
-### Step 1: Clone the CDP Repository
+### Step 2: Clone the CDP Repository
 
 1. In terminal, navigate to your desired folder. (usually in Documents folder)
 
@@ -23,7 +23,7 @@ Prerequisites: We need [VSCode](https://code.visualstudio.com/download).
 
    ![Imgur](https://i.imgur.com/2SllGvO.png)
 
-### Step 2: Configure MamaDuck
+### Step 3: Configure MamaDuck
 
 1. Click on the PlatformIO icon on the sidebar.
 
@@ -49,7 +49,7 @@ You can use the default. Each device is required to have a unique identifier to 
    ![Imgur](https://i.imgur.com/Jcluzn9.png)
 
 
-### Step 3: Configure PapaDuck-Basic
+### Step 4: Configure PapaDuck-Basic
 _There are two PapaDuck examples listed in `ClusterDuck-Protocol/examples/1.Ducks`: `PapaDuck` and `PapaDuck-Basic`. 
 The PapaDuck example forwards all messages (except pings) to the cloud, while the PapaDuck-Basic example doesn’t send to the cloud. We’ll be using the PapaDuck-Basic to communicate with our MamaDuck and output messages to the serial monitor in JSON format._
 1. Disconnect your MamaDuck from the computer and get another development board.
@@ -66,7 +66,7 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
 
    ![Imgur](https://i.imgur.com/jBkTTNW.png)
 
-### Step 4: Test the Network
+### Step 5: Test the Network
 1. With your PapaDuck-Basic still connected to your computer and its serial monitor open, plug your MamaDuck into any power source. Make sure both boards have their antennas attached.
 2. Look in the serial monitor for any incoming messages from the MamaDuck. If messages start showing up, your network is working! 
 
