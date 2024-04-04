@@ -12,9 +12,14 @@ Prerequisites: We need [VSCode](https://code.visualstudio.com/download).
 
 1. In terminal, navigate to your desired folder. (usually in Documents folder)
 
-2. Clone the CDP repository: `git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git`
+2. Clone the CDP repository: 
+   
+   ```
+   git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git
+   ```
 
-3. Navigate to the CDP repository: `cd ClusterDuck Protocol`
+3. Navigate to the CDP repository: 
+   ``` cd ClusterDuck Protocol```
 
    ![Imgur](https://i.imgur.com/2SllGvO.png)
 
@@ -26,7 +31,7 @@ Prerequisites: We need [VSCode](https://code.visualstudio.com/download).
 
    ![Imgur](https://i.imgur.com/PPq8Hqo.png)
 
-3. In the `MamaDuck.ino` file, set your MamaDuck ID on line 33: `std::string deviceId("MAMA0001");` Make sure the final ID is 8 characters long.
+3. In the `MamaDuck.ino` file, set your MamaDuck ID on line 33: `std::string deviceId("MAMA0001");` **Make sure the final ID is 8 characters long.**
 You can use the default. Each device is required to have a unique identifier to operate properly in the network.
 
    ![Imgur](https://i.imgur.com/rOH81y6.png)
@@ -52,7 +57,7 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
 
    ![Imgur](https://i.imgur.com/ETsMFd4.png)
 
-3. In the platformio.ini file choose your board development. In my case, I used the TTGO T-Beam (with a SX127x LoRa module). 
+3. In the `platformio.ini` file choose your board development. In my case, I used the TTGO T-Beam (with a SX127x LoRa module). 
 4. Click the upload icon on the taskbar.
 
    ![Imgur](https://i.imgur.com/d7qDRoL.png)
