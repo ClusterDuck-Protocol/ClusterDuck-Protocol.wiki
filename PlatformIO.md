@@ -74,20 +74,20 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
 
 
 # Using CLI
-
-1. Clone the ClusterDuck Protocol repository
+1. Install [PlatformIO CLI](https://platformio.org/install/cli)
+2. Clone the ClusterDuck Protocol repository
 
    ```
    git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git
    ``` 
 
-2. Navigate to the example you want to upload. For this example, we will go to DuckLink.
+3. Navigate to the example you want to upload. For this example, we will go to DuckLink.
 
    ```
    cd ClusterDuckProtocol/examples/1.Ducks/DuckLink
    ```
 
-3. Connect the your board and select the environment in the `platform.ini` file and save it. Remember to uncomment out the environment that you will be using (remove the ';' in the beginning of the line). This case we are using `heltec_wifi_lora_32_V3`.
+4. Connect the your board and select the environment in the `platform.ini` file and save it. Remember to uncomment out the environment that you will be using (remove the ';' in the beginning of the line). This case we are using `heltec_wifi_lora_32_V3`.
    ```
    [platformio]
 
@@ -100,13 +100,13 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
    ;  default_envs = test_cubecell_board_v2
    ```
 
-4. Upload the firmware using the following command:
+5. Upload the firmware using the following command:
    ```
    platformio run -e local_heltec_wifi_lora_32_V3 -t upload
    ```
    The `-e` command selects the environment. The `-t` targets the board
 
-5. You are done. The build and upload should be successful and you are ready to create your own CDP network!
+6. You are done. The build and upload should be successful and you are ready to create your own CDP network!
 
 
 [PlatformIO]: <https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide>
