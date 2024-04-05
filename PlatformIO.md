@@ -106,7 +106,12 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
    ```
    The `-e` command selects the environment. The `-t` targets the board
 
-6. You are done. The build and upload should be successful and you are ready to create your own CDP network!
+6. Open the serial monitor to see the data flow through with this command:
+   ```
+   platformio device monitor
+   ```
+
+7. You are done. The build and upload should be successful and you are ready to create your own CDP network!
 
 
 [PlatformIO]: <https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide>
