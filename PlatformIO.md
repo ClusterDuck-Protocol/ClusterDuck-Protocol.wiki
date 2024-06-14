@@ -106,6 +106,28 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
    ```
    The `-e` command selects the environment. The `-t` targets the board
 
+  _NOTE: These are the default boards that CDP supports. These boards start with `local_` and `prod_`. `local_` means you want to use your local CDP repository. `prod_` means you are using the CDP repo from Github as is._
+   ```
+   prod_heltec_wifi_lora_32_V2
+   local_heltec_wifi_lora_32_V2
+
+   prod_heltec_wifi_lora_32_V3
+   local_heltec_wifi_lora_32_V3
+
+   prod_ttgo_lora32_v1
+   local_ttgo_lora32_v1
+
+   prod_lilygo_t_beam_sx1262
+   local_lilygo_t_beam_sx1262
+
+   prod_cubecell_board_v2
+   local_cubecell_board_v2
+
+   release_cdp 
+   local_cdp
+   esp32
+   ```
+
 6. Open the serial monitor to see the data flow through with this command:
    ```
    platformio device monitor
