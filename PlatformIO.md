@@ -87,18 +87,7 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
    cd ClusterDuckProtocol/examples/1.Ducks/DuckLink
    ```
 
-4. Connect the your board and select the environment in the `platform.ini` file and save it. Remember to uncomment out the environment that you will be using (remove the ';' in the beginning of the line). This case we are using `heltec_wifi_lora_32_V3`.
-   ```
-   [platformio]
-
-   default_envs = heltec_wifi_lora_32_V3
-   ;  default_envs = ttgo_t_beam
-   ;  default_envs = zeroUSB
-   ;  default_envs = cubecell_gps
-   ;  default_envs = cubecell_board_v2
-   ;  default_envs = test_heltec_wifi_lora_32_V3
-   ;  default_envs = test_cubecell_board_v2
-   ```
+4. Connect the your board.
 
 5. Upload the firmware using the following command:
    ```
@@ -119,9 +108,6 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
 
     prod_lilygo_t_beam_sx1262
     local_lilygo_t_beam_sx1262
-
-    prod_cubecell_board_v2
-    local_cubecell_board_v2
 
     release_cdp 
     local_cdp
