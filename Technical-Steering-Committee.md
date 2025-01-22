@@ -5,7 +5,7 @@ The ClusterDuck Protocol is an open-source development effort lead by individual
 
 **Charlie Evans**, Co-Founder and CTO, OWL
 
-**Ravyn Trussell**, Chief Duck Officer, OWL
+**Ravyn Trussell**, Lead Firmware Engineer, OWL
 
 **Timo Wielink**, Head of Product, OWL
 
