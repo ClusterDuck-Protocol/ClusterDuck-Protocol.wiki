@@ -38,7 +38,7 @@ Here are the boards currently supported by CDP:
 Prerequisites: [git](https://git-scm.com/downloads)
 
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE, but some community members have used PlatformIO.
-* I want to use [Arduino IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/software)(most common)
+* I want to use [Arduino IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/software)
 * I want to use [PlatformIO](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio)
 
 ## 3. Setup the Network 
