@@ -39,7 +39,7 @@ Prerequisites: [git](https://git-scm.com/downloads)
 
 We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE, but some community members have used PlatformIO.
 * I want to use [Arduino IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/software)
-* I want to use [PlatformIO](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio)
+* I want to use [PlatformIO](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio) (Recommended)
 
 ## 3. Setup the Network 
 Follow these steps after you set up a IDE on your computer.
