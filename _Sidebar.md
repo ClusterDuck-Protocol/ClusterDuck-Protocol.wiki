@@ -13,6 +13,7 @@
 ## ⚙️ Install CDP
 <!-- - [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos) -->
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
+  - [Adding Your Own Board](./Adding.md) 
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
   - [VSCode IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/PlatformIO#vscode-ide)
   - [CLI](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#using-cli)
