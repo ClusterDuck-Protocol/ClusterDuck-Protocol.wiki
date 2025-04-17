@@ -72,6 +72,8 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
 
    ![imgur](https://i.imgur.com/jTg04PQ.png)
 
+***
+
 
 # Using CLI
 1. Install [PlatformIO CLI](https://platformio.org/install/cli)
@@ -81,21 +83,26 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
    git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git
    ``` 
 
-3. Navigate to the example you want to upload. For this example, we will go to DuckLink.
+3. Connect the your board.
 
+4. Upload the example firmware using the following command template:
    ```
-   cd ClusterDuckProtocol/examples/1.Ducks/DuckLink
-   ```
-
-4. Connect the your board.
-
-5. Upload the firmware using the following command:
-   ```
-   platformio run -e local_heltec_wifi_lora_32_V3 -t upload
+   EXAMPLE_DIR={RELATIVE PATH OF EXAMPLE} platformio run -e {BOARD ENVIRONMENT} -t upload
    ```
    The `-e` command selects the environment. The `-t` targets the board
 
-   _NOTE: These are the default boards that CDP supports. These boards start with `local_` and `prod_`. `local_` means you want to use your local CDP repository. `prod_` means you are using the CDP repo from Github as is._
+   RELATIVE PATH OF EXAMPLE:
+   ```
+   Basic-Ducks/DuckLink
+   Basic-Ducks/MamaDuck
+   Basic-Ducks/PapaDuck
+   Custom-Mama-Examples/Custom-Mama_Detect
+   Custom-Mama-Examples/Custom-Mama_Example
+   Custom-Papa-Examples/AWS-PapaDuck
+   ```
+        
+    BOARD ENVIRONMENT:<br />
+    _These are the boards that CDP supports. They start with `local_` and `prod_`. `local_` means you want to use your local CDP repository. `prod_` means you are using the latest CDP release from Github._ 
     ```
     prod_heltec_wifi_lora_32_V2
     local_heltec_wifi_lora_32_V2
@@ -113,6 +120,12 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
     local_cdp
     esp32
     ```
+
+   
+   For example, if you want to run the example DuckLink firmware using a Lilygo T-Beam with the sx1276 LoRa chip and your local CDP, you would run this command:
+   ```
+   EXAMPLE_DIR=Basic-Ducks/DuckLink platformio run -e local_lilygo_t_beam_sx1276 -t upload
+   ```
 
 6. Open the serial monitor to see the data flow through with this command:
    ```
