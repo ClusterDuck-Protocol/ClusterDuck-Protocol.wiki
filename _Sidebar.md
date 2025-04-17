@@ -15,7 +15,7 @@
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
   - [Adding Your Own Board](./Adding.md) 
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
-  - [VSCode IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#option-one----VSCode GUI)
+  - [VSCode IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#option-one----vscode-gui)
   - [CLI](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#option-two----platformio-cli)
 - [Arduino](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)   
   - [Upload Firmware](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Upload-Firmware-using-Arduino)
