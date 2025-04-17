@@ -110,8 +110,8 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
     prod_heltec_wifi_lora_32_V3
     local_heltec_wifi_lora_32_V3
 
-    prod_ttgo_lora32_v1
-    local_ttgo_lora32_v1
+    prod_lilygo_t_beam_sx1276
+    local_lilygo_t_beam_sx1276
 
     prod_lilygo_t_beam_sx1262
     local_lilygo_t_beam_sx1262
