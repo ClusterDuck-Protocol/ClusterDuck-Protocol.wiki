@@ -2,13 +2,13 @@
 
 Prerequisites: [VSCode](https://code.visualstudio.com/download).
 
-### Step 1: Install PlatformIO’s Extension
+## Step 1: Install PlatformIO’s Extension
 
 1. Go to VSCode’s extension manager and search for the ‘PlatformIO IDE’ extension.
 
    ![Imgur](https://i.imgur.com/cIpFXwm.png)
 
-### Step 2: Get the latest ClusterDuck Protocol Release
+## Step 2: Get the latest ClusterDuck Protocol Release
 
 1. In your web browser, navigate to [https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/releases](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/releases)
 
@@ -19,7 +19,7 @@ Prerequisites: [VSCode](https://code.visualstudio.com/download).
 3. Unzip the downloaded file into your desired working directory
 
 
-### Step 3: Configure MamaDuck
+## Step 3: Configure MamaDuck
 
 1. Click on the PlatformIO icon on the sidebar.
 
@@ -32,22 +32,24 @@ You can use the default. Each device is required to have a unique identifier to 
 
    ![Imgur](https://i.imgur.com/rOH81y6.png)
 
-### Step 4: Upload Option One -- VSCode GUI
+## Step 4: Upload Firmware
 
-4. In the `platformio.ini` file, select the environment that matches the board you wish to upload to from the listed configurations. 
+### Option One -- VSCode GUI
+
+1. In the `platformio.ini` file, select the environment that matches the board you wish to upload to from the listed configurations. 
    * In my case, I'm using a `Heltec Wifi Lora 32 V2`, so I can select its environment as the default by making sure it is un-commented. You can only have one board un-commented at a time, so make sure all other boards have a `;` before them. 
       * _Note that I’m selecting the production environment because I want to use the released CDP instead of a local copy. If you modify source files and want to build one of the examples to reflect your changes, you should select the local environment instead._
 
-5. After setting your MamaDuck ID and board environment, click the upload icon on the taskbar. 
+2. After setting your MamaDuck ID and board environment, click the upload icon on the taskbar. 
 
    ![Imgur](https://i.imgur.com/LjkQBR7.png)
 
-6. If the upload was successful, click on the serial monitor icon  on the taskbar and check that your MamaDuck was configured correctly. Once the setup is completed, you should see a `[MAMA]: Setup OK!` message in the serial monitor.
+3. If the upload was successful, click on the serial monitor icon  on the taskbar and check that your MamaDuck was configured correctly. Once the setup is completed, you should see a `[MAMA]: Setup OK!` message in the serial monitor.
 
    ![Imgur](https://i.imgur.com/Jcluzn9.png)
 
-## Upload Option Two -- PlatformIO CLI
-_Make sure you have installed [PlatformIO CLI](https://platformio.org/install/cli) for this step.
+### Option Two -- PlatformIO CLI
+_Prerequisites: [PlatformIO CLI](https://platformio.org/install/cli)_
 1. Open your terminal or command line interface and navigate to your root project directory
 
 2. Upload the example firmware using the following command template:
@@ -94,7 +96,7 @@ _Make sure you have installed [PlatformIO CLI](https://platformio.org/install/cl
    EXAMPLE_DIR=Basic-Ducks/DuckLink platformio run -e prod_lilygo_t_beam_sx1276 -t upload
    ```
 
-
-6. If the upload was successful, click on the serial monitor icon  on the taskbar and check that your MamaDuck was configured correctly. Once the setup is completed, you should see a `[MAMA]: Setup OK!` message in the serial monitor. Alternatively, you can run `platformio device monitor` in your terminal or command line.
-
-   ![Imgur](https://i.imgur.com/Jcluzn9.png)
+3. If the upload was successful, you can view the serial log using this command:
+   ```
+   platformio device monitor
+   ```
