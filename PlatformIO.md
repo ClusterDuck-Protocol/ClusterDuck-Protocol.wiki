@@ -1,6 +1,6 @@
 # VSCode IDE
 
-Prerequisites: We need [VSCode](https://code.visualstudio.com/download).
+Prerequisites: [VSCode](https://code.visualstudio.com/download).
 
 ### Step 1: Install PlatformIO’s Extension
 
@@ -8,37 +8,35 @@ Prerequisites: We need [VSCode](https://code.visualstudio.com/download).
 
    ![Imgur](https://i.imgur.com/cIpFXwm.png)
 
-### Step 2: Clone the CDP Repository
+### Step 2: Get the latest ClusterDuck Protocol Release
 
-1. In terminal, navigate to your desired folder. (usually in Documents folder)
+1. In your web browser, navigate to [https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/releases](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/releases)
 
-2. Clone the CDP repository: 
-   
-   ```
-   git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git
-   ```
+2. Scroll to the bottom of the release that is tagged as latest and download the source file appropriate for you operating system.
 
-3. Navigate to the CDP repository: 
-   ``` cd ClusterDuck Protocol```
+(insert image)
 
-   ![Imgur](https://i.imgur.com/2SllGvO.png)
+3. Unzip the downloaded file into your desired working directory
+
 
 ### Step 3: Configure MamaDuck
 
 1. Click on the PlatformIO icon on the sidebar.
 
-2. Click on Pick a Folder and open `ClusterDuck-Protocol/examples/1.Ducks/MamaDuck` when prompted.
+2. Click on `Pick a Folder` and open the path where you unzipped your ClusterDuck-Protocol library.
 
    ![Imgur](https://i.imgur.com/PPq8Hqo.png)
 
-3. In the `MamaDuck.ino` file, set your MamaDuck ID on line 33: `std::string deviceId("MAMA0001");` **Make sure the final ID is 8 characters long.**
+3. In the `examples/Basic-Ducks/MamaDuck.ino` file, set your MamaDuck ID on line 33: `std::string deviceId("MAMA0001");` **Make sure the final ID is 8 characters long.**
 You can use the default. Each device is required to have a unique identifier to operate properly in the network.
 
    ![Imgur](https://i.imgur.com/rOH81y6.png)
 
-4. In the `platformio.ini` file, select the environment from the list configurations to build your MamaDuck. 
-   * In my case, I'm using a `Heltec Wifi Lora 32 V2`, so I can select its environment as the default by commenting it out in this file. 
-      * _Note that I’m selecting the production environment because I want to use the released CDP instead of a local copy. If you clone the CDP repo, modify some files, and want to build one of the examples to reflect your changes, you should select the local environment instead._
+### Step 4: Upload Option One -- VSCode GUI
+
+4. In the `platformio.ini` file, select the environment that matches the board you wish to upload to from the listed configurations. 
+   * In my case, I'm using a `Heltec Wifi Lora 32 V2`, so I can select its environment as the default by making sure it is un-commented. You can only have one board un-commented at a time, so make sure all other boards have a `;` before them. 
+      * _Note that I’m selecting the production environment because I want to use the released CDP instead of a local copy. If you modify source files and want to build one of the examples to reflect your changes, you should select the local environment instead._
 
 5. After setting your MamaDuck ID and board environment, click the upload icon on the taskbar. 
 
@@ -48,61 +46,30 @@ You can use the default. Each device is required to have a unique identifier to 
 
    ![Imgur](https://i.imgur.com/Jcluzn9.png)
 
+## Upload Option Two -- PlatformIO CLI
+_Make sure you have installed [PlatformIO CLI](https://platformio.org/install/cli) for this step.
+1. Open your terminal or command line interface and navigate to your root project directory
 
-### Step 4: Configure PapaDuck-Basic
-_There are two PapaDuck examples listed in `ClusterDuck-Protocol/examples/1.Ducks`: `PapaDuck` and `PapaDuck-Basic`. 
-The PapaDuck example forwards all messages (except pings) to the cloud, while the PapaDuck-Basic example doesn’t send to the cloud. We’ll be using the PapaDuck-Basic to communicate with our MamaDuck and output messages to the serial monitor in JSON format._
-1. Disconnect your MamaDuck from the computer and get another development board.
-2. On a new window (or by clicking Open in the PlatformIO extension on the same window –shown with an asterisk), open the ClusterDuck-Protocol/examples/1.Ducks/PapaDuck-Basic as a PlatformIO project.
-
-   ![Imgur](https://i.imgur.com/ETsMFd4.png)
-
-3. In the `platformio.ini` file choose your board development. In my case, I used the TTGO T-Beam (with a SX127x LoRa module). 
-4. Click the upload icon on the taskbar.
-
-   ![Imgur](https://i.imgur.com/d7qDRoL.png)
-
-5. If the upload was successful, click on the serial monitor icon on the taskbar and check that your PapaDuck-Basic was configured correctly. Once the setup is completed, you should see a `[PAPA]: Setup OK!` message in the serial monitor.
-
-   ![Imgur](https://i.imgur.com/jBkTTNW.png)
-
-### Step 5: Test the Network
-1. With your PapaDuck-Basic still connected to your computer and its serial monitor open, plug your MamaDuck into any power source. Make sure both boards have their antennas attached.
-2. Look in the serial monitor for any incoming messages from the MamaDuck. If messages start showing up, your network is working! 
-
-   ![imgur](https://i.imgur.com/jTg04PQ.png)
-
-***
-
-
-# Using CLI
-1. Install [PlatformIO CLI](https://platformio.org/install/cli)
-2. Clone the ClusterDuck Protocol repository
-
+2. Upload the example firmware using the following command template:
    ```
-   git clone https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol.git
-   ``` 
-
-3. Connect the your board.
-
-4. Upload the example firmware using the following command template:
+   EXAMPLE_DIR=[RELATIVE_EXAMPLE_PATH] platformio run -e [BOARD_ENVIRONMENT] -t upload
    ```
-   EXAMPLE_DIR={RELATIVE PATH OF EXAMPLE} platformio run -e {BOARD ENVIRONMENT} -t upload
-   ```
-   The `-e` command selects the environment. The `-t` targets the board
+   The `-e` flag allows you to pass the desired board environment. The `-t` flag is to pass in the task to execute, in this case `upload` (default is `build`)
 
-   RELATIVE PATH OF EXAMPLE:
+   Relative Paths for the Examples Included in the CDP:
    ```
    Basic-Ducks/DuckLink
    Basic-Ducks/MamaDuck
    Basic-Ducks/PapaDuck
-   Custom-Mama-Examples/Custom-Mama_Detect
-   Custom-Mama-Examples/Custom-Mama_Example
+   Basic-Ducks/DetectorDuck
+   Custom-Mama-Examples/Custom-Mama-Detect
+   Custom-Mama-Examples/Custom-Mama-Example
    Custom-Papa-Examples/AWS-PapaDuck
    ```
+   If you don't supple an `EXAMPLE_DIR=` argument, it will default to `Basic-Ducks/MamaDuck`
         
-    BOARD ENVIRONMENT:<br />
-    _These are the boards that CDP supports. They start with `local_` and `prod_`. `local_` means you want to use your local CDP repository. `prod_` means you are using the latest CDP release from Github._ 
+    Officially Supported Board Environments for the CDP:<br />
+    _Board names prefixed with `local_` will use your local version of the ClusterDuck Protocol. If you **do not** need to make any changes to the protocol, you should be using `prod_` ._ 
     ```
     prod_heltec_wifi_lora_32_V2
     local_heltec_wifi_lora_32_V2
@@ -116,26 +83,18 @@ The PapaDuck example forwards all messages (except pings) to the cloud, while th
     prod_lilygo_t_beam_sx1262
     local_lilygo_t_beam_sx1262
 
-    release_cdp 
-    local_cdp
-    esp32
+    prod_ttgo_lora32_v1_3
+    test_ttgo_lora32_v1_3
+    
     ```
 
    
-   For example, if you want to run the example DuckLink firmware using a Lilygo T-Beam with the sx1276 LoRa chip and your local CDP, you would run this command:
+   For example, if you want to run the example DuckLink firmware using a Lilygo T-Beam with the sx1276 LoRa chip and production CDP, you would run this command:
    ```
-   EXAMPLE_DIR=Basic-Ducks/DuckLink platformio run -e local_lilygo_t_beam_sx1276 -t upload
-   ```
-
-6. Open the serial monitor to see the data flow through with this command:
-   ```
-   platformio device monitor
+   EXAMPLE_DIR=Basic-Ducks/DuckLink platformio run -e prod_lilygo_t_beam_sx1276 -t upload
    ```
 
-7. You are done. The build and upload should be successful and you are ready to create your own CDP network!
 
+6. If the upload was successful, click on the serial monitor icon  on the taskbar and check that your MamaDuck was configured correctly. Once the setup is completed, you should see a `[MAMA]: Setup OK!` message in the serial monitor. Alternatively, you can run `platformio device monitor` in your terminal or command line.
 
-[PlatformIO]: <https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide>
-[Arduino IDE]: <https://www.arduino.cc/en/Main/Software>
-[USB to UART Bridge VCP Driver]: <https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers>
-[ClusterDuck Protocol Repository]: <https://github.com/Code-and-Response/ClusterDuck-Protocol>
+   ![Imgur](https://i.imgur.com/Jcluzn9.png)
