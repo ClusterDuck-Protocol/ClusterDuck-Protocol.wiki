@@ -45,6 +45,12 @@ _Prerequisites: [PlatformIO CLI](https://platformio.org/install/cli)_
    EXAMPLE_DIR=Basic-Ducks/DuckLink platformio run -e prod_lilygo_t_beam_sx1276 -t upload
    ```
 
+   If you are flashing from **Windows**, you may need to run the commands separately as below instead:
+   ```
+   $env:EXAMPLE_DIR=Basic-Ducks/DuckLink
+   platformio run -e prod_lilygo_t_beam_sx1276 -t upload
+   ```
+
 3. If the upload was successful, you can view the serial log using this command:
    ```
    platformio device monitor
