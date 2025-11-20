@@ -1,11 +1,6 @@
 ![Building some Ducks](https://i.imgur.com/smbjro1.jpg)
 ## Let's Build Some Ducks!
-In this section we will go over step-by-step what hardware you need, how to download the software, upload the ClusterDuck Protocol firmware to a device, and ultimately assemble Ducks to create a simple ClusterDuck Network (CDN). A simple CDN consists of a MamaDuck and a PapaDuck ([Read about the Duck Family](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)). With these two Ducks, we can generate a small network. 
-
-To get a basic CDP setup, we will:
-1. Get the Hardware!
-2. Setup the Software!
-3. Setup the Network!
+In this section we will go over step-by-step what hardware you need, how to download the software, upload the ClusterDuck Protocol firmware to a device, and ultimately assemble Ducks to create a simple ClusterDuck Network. [Read about the different Duck Types here](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family).
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
@@ -31,19 +26,14 @@ Here are the boards currently supported by CDP:
 
 * [TTGO T-Beam SX126x](https://www.lilygo.cc/products/t-beam-softrf?variant=43170139734197)
  
-* For a simple ClusterDuck Network, you will want to make at least two Ducks. 
-  * If you want to create a bigger network, you need to have more boards.
+For a simple ClusterDuck Network, you will want to make at least two Ducks. If you want to create a bigger network, you need to have more boards.
 
-## 2. Setup the Software
-Prerequisites: [git](https://git-scm.com/downloads)
+## 2. Upload the ClusterDuck Firmware
+Prerequisites: Download the latest release of CDP [from the releases tab](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/releases), and unzip it in the folder you wish to work from. Please note that cloning from master is unstable and only meant for developers who [want to contribute to CDP](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/tree/master/contributing).
 
-We need a compiler to compile and upload code to each of the Ducks. We recommend Arduino IDE, but some community members have used PlatformIO.
-* I want to use [Arduino IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/software)
-* I want to use [PlatformIO](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio) (Recommended)
-
-## 3. Setup the Network 
-Follow these steps after you set up a IDE on your computer.
-[Installation manual](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/install)
+We need a build tool to compile and upload code to each of the Ducks. We recommend PlatformIO, but some community members have used Arduino IDE.
+* To use [PlatformIO](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio) (Recommended)
+* To use [Arduino IDE](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/software)
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
