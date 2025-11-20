@@ -1,6 +1,6 @@
 ![Building some Ducks](https://i.imgur.com/smbjro1.jpg)
 ## Let's Build Some Ducks!
-In this section we will go over step-by-step what hardware you need, how to download the software, upload the ClusterDuck Protocol firmware to a device, and ultimately assemble Ducks to create a simple ClusterDuck Network. [Read about the different Duck Types here](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family).
+In this section we will go over step-by-step what hardware you need, how to download the software, upload the ClusterDuck Protocol firmware to a device, and ultimately assemble Ducks to create a simple ClusterDuck Network. [Read about the different Duck Types here](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Ducks,-Explained).
 
 ![wiki-section-border](https://i.imgur.com/ZFCnUPL.png)
 
