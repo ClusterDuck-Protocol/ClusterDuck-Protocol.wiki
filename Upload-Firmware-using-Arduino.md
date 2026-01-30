@@ -12,9 +12,9 @@ The ClusterDuck Protocol includes base examples for building different types of 
 
 ### 3. Setting Up a MamaDuck
 
-Each device is required to have a unique identifier to operate properly in the network. In the MamaDuck.ino sketch, you can set the device ID on line 33: 
+Each device is required to have a unique identifier to operate properly in the network. In the MamaDuck.ino sketch, you can set the device ID on line 23: 
 
-```std::string deviceId("MAMA0001");```
+``` MamaDuck duck("MAMADUCK");```
 
 The deviceId must be exactly 8 characters long. For our tutorial, we will use the default `deviceID` "MAMA0001". 
 
@@ -27,6 +27,6 @@ Our example network will have two types of ducks. Disconnect your MamaDuck from 
 
 With your PapaDuck-Basic still connected to your computer and its serial monitor open, plug your MamaDuck into any power source. Make sure both boards have their antennas attached.
 
-Look in the serial monitor of the PapaDuck for any incoming messages from the MamaDuck. If messages start showing up, your network is working!
+Look in the serial monitor of the PapaDuck for any incoming messages from the MamaDuck. First, the ducks will look for an existing CDP network to try to join. Once it has joined or created a network, the duck will be able to send and receive messages. If messages from your other Duck Device ID start showing up, your network is working!
 
 ![PapaDuck Receiving Messages](https://i.imgur.com/VlDUEgl.png)
