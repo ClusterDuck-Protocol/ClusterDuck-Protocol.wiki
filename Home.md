@@ -20,7 +20,7 @@ The ClusterDuck Protocol (CDP) is a radio protocol for Internet-of-Things device
 # How does the ClusterDuck Protocol work?
 ![Imgur](https://i.imgur.com/axYU2k2.jpg)
 
-A Duck is an ad-hoc mesh network node that connect to other Ducks (and eventually a gateway to Internet) to create a network cluster that we call the ClusterDuck Network (CDN).  This network provides a foundation for communications and sensors in infrastructure-deprived environments. Ducks with integrated sensors can leverage the CDP to autonomously collect data about their environment to provide situational awareness.
+A Duck is an ad-hoc mesh network node that connect to other Ducks (and eventually a gateway to Internet) to create a network cluster that we call the ClusterDuck Network.  This network provides a foundation for communications and sensors in infrastructure-deprived environments. Ducks with integrated sensors can leverage the CDP to autonomously collect data about their environment to provide situational awareness.
 
 One of the first use cases was for disaster relief. Civilians, first responders, and others may connect to Ducks over WiFi or Bluetooth with their smartphone or computer to submit critical information to the network.  
 
