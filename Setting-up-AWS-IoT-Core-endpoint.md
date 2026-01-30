@@ -83,7 +83,7 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 
 1. Clone or download the ClusterDuck Protocol repository from [GitHub](https://github.com/Call-for-Code/ClusterDuck-Protocol).
 
-2. Open the **Papa Duck Example for AWS IoT Core** in Arduino IDE.
+2. Open **examples/Custom-Papa-Examples/AWS-PapaDuck** example in your editor.
    
 
 ## Applying Credentials
@@ -95,7 +95,7 @@ This guide will help you set up AWS IoT Core to work with the ClusterDuck Protoc
 3. Give your PapaDuck a unique ID of 8 characters
   ![Input info](https://i.imgur.com/GIByYnz.png)
 
-4. In Arduino, navigate to the `secrets.h` tab and enter your endpoint and the ThingID.
+4. In your code editor, navigate to the `secrets.h` in the AWS-PapaDuck example folder and enter your endpoint and the ThingID.
 
 5. Open the ROOT CA 1, Public Key, and Private key in a code editor and copy and paste the contents in the designated spot in `secrets.h`
 * Root CA 1 = Amazon Root CA 1
