@@ -14,5 +14,5 @@
 - [Create an AWS IoT Core Endpoint](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Setting-up-AWS-IoT-Core-endpoint)
 
 ## 👩🏻‍💻 Resources 
-- [OWL Discord](https://discord.gg/k4gGmgHxfB)
+- [OWL Discord](https://discord.gg/Cbgbzq353z)
 - [CDP Library Docs](https://clusterduck-protocol.github.io/ClusterDuck-Protocol)
