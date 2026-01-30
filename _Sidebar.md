@@ -5,27 +5,14 @@
 
 [🏁 **Getting Started**](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/getting-started)
 
-## [🦆 The Ducks](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family)
-- [DuckLink](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#ducklink)
-- [MamaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#mamaduck)
-- [PapaDuck](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/The-Duck-Family#papaduck)
-
 ## ⚙️ Install CDP
 <!-- - [Installation Videos](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/videos) -->
 - [Hardware](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/hardware)
   - [Adding Your Own Board](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Adding-a-Board) 
 - [PlatformIO](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/platformio)
-  - [CLI](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/platformio#option-two----platformio-cli)
 - [Arduino](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/software)   
-  - [Upload Firmware](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Upload-Firmware-using-Arduino)
-- [CLion](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/clion)
 - [Create an AWS IoT Core Endpoint](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/Setting-up-AWS-IoT-Core-endpoint)
 
 ## 👩🏻‍💻 Resources 
-- [Standard Network Test](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/wiki/Standard-Network-Test)
-- [Message Handling](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/MessageHandling)
-- [CDP Library APIs](https://github.com/Call-for-Code/ClusterDuck-Protocol/wiki/customize)
-- [Q&A](https://github.com/ClusterDuck-Protocol/ClusterDuck-Protocol/discussions/categories/q-a)
-
-## [:hatched_chick: CDP Leadership](https://github.com/Code-and-Response/ClusterDuck-Protocol/wiki/technical-steering-committee)
-<!-- /MarkdownTOC -->
+- [OWL Discord](https://discord.gg/k4gGmgHxfB)
+- [CDP Library Docs](https://clusterduck-protocol.github.io/ClusterDuck-Protocol)
