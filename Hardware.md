@@ -11,9 +11,3 @@ Here are the boards currently supported by CDP:
 * [TTGO T-Beam SX127x](https://www.lilygo.cc/products/t-beam-softrf?variant=43170139865269)
 
 * [TTGO T-Beam SX126x](https://www.lilygo.cc/products/t-beam-softrf?variant=43170139734197)
-
-* [CubeCell ASR6501 (SX1262x)](https://heltec.org/project/htcc-ab01-v2/)
-
-* [CubeCell GPS (SX1262x)](https://heltec.org/project/htcc-ab02s/)
-
-We also open source few 3D print files for enclosures. Coming Soon! 
